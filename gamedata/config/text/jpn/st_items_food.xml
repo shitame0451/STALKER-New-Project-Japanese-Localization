@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="Food">
+		<text>Продукты питания</text>
+	</string>
+	<string id="drink_energy">
+		<text>Энергетик «Non Stop»</text>
+	</string>
+	<string id="drink_energy_s">
+		<text>«Non Stop»</text>
+	</string>
+	<string id="drink_energy_desc">
+		<text>Популярный среди сталкеров энергетический напиток. Быстро утоляет жажду и придаёт сил.</text>
+	</string>
+	<string id="drink_water">
+		<text>水</text>
+	</string>
+	<string id="drink_water_desc">
+		<text>ごく普通の水だが、激しい渇きもたちまち癒やす。水がきれいなためストーカーに重宝され、高値で売られている。</text>
+	</string>
+	<string id="drink_beer">
+		<text>Пиво «Тихая Припять»</text>
+	</string>
+	<string id="drink_beer_s">
+		<text>«Тихая Припять»</text>
+	</string>
+	<string id="drink_beer_desc">
+		<text>Добротное пиво, свааренное где-то на просторах Зоны. Дешёвая и доступная альтернатива простой воде.</text>
+	</string>
+	<string id="drink_vodka">
+		<text>Водка «Казаки»</text>
+	</string>
+	<string id="drink_vodka_s">
+		<text>«Казаки»</text>
+	</string>
+	<string id="drink_vodka_desc">
+		<text>Самый популярный напиток в сталкерских барах. Одна бутылка способна дать хорошую защиту в зонах с повышенной пси-активностью.</text>
+	</string>
+	<string id="drink_samogon">
+		<text>Самогон «Медуза»</text>
+	</string>
+	<string id="drink_samogon_s">
+		<text>«Медуза»</text>
+	</string>
+	<string id="drink_samogon_desc">
+		<text>Пожалуй, самый знаковый продукт Зоны. Некие умельцы научились гнать самогон из артефакта Медуза, благодаря чему это жуткое пойло обладает свойством выводить радиацию из организма. Опьяняет сильнее любой водки.</text>
+	</string>
+	<string id="drink_koniak">
+		<text>Коньяк «Чёрный Монолит»</text>
+	</string>
+	<string id="drink_koniak_s">
+		<text>«Чёрный Монолит»</text>
+	</string>
+	<string id="drink_koniak_desc">
+		<text>Один из наиболее дорогих и ценных напитков. Неизвестный торговец варит его по собственному рецепту и распространяет среди сталкеров. Благодаря каким-то ингредиентам способен восстанавливать здоровье и силы.</text>
+	</string>
+	<string id="enc_conserva_name">
+		<text>牛肉の缶詰</text>
+	</string>
+	<string id="enc_conserva_descr">
+		<text>ストーカーたちに漁られた軍の食料倉庫から出た缶詰。ゾーンでも特に腹持ちのいい食料だ。賞味期限はまだ切れていないが、長期保管の間にわずかに放射能を帯びている。</text>
+	</string>
+	<string id="enc_bread_name">
+		<text>Хлеб</text>
+	</string>
+	<string id="enc_bread_descr">
+		<text>Неизвестно, кто умудряется печь батоны на территории Зоны, однако этот хлеб не заражён и вполне съедобен. Во всяком случае, никто из сталкеров пока не жаловался...</text>
+	</string>
+	<string id="enc_kolbasa_name">
+		<text>Копчёная колбаса</text>
+	</string>
+	<string id="enc_kolbasa_descr">
+		<text>Часто за неимением лучшего эта колбаса – смесь курятины и соевого заменителя – завтрак, обед и ужин сталкера.</text>
+	</string>
+	<string id="enc_kebab_name">
+		<text>Шашлык из кабана</text>
+	</string>
+	<string id="enc_kebab_descr">
+		<text>Жареное мясо кабана со специями, недавно приготовленное на костре.</text>
+	</string>
+	<string id="enc_sleeping_bag_name">
+		<text>Спальный мешок</text>
+	</string>
+	<string id="enc_sleeping_bag_descr">
+		<text>Обычный спальный мешок. Он не заменит тёплую постель, но по крайней мере защитит от воды и холода.</text>
+	</string>
+	<string id="enc_lunch_name">
+		<text>Сухой паёк</text>
+	</string>
+	<string id="enc_lunch_descr">
+		<text>Небольшая коробочка, внутри которой лежат хлебцы, различные концентраты, фруктовое пюре, сахар и соль.</text>
+	</string>
+</string_table>

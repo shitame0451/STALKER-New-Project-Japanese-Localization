@@ -1,0 +1,4836 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="lname_bandit_0">
+		<text>シーヴイ</text>
+	</string>
+	<string id="lname_bandit_1">
+		<text>ベシェヌイ</text>
+	</string>
+	<string id="lname_bandit_10">
+		<text>グニロイ</text>
+	</string>
+	<string id="lname_bandit_100">
+		<text>ヒルルク</text>
+	</string>
+	<string id="lname_bandit_101">
+		<text>シュピオン</text>
+	</string>
+	<string id="lname_bandit_102">
+		<text>ビゾン</text>
+	</string>
+	<string id="lname_bandit_103">
+		<text>ボビョール</text>
+	</string>
+	<string id="lname_bandit_104">
+		<text>ブルドーグ</text>
+	</string>
+	<string id="lname_bandit_105">
+		<text>ブィク</text>
+	</string>
+	<string id="lname_bandit_106">
+		<text>ヴォロベイ</text>
+	</string>
+	<string id="lname_bandit_107">
+		<text>ジャーチェル</text>
+	</string>
+	<string id="lname_bandit_108">
+		<text>ズヴェーリ</text>
+	</string>
+	<string id="lname_bandit_109">
+		<text>ズメイ</text>
+	</string>
+	<string id="lname_bandit_11">
+		<text>ゴルブン</text>
+	</string>
+	<string id="lname_bandit_110">
+		<text>カバン</text>
+	</string>
+	<string id="lname_bandit_111">
+		<text>カラーシ</text>
+	</string>
+	<string id="lname_bandit_112">
+		<text>ケナリ</text>
+	</string>
+	<string id="lname_bandit_113">
+		<text>クロプ</text>
+	</string>
+	<string id="lname_bandit_114">
+		<text>レガーヴイ</text>
+	</string>
+	<string id="lname_bandit_115">
+		<text>ローシ</text>
+	</string>
+	<string id="lname_bandit_116">
+		<text>パツュク</text>
+	</string>
+	<string id="lname_bandit_117">
+		<text>ウダフ</text>
+	</string>
+	<string id="lname_bandit_118">
+		<text>バトン</text>
+	</string>
+	<string id="lname_bandit_119">
+		<text>ビートゥイ</text>
+	</string>
+	<string id="lname_bandit_12">
+		<text>ドリンヌイ</text>
+	</string>
+	<string id="lname_bandit_120">
+		<text>ベスプレデル</text>
+	</string>
+	<string id="lname_bandit_121">
+		<text>ボルト</text>
+	</string>
+	<string id="lname_bandit_122">
+		<text>ブリトヴァ</text>
+	</string>
+	<string id="lname_bandit_123">
+		<text>ブベン</text>
+	</string>
+	<string id="lname_bandit_124">
+		<text>ヴァレト</text>
+	</string>
+	<string id="lname_bandit_125">
+		<text>ヴィント</text>
+	</string>
+	<string id="lname_bandit_126">
+		<text>ジナミト</text>
+	</string>
+	<string id="lname_bandit_127">
+		<text>コーズィリ</text>
+	</string>
+	<string id="lname_bandit_128">
+		<text>カステト</text>
+	</string>
+	<string id="lname_bandit_129">
+		<text>コシャク</text>
+	</string>
+	<string id="lname_bandit_13">
+		<text>ドフルイ</text>
+	</string>
+	<string id="lname_bandit_130">
+		<text>クレスト</text>
+	</string>
+	<string id="lname_bandit_131">
+		<text>クリュク</text>
+	</string>
+	<string id="lname_bandit_132">
+		<text>ラポチ</text>
+	</string>
+	<string id="lname_bandit_133">
+		<text>ロム</text>
+	</string>
+	<string id="lname_bandit_134">
+		<text>パナドール</text>
+	</string>
+	<string id="lname_bandit_135">
+		<text>ペロ</text>
+	</string>
+	<string id="lname_bandit_136">
+		<text>ピストン</text>
+	</string>
+	<string id="lname_bandit_137">
+		<text>ピャタク</text>
+	</string>
+	<string id="lname_bandit_138">
+		<text>レシュカ</text>
+	</string>
+	<string id="lname_bandit_139">
+		<text>スメルチ</text>
+	</string>
+	<string id="lname_bandit_14">
+		<text>ドホジャガ</text>
+	</string>
+	<string id="lname_bandit_140">
+		<text>トチロ</text>
+	</string>
+	<string id="lname_bandit_141">
+		<text>トゥース</text>
+	</string>
+	<string id="lname_bandit_142">
+		<text>チェカン</text>
+	</string>
+	<string id="lname_bandit_143">
+		<text>チュチェロ</text>
+	</string>
+	<string id="lname_bandit_144">
+		<text>シロ</text>
+	</string>
+	<string id="lname_bandit_145">
+		<text>シュパラ</text>
+	</string>
+	<string id="lname_bandit_146">
+		<text>シュトゥイリ</text>
+	</string>
+	<string id="lname_bandit_147">
+		<text>シュヘル</text>
+	</string>
+	<string id="lname_bandit_148">
+		<text>クラク</text>
+	</string>
+	<string id="lname_bandit_149">
+		<text>チェレプ</text>
+	</string>
+	<string id="lname_bandit_15">
+		<text>ドフリャク</text>
+	</string>
+	<string id="lname_bandit_150">
+		<text>バルマレイ</text>
+	</string>
+	<string id="lname_bandit_151">
+		<text>バトゥイ</text>
+	</string>
+	<string id="lname_bandit_152">
+		<text>カシチェイ</text>
+	</string>
+	<string id="lname_bandit_153">
+		<text>ランボー</text>
+	</string>
+	<string id="lname_bandit_154">
+		<text>スサーニン</text>
+	</string>
+	<string id="lname_bandit_155">
+		<text>ターミネーター</text>
+	</string>
+	<string id="lname_bandit_156">
+		<text>チャパイ</text>
+	</string>
+	<string id="lname_bandit_157">
+		<text>チンギス</text>
+	</string>
+	<string id="lname_bandit_158">
+		<text>バナン</text>
+	</string>
+	<string id="lname_bandit_159">
+		<text>バトン</text>
+	</string>
+	<string id="lname_bandit_16">
+		<text>ドゥイリャーヴイ</text>
+	</string>
+	<string id="lname_bandit_160">
+		<text>バーチャ</text>
+	</string>
+	<string id="lname_bandit_161">
+		<text>バヤン</text>
+	</string>
+	<string id="lname_bandit_162">
+		<text>ブラタン</text>
+	</string>
+	<string id="lname_bandit_163">
+		<text>ガングレナ</text>
+	</string>
+	<string id="lname_bandit_164">
+		<text>グリュク</text>
+	</string>
+	<string id="lname_bandit_165">
+		<text>グラドゥス</text>
+	</string>
+	<string id="lname_bandit_166">
+		<text>ドゥフ</text>
+	</string>
+	<string id="lname_bandit_167">
+		<text>ズヴェズデツ</text>
+	</string>
+	<string id="lname_bandit_168">
+		<text>イズゴイ</text>
+	</string>
+	<string id="lname_bandit_169">
+		<text>カステト</text>
+	</string>
+	<string id="lname_bandit_17">
+		<text>ジョーヌイ</text>
+	</string>
+	<string id="lname_bandit_170">
+		<text>コーズィリ</text>
+	</string>
+	<string id="lname_bandit_171">
+		<text>コシャク</text>
+	</string>
+	<string id="lname_bandit_172">
+		<text>ラポチ</text>
+	</string>
+	<string id="lname_bandit_173">
+		<text>レーシー</text>
+	</string>
+	<string id="lname_bandit_174">
+		<text>マヴル</text>
+	</string>
+	<string id="lname_bandit_175">
+		<text>ニシュチャク</text>
+	</string>
+	<string id="lname_bandit_176">
+		<text>オブロム</text>
+	</string>
+	<string id="lname_bandit_177">
+		<text>ペリメーニ</text>
+	</string>
+	<string id="lname_bandit_178">
+		<text>ペレツ</text>
+	</string>
+	<string id="lname_bandit_179">
+		<text>ラシュピリ</text>
+	</string>
+	<string id="lname_bandit_18">
+		<text>ジルジャイ</text>
+	</string>
+	<string id="lname_bandit_180">
+		<text>スハーリ</text>
+	</string>
+	<string id="lname_bandit_181">
+		<text>ウプイリ</text>
+	</string>
+	<string id="lname_bandit_19">
+		<text>ジロブ</text>
+	</string>
+	<string id="lname_bandit_2">
+		<text>ビートゥイ</text>
+	</string>
+	<string id="lname_bandit_20">
+		<text>ジモト</text>
+	</string>
+	<string id="lname_bandit_21">
+		<text>ジムル</text>
+	</string>
+	<string id="lname_bandit_22">
+		<text>イズヴェルグ</text>
+	</string>
+	<string id="lname_bandit_23">
+		<text>カレカ</text>
+	</string>
+	<string id="lname_bandit_24">
+		<text>コロトゥン</text>
+	</string>
+	<string id="lname_bandit_25">
+		<text>コソイ</text>
+	</string>
+	<string id="lname_bandit_26">
+		<text>クリヴォイ</text>
+	</string>
+	<string id="lname_bandit_27">
+		<text>ロフカチ</text>
+	</string>
+	<string id="lname_bandit_28">
+		<text>ルイスイ</text>
+	</string>
+	<string id="lname_bandit_29">
+		<text>リュトゥイ</text>
+	</string>
+	<string id="lname_bandit_3">
+		<text>ブラトノイ</text>
+	</string>
+	<string id="lname_bandit_30">
+		<text>メースヌイ</text>
+	</string>
+	<string id="lname_bandit_31">
+		<text>ムトヌイ</text>
+	</string>
+	<string id="lname_bandit_32">
+		<text>ミャトゥイ</text>
+	</string>
+	<string id="lname_bandit_33">
+		<text>オドノグラズイ</text>
+	</string>
+	<string id="lname_bandit_34">
+		<text>パドラ</text>
+	</string>
+	<string id="lname_bandit_35">
+		<text>パラジト</text>
+	</string>
+	<string id="lname_bandit_36">
+		<text>ピジョン</text>
+	</string>
+	<string id="lname_bandit_37">
+		<text>ポドレツ</text>
+	</string>
+	<string id="lname_bandit_38">
+		<text>ポコイニク</text>
+	</string>
+	<string id="lname_bandit_39">
+		<text>プシフ</text>
+	</string>
+	<string id="lname_bandit_4">
+		<text>ボルトゥン</text>
+	</string>
+	<string id="lname_bandit_40">
+		<text>ルヴァヌイ</text>
+	</string>
+	<string id="lname_bandit_41">
+		<text>ルヴァチ</text>
+	</string>
+	<string id="lname_bandit_42">
+		<text>スレポイ</text>
+	</string>
+	<string id="lname_bandit_43">
+		<text>ソプリャ</text>
+	</string>
+	<string id="lname_bandit_44">
+		<text>スチリャガ</text>
+	</string>
+	<string id="lname_bandit_45">
+		<text>ストリチヌイ</text>
+	</string>
+	<string id="lname_bandit_46">
+		<text>トルパク</text>
+	</string>
+	<string id="lname_bandit_47">
+		<text>ウハリ</text>
+	</string>
+	<string id="lname_bandit_48">
+		<text>ウシャストゥイ</text>
+	</string>
+	<string id="lname_bandit_49">
+		<text>ホフマチ</text>
+	</string>
+	<string id="lname_bandit_5">
+		<text>ボルゾイ</text>
+	</string>
+	<string id="lname_bandit_50">
+		<text>フロモイ</text>
+	</string>
+	<string id="lname_bandit_51">
+		<text>フロニク</text>
+	</string>
+	<string id="lname_bandit_52">
+		<text>シャルイ</text>
+	</string>
+	<string id="lname_bandit_53">
+		<text>エステト</text>
+	</string>
+	<string id="lname_bandit_54">
+		<text>ヤドリョーヌイ</text>
+	</string>
+	<string id="lname_bandit_55">
+		<text>アドヴォカト</text>
+	</string>
+	<string id="lname_bandit_56">
+		<text>アイボリート</text>
+	</string>
+	<string id="lname_bandit_57">
+		<text>アルチスト</text>
+	</string>
+	<string id="lname_bandit_58">
+		<text>アフェリスト</text>
+	</string>
+	<string id="lname_bandit_59">
+		<text>バンキル</text>
+	</string>
+	<string id="lname_bandit_6">
+		<text>ボシャク</text>
+	</string>
+	<string id="lname_bandit_60">
+		<text>バロン</text>
+	</string>
+	<string id="lname_bandit_61">
+		<text>バルイガ</text>
+	</string>
+	<string id="lname_bandit_62">
+		<text>バスルマン</text>
+	</string>
+	<string id="lname_bandit_63">
+		<text>ボムジュ</text>
+	</string>
+	<string id="lname_bandit_64">
+		<text>ボツマン</text>
+	</string>
+	<string id="lname_bandit_65">
+		<text>ブロジャガ</text>
+	</string>
+	<string id="lname_bandit_66">
+		<text>ブルボン</text>
+	</string>
+	<string id="lname_bandit_67">
+		<text>ブルジュイ</text>
+	</string>
+	<string id="lname_bandit_68">
+		<text>ヴォジラ</text>
+	</string>
+	<string id="lname_bandit_69">
+		<text>ヴォル</text>
+	</string>
+	<string id="lname_bandit_7">
+		<text>ブリトゥイ</text>
+	</string>
+	<string id="lname_bandit_70">
+		<text>ギャングスター</text>
+	</string>
+	<string id="lname_bandit_71">
+		<text>ゴネツ</text>
+	</string>
+	<string id="lname_bandit_72">
+		<text>グラフ</text>
+	</string>
+	<string id="lname_bandit_73">
+		<text>デスポト</text>
+	</string>
+	<string id="lname_bandit_74">
+		<text>ジカリ</text>
+	</string>
+	<string id="lname_bandit_75">
+		<text>ドゥシテリ</text>
+	</string>
+	<string id="lname_bandit_76">
+		<text>ザコンニク</text>
+	</string>
+	<string id="lname_bandit_77">
+		<text>イグロク</text>
+	</string>
+	<string id="lname_bandit_78">
+		<text>キダラ</text>
+	</string>
+	<string id="lname_bandit_79">
+		<text>クリョーストヌイ・オテツ</text>
+	</string>
+	<string id="lname_bandit_8">
+		<text>ブイヴァルイ</text>
+	</string>
+	<string id="lname_bandit_80">
+		<text>クチェル</text>
+	</string>
+	<string id="lname_bandit_81">
+		<text>マジョル</text>
+	</string>
+	<string id="lname_bandit_82">
+		<text>マニャーク</text>
+	</string>
+	<string id="lname_bandit_83">
+		<text>モギリシチク</text>
+	</string>
+	<string id="lname_bandit_84">
+		<text>ミャスニク</text>
+	</string>
+	<string id="lname_bandit_85">
+		<text>ニンジャ</text>
+	</string>
+	<string id="lname_bandit_86">
+		<text>パラチ</text>
+	</string>
+	<string id="lname_bandit_87">
+		<text>パンク</text>
+	</string>
+	<string id="lname_bandit_88">
+		<text>パルチザン</text>
+	</string>
+	<string id="lname_bandit_89">
+		<text>パツィフィスト</text>
+	</string>
+	<string id="lname_bandit_9">
+		<text>グルイバ</text>
+	</string>
+	<string id="lname_bandit_90">
+		<text>ピラト</text>
+	</string>
+	<string id="lname_bandit_91">
+		<text>ポドジガテリ</text>
+	</string>
+	<string id="lname_bandit_92">
+		<text>プリンツ</text>
+	</string>
+	<string id="lname_bandit_93">
+		<text>ラズボイニク</text>
+	</string>
+	<string id="lname_bandit_94">
+		<text>スメルトニク</text>
+	</string>
+	<string id="lname_bandit_95">
+		<text>ステニョル</text>
+	</string>
+	<string id="lname_bandit_96">
+		<text>チラン</text>
+	</string>
+	<string id="lname_bandit_97">
+		<text>ウビーツァ</text>
+	</string>
+	<string id="lname_bandit_98">
+		<text>ファゴト</text>
+	</string>
+	<string id="lname_bandit_99">
+		<text>ヒミク</text>
+	</string>
+	<string id="lname_captain_0">
+		<text>アブドゥルフマノフ</text>
+	</string>
+	<string id="lname_captain_1">
+		<text>アルトゥインニク</text>
+	</string>
+	<string id="lname_captain_10">
+		<text>バルサク</text>
+	</string>
+	<string id="lname_captain_100">
+		<text>キレエフ</text>
+	</string>
+	<string id="lname_captain_101">
+		<text>クリメンコ</text>
+	</string>
+	<string id="lname_captain_102">
+		<text>コヴァリチュク</text>
+	</string>
+	<string id="lname_captain_103">
+		<text>コエフ</text>
+	</string>
+	<string id="lname_captain_104">
+		<text>コズロフ</text>
+	</string>
+	<string id="lname_captain_105">
+		<text>コロンタリョフ</text>
+	</string>
+	<string id="lname_captain_106">
+		<text>コロンタリ</text>
+	</string>
+	<string id="lname_captain_107">
+		<text>コンドラテンコ</text>
+	</string>
+	<string id="lname_captain_108">
+		<text>コルキン</text>
+	</string>
+	<string id="lname_captain_109">
+		<text>コルネエフ</text>
+	</string>
+	<string id="lname_captain_11">
+		<text>バウル</text>
+	</string>
+	<string id="lname_captain_110">
+		<text>クラフチェンコ</text>
+	</string>
+	<string id="lname_captain_111">
+		<text>クリヴダ</text>
+	</string>
+	<string id="lname_captain_112">
+		<text>クリヴォハトスキー</text>
+	</string>
+	<string id="lname_captain_113">
+		<text>クズネツォフ</text>
+	</string>
+	<string id="lname_captain_114">
+		<text>クジミチ</text>
+	</string>
+	<string id="lname_captain_115">
+		<text>クジャキン</text>
+	</string>
+	<string id="lname_captain_116">
+		<text>クリチトスキー</text>
+	</string>
+	<string id="lname_captain_117">
+		<text>クンツェフ</text>
+	</string>
+	<string id="lname_captain_118">
+		<text>クルヴィツ</text>
+	</string>
+	<string id="lname_captain_119">
+		<text>クチェルク</text>
+	</string>
+	<string id="lname_captain_12">
+		<text>バシャコフ</text>
+	</string>
+	<string id="lname_captain_120">
+		<text>クシュナリョフ</text>
+	</string>
+	<string id="lname_captain_121">
+		<text>カハラゼ</text>
+	</string>
+	<string id="lname_captain_122">
+		<text>ラヴリク</text>
+	</string>
+	<string id="lname_captain_123">
+		<text>ラヴロフ</text>
+	</string>
+	<string id="lname_captain_124">
+		<text>リフシツ</text>
+	</string>
+	<string id="lname_captain_125">
+		<text>リシチャンスキー</text>
+	</string>
+	<string id="lname_captain_126">
+		<text>リトヴィン</text>
+	</string>
+	<string id="lname_captain_127">
+		<text>ルイマレンコ</text>
+	</string>
+	<string id="lname_captain_128">
+		<text>マゼーパ</text>
+	</string>
+	<string id="lname_captain_129">
+		<text>マカレンコ</text>
+	</string>
+	<string id="lname_captain_13">
+		<text>バシュマコフ</text>
+	</string>
+	<string id="lname_captain_130">
+		<text>マリツェフ</text>
+	</string>
+	<string id="lname_captain_131">
+		<text>ママエフ</text>
+	</string>
+	<string id="lname_captain_132">
+		<text>メルズリャエフ</text>
+	</string>
+	<string id="lname_captain_133">
+		<text>ミリチェンコ</text>
+	</string>
+	<string id="lname_captain_134">
+		<text>ミロニュク</text>
+	</string>
+	<string id="lname_captain_135">
+		<text>モレル</text>
+	</string>
+	<string id="lname_captain_136">
+		<text>モロゾフ</text>
+	</string>
+	<string id="lname_captain_137">
+		<text>モストヴォイ</text>
+	</string>
+	<string id="lname_captain_138">
+		<text>ムンチャン</text>
+	</string>
+	<string id="lname_captain_139">
+		<text>ムハメドフ</text>
+	</string>
+	<string id="lname_captain_14">
+		<text>ベシェヴリー</text>
+	</string>
+	<string id="lname_captain_140">
+		<text>ムイシコフ</text>
+	</string>
+	<string id="lname_captain_141">
+		<text>ナヴロツキー</text>
+	</string>
+	<string id="lname_captain_142">
+		<text>ネプリツキー</text>
+	</string>
+	<string id="lname_captain_143">
+		<text>ニカノロフ</text>
+	</string>
+	<string id="lname_captain_144">
+		<text>ニケシン</text>
+	</string>
+	<string id="lname_captain_145">
+		<text>ニクリン</text>
+	</string>
+	<string id="lname_captain_146">
+		<text>ノヴィコフ</text>
+	</string>
+	<string id="lname_captain_147">
+		<text>ノルジエフ</text>
+	</string>
+	<string id="lname_captain_148">
+		<text>ノサニ</text>
+	</string>
+	<string id="lname_captain_149">
+		<text>オポレフ</text>
+	</string>
+	<string id="lname_captain_15">
+		<text>ビノエフ</text>
+	</string>
+	<string id="lname_captain_150">
+		<text>オルレヴィチ</text>
+	</string>
+	<string id="lname_captain_151">
+		<text>オルロフ</text>
+	</string>
+	<string id="lname_captain_152">
+		<text>ペトケヴィチ</text>
+	</string>
+	<string id="lname_captain_153">
+		<text>ペトレンコ</text>
+	</string>
+	<string id="lname_captain_154">
+		<text>ペトロフ</text>
+	</string>
+	<string id="lname_captain_155">
+		<text>プロヘンコ</text>
+	</string>
+	<string id="lname_captain_156">
+		<text>ポジャチェフ</text>
+	</string>
+	<string id="lname_captain_157">
+		<text>ポリャニン</text>
+	</string>
+	<string id="lname_captain_158">
+		<text>ポプラフスキー</text>
+	</string>
+	<string id="lname_captain_159">
+		<text>ポポフ</text>
+	</string>
+	<string id="lname_captain_16">
+		<text>ブリノフ</text>
+	</string>
+	<string id="lname_captain_160">
+		<text>ポルトヌイフ</text>
+	</string>
+	<string id="lname_captain_161">
+		<text>プラソロフ</text>
+	</string>
+	<string id="lname_captain_162">
+		<text>プロコペンコ</text>
+	</string>
+	<string id="lname_captain_163">
+		<text>プロスクリン</text>
+	</string>
+	<string id="lname_captain_164">
+		<text>プロツェンコ</text>
+	</string>
+	<string id="lname_captain_165">
+		<text>プルドフ</text>
+	</string>
+	<string id="lname_captain_166">
+		<text>プストヴァル</text>
+	</string>
+	<string id="lname_captain_167">
+		<text>プチェク</text>
+	</string>
+	<string id="lname_captain_168">
+		<text>ラビノヴィチ</text>
+	</string>
+	<string id="lname_captain_169">
+		<text>ラドケヴィチ</text>
+	</string>
+	<string id="lname_captain_17">
+		<text>ボブロフ</text>
+	</string>
+	<string id="lname_captain_170">
+		<text>レズン</text>
+	</string>
+	<string id="lname_captain_171">
+		<text>ロゴザ</text>
+	</string>
+	<string id="lname_captain_172">
+		<text>ロドニャンスキー</text>
+	</string>
+	<string id="lname_captain_173">
+		<text>ロタニ</text>
+	</string>
+	<string id="lname_captain_174">
+		<text>ルブリョフ</text>
+	</string>
+	<string id="lname_captain_175">
+		<text>ルジク</text>
+	</string>
+	<string id="lname_captain_176">
+		<text>ルサノフ</text>
+	</string>
+	<string id="lname_captain_177">
+		<text>ルイチャギルスキー</text>
+	</string>
+	<string id="lname_captain_178">
+		<text>サフチェンコ</text>
+	</string>
+	<string id="lname_captain_179">
+		<text>サフチュク</text>
+	</string>
+	<string id="lname_captain_18">
+		<text>ボグダノフ</text>
+	</string>
+	<string id="lname_captain_180">
+		<text>サギトフ</text>
+	</string>
+	<string id="lname_captain_181">
+		<text>スヴィリドフ</text>
+	</string>
+	<string id="lname_captain_182">
+		<text>セドゥイフ</text>
+	</string>
+	<string id="lname_captain_183">
+		<text>セレダ</text>
+	</string>
+	<string id="lname_captain_184">
+		<text>シドレンコ</text>
+	</string>
+	<string id="lname_captain_185">
+		<text>シドロフ</text>
+	</string>
+	<string id="lname_captain_186">
+		<text>シニー</text>
+	</string>
+	<string id="lname_captain_187">
+		<text>シニツィン</text>
+	</string>
+	<string id="lname_captain_188">
+		<text>スカメイカ</text>
+	</string>
+	<string id="lname_captain_189">
+		<text>スルツキー</text>
+	</string>
+	<string id="lname_captain_19">
+		<text>ボイコ</text>
+	</string>
+	<string id="lname_captain_190">
+		<text>スメロフ</text>
+	</string>
+	<string id="lname_captain_191">
+		<text>スモリン</text>
+	</string>
+	<string id="lname_captain_192">
+		<text>ソロキン</text>
+	</string>
+	<string id="lname_captain_193">
+		<text>スタツュラ</text>
+	</string>
+	<string id="lname_captain_194">
+		<text>ステプチン</text>
+	</string>
+	<string id="lname_captain_195">
+		<text>スチチンスキー</text>
+	</string>
+	<string id="lname_captain_196">
+		<text>スイクラ</text>
+	</string>
+	<string id="lname_captain_197">
+		<text>タルナフスキー</text>
+	</string>
+	<string id="lname_captain_198">
+		<text>タタルチュク</text>
+	</string>
+	<string id="lname_captain_199">
+		<text>チムチュク</text>
+	</string>
+	<string id="lname_captain_2">
+		<text>アンドレイチュク</text>
+	</string>
+	<string id="lname_captain_20">
+		<text>ボイチェンコ</text>
+	</string>
+	<string id="lname_captain_21">
+		<text>ボルデスクル</text>
+	</string>
+	<string id="lname_captain_22">
+		<text>ボンダレフ</text>
+	</string>
+	<string id="lname_captain_23">
+		<text>ボリソフ</text>
+	</string>
+	<string id="lname_captain_24">
+		<text>ブリチ</text>
+	</string>
+	<string id="lname_captain_25">
+		<text>ブロンシュテイン</text>
+	</string>
+	<string id="lname_captain_26">
+		<text>ブリャク</text>
+	</string>
+	<string id="lname_captain_27">
+		<text>ブトゥリン</text>
+	</string>
+	<string id="lname_captain_28">
+		<text>ビャロ</text>
+	</string>
+	<string id="lname_captain_29">
+		<text>ヴァレンチノフ</text>
+	</string>
+	<string id="lname_captain_3">
+		<text>アンドルシチェンコ</text>
+	</string>
+	<string id="lname_captain_30">
+		<text>ヴァシリエフ</text>
+	</string>
+	<string id="lname_captain_31">
+		<text>ヴェセロフ</text>
+	</string>
+	<string id="lname_captain_32">
+		<text>ヴィノグラドフ</text>
+	</string>
+	<string id="lname_captain_33">
+		<text>ヴォヴネンコ</text>
+	</string>
+	<string id="lname_captain_34">
+		<text>ヴォランチュク</text>
+	</string>
+	<string id="lname_captain_35">
+		<text>ヴォロダリ</text>
+	</string>
+	<string id="lname_captain_36">
+		<text>ヴォロシン</text>
+	</string>
+	<string id="lname_captain_37">
+		<text>ヴォロンツォフ</text>
+	</string>
+	<string id="lname_captain_38">
+		<text>ヴォロハエフ</text>
+	</string>
+	<string id="lname_captain_39">
+		<text>ヴィユシンスキー</text>
+	</string>
+	<string id="lname_captain_4">
+		<text>アニシイェフ</text>
+	</string>
+	<string id="lname_captain_40">
+		<text>ガルキン</text>
+	</string>
+	<string id="lname_captain_41">
+		<text>ガンジュク</text>
+	</string>
+	<string id="lname_captain_42">
+		<text>ガルコヴェンコ</text>
+	</string>
+	<string id="lname_captain_43">
+		<text>ガルクシャ</text>
+	</string>
+	<string id="lname_captain_44">
+		<text>ゲオルゴフ</text>
+	</string>
+	<string id="lname_captain_45">
+		<text>グレボフスキー</text>
+	</string>
+	<string id="lname_captain_46">
+		<text>グナテュク</text>
+	</string>
+	<string id="lname_captain_47">
+		<text>ゴンチャレンコ</text>
+	</string>
+	<string id="lname_captain_48">
+		<text>ゴルジエンコ</text>
+	</string>
+	<string id="lname_captain_49">
+		<text>ゴルレヴォイ</text>
+	</string>
+	<string id="lname_captain_5">
+		<text>アルダシェフ</text>
+	</string>
+	<string id="lname_captain_50">
+		<text>ゴロヒン</text>
+	</string>
+	<string id="lname_captain_51">
+		<text>ゴリュノフ</text>
+	</string>
+	<string id="lname_captain_52">
+		<text>グレベニュク</text>
+	</string>
+	<string id="lname_captain_53">
+		<text>グリツァエンコ</text>
+	</string>
+	<string id="lname_captain_54">
+		<text>グリツァイ</text>
+	</string>
+	<string id="lname_captain_55">
+		<text>グリツェンコフ</text>
+	</string>
+	<string id="lname_captain_56">
+		<text>グリシャチョフ</text>
+	</string>
+	<string id="lname_captain_57">
+		<text>グリシチュク</text>
+	</string>
+	<string id="lname_captain_58">
+		<text>グバル</text>
+	</string>
+	<string id="lname_captain_59">
+		<text>グニコ</text>
+	</string>
+	<string id="lname_captain_6">
+		<text>バビチ</text>
+	</string>
+	<string id="lname_captain_60">
+		<text>グレヴィチ</text>
+	</string>
+	<string id="lname_captain_61">
+		<text>デニセンコ</text>
+	</string>
+	<string id="lname_captain_62">
+		<text>ドヴガリュク</text>
+	</string>
+	<string id="lname_captain_63">
+		<text>ドムブリク</text>
+	</string>
+	<string id="lname_captain_64">
+		<text>ドツェンコ</text>
+	</string>
+	<string id="lname_captain_65">
+		<text>ドロズドゥシュ</text>
+	</string>
+	<string id="lname_captain_66">
+		<text>ドゥベンチュク</text>
+	</string>
+	<string id="lname_captain_67">
+		<text>ドゥドロフ</text>
+	</string>
+	<string id="lname_captain_68">
+		<text>ドゥカ</text>
+	</string>
+	<string id="lname_captain_69">
+		<text>ドゥムコ</text>
+	</string>
+	<string id="lname_captain_7">
+		<text>バラン</text>
+	</string>
+	<string id="lname_captain_70">
+		<text>ドゥナエフ</text>
+	</string>
+	<string id="lname_captain_71">
+		<text>ドゥイクロフ</text>
+	</string>
+	<string id="lname_captain_72">
+		<text>エロフェエフ</text>
+	</string>
+	<string id="lname_captain_73">
+		<text>エフレモフ</text>
+	</string>
+	<string id="lname_captain_74">
+		<text>ジャベンコ</text>
+	</string>
+	<string id="lname_captain_75">
+		<text>ジムイエフ</text>
+	</string>
+	<string id="lname_captain_76">
+		<text>ジュラコフスキー</text>
+	</string>
+	<string id="lname_captain_77">
+		<text>ザブイヤゴダ</text>
+	</string>
+	<string id="lname_captain_78">
+		<text>ザゴロドニュク</text>
+	</string>
+	<string id="lname_captain_79">
+		<text>ザモセンチュク</text>
+	</string>
+	<string id="lname_captain_8">
+		<text>バラノフ</text>
+	</string>
+	<string id="lname_captain_80">
+		<text>ザルビン</text>
+	</string>
+	<string id="lname_captain_81">
+		<text>ザハリン</text>
+	</string>
+	<string id="lname_captain_82">
+		<text>ズヴォンニツキー</text>
+	</string>
+	<string id="lname_captain_83">
+		<text>ジノヴィエフ</text>
+	</string>
+	<string id="lname_captain_84">
+		<text>ゾゾ</text>
+	</string>
+	<string id="lname_captain_85">
+		<text>ゾロタリ</text>
+	</string>
+	<string id="lname_captain_86">
+		<text>ズバレフ</text>
+	</string>
+	<string id="lname_captain_87">
+		<text>ズブコフ</text>
+	</string>
+	<string id="lname_captain_88">
+		<text>イワノフ</text>
+	</string>
+	<string id="lname_captain_89">
+		<text>イグナテンコ</text>
+	</string>
+	<string id="lname_captain_9">
+		<text>バラノフスキー</text>
+	</string>
+	<string id="lname_captain_90">
+		<text>イジェンコ</text>
+	</string>
+	<string id="lname_captain_91">
+		<text>イシチュク</text>
+	</string>
+	<string id="lname_captain_92">
+		<text>カザコフ</text>
+	</string>
+	<string id="lname_captain_93">
+		<text>カザンツェフ</text>
+	</string>
+	<string id="lname_captain_94">
+		<text>カンドゥイバブコ</text>
+	</string>
+	<string id="lname_captain_95">
+		<text>カプカ</text>
+	</string>
+	<string id="lname_captain_96">
+		<text>カプスチャンコ</text>
+	</string>
+	<string id="lname_captain_97">
+		<text>カツ</text>
+	</string>
+	<string id="lname_captain_98">
+		<text>キカビゼ</text>
+	</string>
+	<string id="lname_captain_99">
+		<text>ガツラ</text>
+	</string>
+	<string id="lname_lieutenant_0">
+		<text>アブドゥルフマノフ</text>
+	</string>
+	<string id="lname_lieutenant_1">
+		<text>アルトゥインニク</text>
+	</string>
+	<string id="lname_lieutenant_10">
+		<text>バルサク</text>
+	</string>
+	<string id="lname_lieutenant_100">
+		<text>キレエフ</text>
+	</string>
+	<string id="lname_lieutenant_101">
+		<text>クリメンコ</text>
+	</string>
+	<string id="lname_lieutenant_102">
+		<text>コヴァリチュク</text>
+	</string>
+	<string id="lname_lieutenant_103">
+		<text>コエフ</text>
+	</string>
+	<string id="lname_lieutenant_104">
+		<text>コズロフ</text>
+	</string>
+	<string id="lname_lieutenant_105">
+		<text>コロンタリョフ</text>
+	</string>
+	<string id="lname_lieutenant_106">
+		<text>コロンタリ</text>
+	</string>
+	<string id="lname_lieutenant_107">
+		<text>コンドラテンコ</text>
+	</string>
+	<string id="lname_lieutenant_108">
+		<text>コルキン</text>
+	</string>
+	<string id="lname_lieutenant_109">
+		<text>コルネエフ</text>
+	</string>
+	<string id="lname_lieutenant_11">
+		<text>バウル</text>
+	</string>
+	<string id="lname_lieutenant_110">
+		<text>クラフチェンコ</text>
+	</string>
+	<string id="lname_lieutenant_111">
+		<text>クリヴダ</text>
+	</string>
+	<string id="lname_lieutenant_112">
+		<text>クリヴォハトスキー</text>
+	</string>
+	<string id="lname_lieutenant_113">
+		<text>クズネツォフ</text>
+	</string>
+	<string id="lname_lieutenant_114">
+		<text>クジミチ</text>
+	</string>
+	<string id="lname_lieutenant_115">
+		<text>クジャキン</text>
+	</string>
+	<string id="lname_lieutenant_116">
+		<text>クリチトスキー</text>
+	</string>
+	<string id="lname_lieutenant_117">
+		<text>クンツェフ</text>
+	</string>
+	<string id="lname_lieutenant_118">
+		<text>クルヴィツ</text>
+	</string>
+	<string id="lname_lieutenant_119">
+		<text>クチェルク</text>
+	</string>
+	<string id="lname_lieutenant_12">
+		<text>バシャコフ</text>
+	</string>
+	<string id="lname_lieutenant_120">
+		<text>クシュナリョフ</text>
+	</string>
+	<string id="lname_lieutenant_121">
+		<text>カハラゼ</text>
+	</string>
+	<string id="lname_lieutenant_122">
+		<text>ラヴリク</text>
+	</string>
+	<string id="lname_lieutenant_123">
+		<text>ラヴロフ</text>
+	</string>
+	<string id="lname_lieutenant_124">
+		<text>リフシツ</text>
+	</string>
+	<string id="lname_lieutenant_125">
+		<text>リシチャンスキー</text>
+	</string>
+	<string id="lname_lieutenant_126">
+		<text>リトヴィン</text>
+	</string>
+	<string id="lname_lieutenant_127">
+		<text>ルイマレンコ</text>
+	</string>
+	<string id="lname_lieutenant_128">
+		<text>マゼーパ</text>
+	</string>
+	<string id="lname_lieutenant_129">
+		<text>マカレンコ</text>
+	</string>
+	<string id="lname_lieutenant_13">
+		<text>バシュマコフ</text>
+	</string>
+	<string id="lname_lieutenant_130">
+		<text>マリツェフ</text>
+	</string>
+	<string id="lname_lieutenant_131">
+		<text>ママエフ</text>
+	</string>
+	<string id="lname_lieutenant_132">
+		<text>メルズリャエフ</text>
+	</string>
+	<string id="lname_lieutenant_133">
+		<text>ミリチェンコ</text>
+	</string>
+	<string id="lname_lieutenant_134">
+		<text>ミロニュク</text>
+	</string>
+	<string id="lname_lieutenant_135">
+		<text>モレル</text>
+	</string>
+	<string id="lname_lieutenant_136">
+		<text>モロゾフ</text>
+	</string>
+	<string id="lname_lieutenant_137">
+		<text>モストヴォイ</text>
+	</string>
+	<string id="lname_lieutenant_138">
+		<text>ムンチャン</text>
+	</string>
+	<string id="lname_lieutenant_139">
+		<text>ムハメドフ</text>
+	</string>
+	<string id="lname_lieutenant_14">
+		<text>ベシェヴリー</text>
+	</string>
+	<string id="lname_lieutenant_140">
+		<text>ムイシコフ</text>
+	</string>
+	<string id="lname_lieutenant_141">
+		<text>ナヴロツキー</text>
+	</string>
+	<string id="lname_lieutenant_142">
+		<text>ネプリツキー</text>
+	</string>
+	<string id="lname_lieutenant_143">
+		<text>ニカノロフ</text>
+	</string>
+	<string id="lname_lieutenant_144">
+		<text>ニケシン</text>
+	</string>
+	<string id="lname_lieutenant_145">
+		<text>ニクリン</text>
+	</string>
+	<string id="lname_lieutenant_146">
+		<text>ノヴィコフ</text>
+	</string>
+	<string id="lname_lieutenant_147">
+		<text>ノルジエフ</text>
+	</string>
+	<string id="lname_lieutenant_148">
+		<text>ノサニ</text>
+	</string>
+	<string id="lname_lieutenant_149">
+		<text>オポレフ</text>
+	</string>
+	<string id="lname_lieutenant_15">
+		<text>ビノエフ</text>
+	</string>
+	<string id="lname_lieutenant_150">
+		<text>オルレヴィチ</text>
+	</string>
+	<string id="lname_lieutenant_151">
+		<text>オルロフ</text>
+	</string>
+	<string id="lname_lieutenant_152">
+		<text>ペトケヴィチ</text>
+	</string>
+	<string id="lname_lieutenant_153">
+		<text>ペトレンコ</text>
+	</string>
+	<string id="lname_lieutenant_154">
+		<text>ペトロフ</text>
+	</string>
+	<string id="lname_lieutenant_155">
+		<text>プロヘンコ</text>
+	</string>
+	<string id="lname_lieutenant_156">
+		<text>ポジャチェフ</text>
+	</string>
+	<string id="lname_lieutenant_157">
+		<text>ポリャニン</text>
+	</string>
+	<string id="lname_lieutenant_158">
+		<text>ポプラフスキー</text>
+	</string>
+	<string id="lname_lieutenant_159">
+		<text>ポポフ</text>
+	</string>
+	<string id="lname_lieutenant_16">
+		<text>ブリノフ</text>
+	</string>
+	<string id="lname_lieutenant_160">
+		<text>ポルトヌイフ</text>
+	</string>
+	<string id="lname_lieutenant_161">
+		<text>プラソロフ</text>
+	</string>
+	<string id="lname_lieutenant_162">
+		<text>プロコペンコ</text>
+	</string>
+	<string id="lname_lieutenant_163">
+		<text>プロスクリン</text>
+	</string>
+	<string id="lname_lieutenant_164">
+		<text>プロツェンコ</text>
+	</string>
+	<string id="lname_lieutenant_165">
+		<text>プルドフ</text>
+	</string>
+	<string id="lname_lieutenant_166">
+		<text>プストヴァル</text>
+	</string>
+	<string id="lname_lieutenant_167">
+		<text>プチェク</text>
+	</string>
+	<string id="lname_lieutenant_168">
+		<text>ラビノヴィチ</text>
+	</string>
+	<string id="lname_lieutenant_169">
+		<text>ラドケヴィチ</text>
+	</string>
+	<string id="lname_lieutenant_17">
+		<text>ボブロフ</text>
+	</string>
+	<string id="lname_lieutenant_170">
+		<text>レズン</text>
+	</string>
+	<string id="lname_lieutenant_171">
+		<text>ロゴザ</text>
+	</string>
+	<string id="lname_lieutenant_172">
+		<text>ロドニャンスキー</text>
+	</string>
+	<string id="lname_lieutenant_173">
+		<text>ロタニ</text>
+	</string>
+	<string id="lname_lieutenant_174">
+		<text>ルブリョフ</text>
+	</string>
+	<string id="lname_lieutenant_175">
+		<text>ルジク</text>
+	</string>
+	<string id="lname_lieutenant_176">
+		<text>ルサノフ</text>
+	</string>
+	<string id="lname_lieutenant_177">
+		<text>ルイチャギルスキー</text>
+	</string>
+	<string id="lname_lieutenant_178">
+		<text>サフチェンコ</text>
+	</string>
+	<string id="lname_lieutenant_179">
+		<text>サフチュク</text>
+	</string>
+	<string id="lname_lieutenant_18">
+		<text>ボグダノフ</text>
+	</string>
+	<string id="lname_lieutenant_180">
+		<text>サギトフ</text>
+	</string>
+	<string id="lname_lieutenant_181">
+		<text>スヴィリドフ</text>
+	</string>
+	<string id="lname_lieutenant_182">
+		<text>セドゥイフ</text>
+	</string>
+	<string id="lname_lieutenant_183">
+		<text>セレダ</text>
+	</string>
+	<string id="lname_lieutenant_184">
+		<text>シドレンコ</text>
+	</string>
+	<string id="lname_lieutenant_185">
+		<text>シドロフ</text>
+	</string>
+	<string id="lname_lieutenant_186">
+		<text>シニー</text>
+	</string>
+	<string id="lname_lieutenant_187">
+		<text>シニツィン</text>
+	</string>
+	<string id="lname_lieutenant_188">
+		<text>スカメイカ</text>
+	</string>
+	<string id="lname_lieutenant_189">
+		<text>スルツキー</text>
+	</string>
+	<string id="lname_lieutenant_19">
+		<text>ボイコ</text>
+	</string>
+	<string id="lname_lieutenant_190">
+		<text>スメロフ</text>
+	</string>
+	<string id="lname_lieutenant_191">
+		<text>スモリー</text>
+	</string>
+	<string id="lname_lieutenant_192">
+		<text>ソロキン</text>
+	</string>
+	<string id="lname_lieutenant_193">
+		<text>スタツュラ</text>
+	</string>
+	<string id="lname_lieutenant_194">
+		<text>ステプチン</text>
+	</string>
+	<string id="lname_lieutenant_195">
+		<text>スチチンスキー</text>
+	</string>
+	<string id="lname_lieutenant_196">
+		<text>スイクラ</text>
+	</string>
+	<string id="lname_lieutenant_197">
+		<text>タルナフスキー</text>
+	</string>
+	<string id="lname_lieutenant_198">
+		<text>タタルチュク</text>
+	</string>
+	<string id="lname_lieutenant_199">
+		<text>チムチュク</text>
+	</string>
+	<string id="lname_lieutenant_2">
+		<text>アンドレイチュク</text>
+	</string>
+	<string id="lname_lieutenant_20">
+		<text>ボイチェンコ</text>
+	</string>
+	<string id="lname_lieutenant_21">
+		<text>ボルデスクル</text>
+	</string>
+	<string id="lname_lieutenant_22">
+		<text>ボンダレフ</text>
+	</string>
+	<string id="lname_lieutenant_23">
+		<text>ボリソフ</text>
+	</string>
+	<string id="lname_lieutenant_24">
+		<text>ブリチ</text>
+	</string>
+	<string id="lname_lieutenant_25">
+		<text>ブロンシュテイン</text>
+	</string>
+	<string id="lname_lieutenant_26">
+		<text>ブリャク</text>
+	</string>
+	<string id="lname_lieutenant_27">
+		<text>ブトゥリン</text>
+	</string>
+	<string id="lname_lieutenant_28">
+		<text>ビャロ</text>
+	</string>
+	<string id="lname_lieutenant_29">
+		<text>ヴァレンチノフ</text>
+	</string>
+	<string id="lname_lieutenant_3">
+		<text>アンドルシチェンコ</text>
+	</string>
+	<string id="lname_lieutenant_30">
+		<text>ヴァシリエフ</text>
+	</string>
+	<string id="lname_lieutenant_31">
+		<text>ヴェセロフ</text>
+	</string>
+	<string id="lname_lieutenant_32">
+		<text>ヴィノグラドフ</text>
+	</string>
+	<string id="lname_lieutenant_33">
+		<text>ヴォヴネンコ</text>
+	</string>
+	<string id="lname_lieutenant_34">
+		<text>ヴォランチュク</text>
+	</string>
+	<string id="lname_lieutenant_35">
+		<text>ヴォロダリ</text>
+	</string>
+	<string id="lname_lieutenant_36">
+		<text>ヴォロシン</text>
+	</string>
+	<string id="lname_lieutenant_37">
+		<text>ヴォロンツォフ</text>
+	</string>
+	<string id="lname_lieutenant_38">
+		<text>ヴォロハエフ</text>
+	</string>
+	<string id="lname_lieutenant_39">
+		<text>ヴィユシンスキー</text>
+	</string>
+	<string id="lname_lieutenant_4">
+		<text>アニシイェフ</text>
+	</string>
+	<string id="lname_lieutenant_40">
+		<text>ガルキン</text>
+	</string>
+	<string id="lname_lieutenant_41">
+		<text>ガンジュク</text>
+	</string>
+	<string id="lname_lieutenant_42">
+		<text>ガルコヴェンコ</text>
+	</string>
+	<string id="lname_lieutenant_43">
+		<text>ガルクシャ</text>
+	</string>
+	<string id="lname_lieutenant_44">
+		<text>ゲオルゴフ</text>
+	</string>
+	<string id="lname_lieutenant_45">
+		<text>グレボフスキー</text>
+	</string>
+	<string id="lname_lieutenant_46">
+		<text>グナテュク</text>
+	</string>
+	<string id="lname_lieutenant_47">
+		<text>ゴンチャレンコ</text>
+	</string>
+	<string id="lname_lieutenant_48">
+		<text>ゴルジエンコ</text>
+	</string>
+	<string id="lname_lieutenant_49">
+		<text>ゴルレヴォイ</text>
+	</string>
+	<string id="lname_lieutenant_5">
+		<text>アルダシェフ</text>
+	</string>
+	<string id="lname_lieutenant_50">
+		<text>ゴロヒン</text>
+	</string>
+	<string id="lname_lieutenant_51">
+		<text>ゴリュノフ</text>
+	</string>
+	<string id="lname_lieutenant_52">
+		<text>グレベニュク</text>
+	</string>
+	<string id="lname_lieutenant_53">
+		<text>グリツァエンコ</text>
+	</string>
+	<string id="lname_lieutenant_54">
+		<text>グリツァイ</text>
+	</string>
+	<string id="lname_lieutenant_55">
+		<text>グリツェンコフ</text>
+	</string>
+	<string id="lname_lieutenant_56">
+		<text>グリシャチョフ</text>
+	</string>
+	<string id="lname_lieutenant_57">
+		<text>グリシチュク</text>
+	</string>
+	<string id="lname_lieutenant_58">
+		<text>グバル</text>
+	</string>
+	<string id="lname_lieutenant_59">
+		<text>グニコ</text>
+	</string>
+	<string id="lname_lieutenant_6">
+		<text>バビチ</text>
+	</string>
+	<string id="lname_lieutenant_60">
+		<text>グレヴィチ</text>
+	</string>
+	<string id="lname_lieutenant_61">
+		<text>デニセンコ</text>
+	</string>
+	<string id="lname_lieutenant_62">
+		<text>ドヴガリュク</text>
+	</string>
+	<string id="lname_lieutenant_63">
+		<text>ドムブリク</text>
+	</string>
+	<string id="lname_lieutenant_64">
+		<text>ドツェンコ</text>
+	</string>
+	<string id="lname_lieutenant_65">
+		<text>ドロズドゥシュ</text>
+	</string>
+	<string id="lname_lieutenant_66">
+		<text>ドゥベンチュク</text>
+	</string>
+	<string id="lname_lieutenant_67">
+		<text>ドゥドロフ</text>
+	</string>
+	<string id="lname_lieutenant_68">
+		<text>ドゥカ</text>
+	</string>
+	<string id="lname_lieutenant_69">
+		<text>ドゥムコ</text>
+	</string>
+	<string id="lname_lieutenant_7">
+		<text>バラン</text>
+	</string>
+	<string id="lname_lieutenant_70">
+		<text>ドゥナエフ</text>
+	</string>
+	<string id="lname_lieutenant_71">
+		<text>ドゥイクロフ</text>
+	</string>
+	<string id="lname_lieutenant_72">
+		<text>エロフェエフ</text>
+	</string>
+	<string id="lname_lieutenant_73">
+		<text>エフレモフ</text>
+	</string>
+	<string id="lname_lieutenant_74">
+		<text>ジャベンコ</text>
+	</string>
+	<string id="lname_lieutenant_75">
+		<text>ジムイエフ</text>
+	</string>
+	<string id="lname_lieutenant_76">
+		<text>ジュラコフスキー</text>
+	</string>
+	<string id="lname_lieutenant_77">
+		<text>ザブイヤゴダ</text>
+	</string>
+	<string id="lname_lieutenant_78">
+		<text>ザゴロドニュク</text>
+	</string>
+	<string id="lname_lieutenant_79">
+		<text>ザモセンチュク</text>
+	</string>
+	<string id="lname_lieutenant_8">
+		<text>バラノフ</text>
+	</string>
+	<string id="lname_lieutenant_80">
+		<text>ザルビン</text>
+	</string>
+	<string id="lname_lieutenant_81">
+		<text>ザハリン</text>
+	</string>
+	<string id="lname_lieutenant_82">
+		<text>ズヴォンニツキー</text>
+	</string>
+	<string id="lname_lieutenant_83">
+		<text>ジノヴィエフ</text>
+	</string>
+	<string id="lname_lieutenant_84">
+		<text>ゾゾ</text>
+	</string>
+	<string id="lname_lieutenant_85">
+		<text>ゾロタリ</text>
+	</string>
+	<string id="lname_lieutenant_86">
+		<text>ズバレフ</text>
+	</string>
+	<string id="lname_lieutenant_87">
+		<text>ズブコフ</text>
+	</string>
+	<string id="lname_lieutenant_88">
+		<text>イワノフ</text>
+	</string>
+	<string id="lname_lieutenant_89">
+		<text>イグナテンコ</text>
+	</string>
+	<string id="lname_lieutenant_9">
+		<text>バラノフスキー</text>
+	</string>
+	<string id="lname_lieutenant_90">
+		<text>イジェンコ</text>
+	</string>
+	<string id="lname_lieutenant_91">
+		<text>イシチュク</text>
+	</string>
+	<string id="lname_lieutenant_92">
+		<text>カザコフ</text>
+	</string>
+	<string id="lname_lieutenant_93">
+		<text>カザンツェフ</text>
+	</string>
+	<string id="lname_lieutenant_94">
+		<text>カンドゥイバブコ</text>
+	</string>
+	<string id="lname_lieutenant_95">
+		<text>カプカ</text>
+	</string>
+	<string id="lname_lieutenant_96">
+		<text>カプスチャンコ</text>
+	</string>
+	<string id="lname_lieutenant_97">
+		<text>カツ</text>
+	</string>
+	<string id="lname_lieutenant_98">
+		<text>キカビゼ</text>
+	</string>
+	<string id="lname_lieutenant_99">
+		<text>ガツラ</text>
+	</string>
+	<string id="lname_private_0">
+		<text>アブドゥルフマノフ</text>
+	</string>
+	<string id="lname_private_1">
+		<text>アルトゥインニク</text>
+	</string>
+	<string id="lname_private_10">
+		<text>バルサク</text>
+	</string>
+	<string id="lname_private_100">
+		<text>キレエフ</text>
+	</string>
+	<string id="lname_private_101">
+		<text>クリメンコ</text>
+	</string>
+	<string id="lname_private_102">
+		<text>コヴァリチュク</text>
+	</string>
+	<string id="lname_private_103">
+		<text>コエフ</text>
+	</string>
+	<string id="lname_private_104">
+		<text>コズロフ</text>
+	</string>
+	<string id="lname_private_105">
+		<text>コロンタリョフ</text>
+	</string>
+	<string id="lname_private_106">
+		<text>コロンタリ</text>
+	</string>
+	<string id="lname_private_107">
+		<text>コンドラテンコ</text>
+	</string>
+	<string id="lname_private_108">
+		<text>コルキン</text>
+	</string>
+	<string id="lname_private_109">
+		<text>コルネエフ</text>
+	</string>
+	<string id="lname_private_11">
+		<text>バウル</text>
+	</string>
+	<string id="lname_private_110">
+		<text>クラフチェンコ</text>
+	</string>
+	<string id="lname_private_111">
+		<text>クリヴダ</text>
+	</string>
+	<string id="lname_private_112">
+		<text>クリヴォハトスキー</text>
+	</string>
+	<string id="lname_private_113">
+		<text>クズネツォフ</text>
+	</string>
+	<string id="lname_private_114">
+		<text>クジミチ</text>
+	</string>
+	<string id="lname_private_115">
+		<text>クジャキン</text>
+	</string>
+	<string id="lname_private_116">
+		<text>クリチトスキー</text>
+	</string>
+	<string id="lname_private_117">
+		<text>クンツェフ</text>
+	</string>
+	<string id="lname_private_118">
+		<text>クルヴィツ</text>
+	</string>
+	<string id="lname_private_119">
+		<text>クチェルク</text>
+	</string>
+	<string id="lname_private_12">
+		<text>バシャコフ</text>
+	</string>
+	<string id="lname_private_120">
+		<text>クシュナリョフ</text>
+	</string>
+	<string id="lname_private_121">
+		<text>カハラゼ</text>
+	</string>
+	<string id="lname_private_122">
+		<text>ラヴリク</text>
+	</string>
+	<string id="lname_private_123">
+		<text>ラヴロフ</text>
+	</string>
+	<string id="lname_private_124">
+		<text>リフシツ</text>
+	</string>
+	<string id="lname_private_125">
+		<text>リシチャンスキー</text>
+	</string>
+	<string id="lname_private_126">
+		<text>リトヴィン</text>
+	</string>
+	<string id="lname_private_127">
+		<text>ルイマレンコ</text>
+	</string>
+	<string id="lname_private_128">
+		<text>マゼーパ</text>
+	</string>
+	<string id="lname_private_129">
+		<text>マカレンコ</text>
+	</string>
+	<string id="lname_private_13">
+		<text>バシュマコフ</text>
+	</string>
+	<string id="lname_private_130">
+		<text>マリツェフ</text>
+	</string>
+	<string id="lname_private_131">
+		<text>ママエフ</text>
+	</string>
+	<string id="lname_private_132">
+		<text>メルズリャエフ</text>
+	</string>
+	<string id="lname_private_133">
+		<text>ミリチェンコ</text>
+	</string>
+	<string id="lname_private_134">
+		<text>ミロニュク</text>
+	</string>
+	<string id="lname_private_135">
+		<text>モレル</text>
+	</string>
+	<string id="lname_private_136">
+		<text>モロゾフ</text>
+	</string>
+	<string id="lname_private_137">
+		<text>モストヴォイ</text>
+	</string>
+	<string id="lname_private_138">
+		<text>ムンチャン</text>
+	</string>
+	<string id="lname_private_139">
+		<text>ムハメドフ</text>
+	</string>
+	<string id="lname_private_14">
+		<text>ベシェヴリー</text>
+	</string>
+	<string id="lname_private_140">
+		<text>ムイシコフ</text>
+	</string>
+	<string id="lname_private_141">
+		<text>ナヴロツキー</text>
+	</string>
+	<string id="lname_private_142">
+		<text>ネプリツキー</text>
+	</string>
+	<string id="lname_private_143">
+		<text>ニカノロフ</text>
+	</string>
+	<string id="lname_private_144">
+		<text>ニケシン</text>
+	</string>
+	<string id="lname_private_145">
+		<text>ニクリン</text>
+	</string>
+	<string id="lname_private_146">
+		<text>ノヴィコフ</text>
+	</string>
+	<string id="lname_private_147">
+		<text>ノルジエフ</text>
+	</string>
+	<string id="lname_private_148">
+		<text>ノサニ</text>
+	</string>
+	<string id="lname_private_149">
+		<text>オポレフ</text>
+	</string>
+	<string id="lname_private_15">
+		<text>ビノエフ</text>
+	</string>
+	<string id="lname_private_150">
+		<text>オルレヴィチ</text>
+	</string>
+	<string id="lname_private_151">
+		<text>オルロフ</text>
+	</string>
+	<string id="lname_private_152">
+		<text>ペトケヴィチ</text>
+	</string>
+	<string id="lname_private_153">
+		<text>ペトレンコ</text>
+	</string>
+	<string id="lname_private_154">
+		<text>ペトロフ</text>
+	</string>
+	<string id="lname_private_155">
+		<text>プロヘンコ</text>
+	</string>
+	<string id="lname_private_156">
+		<text>ポジャチェフ</text>
+	</string>
+	<string id="lname_private_157">
+		<text>ポリャニン</text>
+	</string>
+	<string id="lname_private_158">
+		<text>ポプラフスキー</text>
+	</string>
+	<string id="lname_private_159">
+		<text>ポポフ</text>
+	</string>
+	<string id="lname_private_16">
+		<text>ブリノフ</text>
+	</string>
+	<string id="lname_private_160">
+		<text>ポルトヌイフ</text>
+	</string>
+	<string id="lname_private_161">
+		<text>プラソロフ</text>
+	</string>
+	<string id="lname_private_162">
+		<text>プロコペンコ</text>
+	</string>
+	<string id="lname_private_163">
+		<text>プロスクリン</text>
+	</string>
+	<string id="lname_private_164">
+		<text>プロツェンコ</text>
+	</string>
+	<string id="lname_private_165">
+		<text>プルドフ</text>
+	</string>
+	<string id="lname_private_166">
+		<text>プストヴァル</text>
+	</string>
+	<string id="lname_private_167">
+		<text>プチェク</text>
+	</string>
+	<string id="lname_private_168">
+		<text>ラビノヴィチ</text>
+	</string>
+	<string id="lname_private_169">
+		<text>ラドケヴィチ</text>
+	</string>
+	<string id="lname_private_17">
+		<text>ボブロフ</text>
+	</string>
+	<string id="lname_private_170">
+		<text>レズン</text>
+	</string>
+	<string id="lname_private_171">
+		<text>ロゴザ</text>
+	</string>
+	<string id="lname_private_172">
+		<text>ロドニャンスキー</text>
+	</string>
+	<string id="lname_private_173">
+		<text>ロタニ</text>
+	</string>
+	<string id="lname_private_174">
+		<text>ルブリョフ</text>
+	</string>
+	<string id="lname_private_175">
+		<text>ルジク</text>
+	</string>
+	<string id="lname_private_176">
+		<text>ルサノフ</text>
+	</string>
+	<string id="lname_private_177">
+		<text>ルイチャギルスキー</text>
+	</string>
+	<string id="lname_private_178">
+		<text>サフチェンコ</text>
+	</string>
+	<string id="lname_private_179">
+		<text>サフチュク</text>
+	</string>
+	<string id="lname_private_18">
+		<text>ボグダノフ</text>
+	</string>
+	<string id="lname_private_180">
+		<text>サギトフ</text>
+	</string>
+	<string id="lname_private_181">
+		<text>スヴィリドフ</text>
+	</string>
+	<string id="lname_private_182">
+		<text>セドゥイフ</text>
+	</string>
+	<string id="lname_private_183">
+		<text>セレダ</text>
+	</string>
+	<string id="lname_private_184">
+		<text>シドレンコ</text>
+	</string>
+	<string id="lname_private_185">
+		<text>シドロフ</text>
+	</string>
+	<string id="lname_private_186">
+		<text>シニー</text>
+	</string>
+	<string id="lname_private_187">
+		<text>シニツィン</text>
+	</string>
+	<string id="lname_private_188">
+		<text>スカメイカ</text>
+	</string>
+	<string id="lname_private_189">
+		<text>スルツキー</text>
+	</string>
+	<string id="lname_private_19">
+		<text>ボイコ</text>
+	</string>
+	<string id="lname_private_190">
+		<text>スメロフ</text>
+	</string>
+	<string id="lname_private_191">
+		<text>スモリー</text>
+	</string>
+	<string id="lname_private_192">
+		<text>ソロキン</text>
+	</string>
+	<string id="lname_private_193">
+		<text>スタツュラ</text>
+	</string>
+	<string id="lname_private_194">
+		<text>ステプチン</text>
+	</string>
+	<string id="lname_private_195">
+		<text>スチチンスキー</text>
+	</string>
+	<string id="lname_private_196">
+		<text>スイクラ</text>
+	</string>
+	<string id="lname_private_197">
+		<text>タルナフスキー</text>
+	</string>
+	<string id="lname_private_198">
+		<text>タタルチュク</text>
+	</string>
+	<string id="lname_private_199">
+		<text>チムチュク</text>
+	</string>
+	<string id="lname_private_2">
+		<text>アンドレイチュク</text>
+	</string>
+	<string id="lname_private_20">
+		<text>ボイチェンコ</text>
+	</string>
+	<string id="lname_private_21">
+		<text>ボルデスクル</text>
+	</string>
+	<string id="lname_private_22">
+		<text>ボンダレフ</text>
+	</string>
+	<string id="lname_private_23">
+		<text>ボリソフ</text>
+	</string>
+	<string id="lname_private_24">
+		<text>ブリチ</text>
+	</string>
+	<string id="lname_private_25">
+		<text>ブロンシュテイン</text>
+	</string>
+	<string id="lname_private_26">
+		<text>ブリャク</text>
+	</string>
+	<string id="lname_private_27">
+		<text>ブトゥリン</text>
+	</string>
+	<string id="lname_private_28">
+		<text>ビャロ</text>
+	</string>
+	<string id="lname_private_29">
+		<text>ヴァレンチノフ</text>
+	</string>
+	<string id="lname_private_3">
+		<text>アンドルシチェンコ</text>
+	</string>
+	<string id="lname_private_30">
+		<text>ヴァシリエフ</text>
+	</string>
+	<string id="lname_private_31">
+		<text>ヴェセロフ</text>
+	</string>
+	<string id="lname_private_32">
+		<text>ヴィノグラドフ</text>
+	</string>
+	<string id="lname_private_33">
+		<text>ヴォヴネンコ</text>
+	</string>
+	<string id="lname_private_34">
+		<text>ヴォランチュク</text>
+	</string>
+	<string id="lname_private_35">
+		<text>ヴォロダリ</text>
+	</string>
+	<string id="lname_private_36">
+		<text>ヴォロシン</text>
+	</string>
+	<string id="lname_private_37">
+		<text>ヴォロンツォフ</text>
+	</string>
+	<string id="lname_private_38">
+		<text>ヴォロハエフ</text>
+	</string>
+	<string id="lname_private_39">
+		<text>ヴィユシンスキー</text>
+	</string>
+	<string id="lname_private_4">
+		<text>アニシイェフ</text>
+	</string>
+	<string id="lname_private_40">
+		<text>ガルキン</text>
+	</string>
+	<string id="lname_private_41">
+		<text>ガンジュク</text>
+	</string>
+	<string id="lname_private_42">
+		<text>ガルコヴェンコ</text>
+	</string>
+	<string id="lname_private_43">
+		<text>ガルクシャ</text>
+	</string>
+	<string id="lname_private_44">
+		<text>ゲオルゴフ</text>
+	</string>
+	<string id="lname_private_45">
+		<text>グレボフスキー</text>
+	</string>
+	<string id="lname_private_46">
+		<text>グナテュク</text>
+	</string>
+	<string id="lname_private_47">
+		<text>ゴンチャレンコ</text>
+	</string>
+	<string id="lname_private_48">
+		<text>ゴルジエンコ</text>
+	</string>
+	<string id="lname_private_49">
+		<text>ゴルレヴォイ</text>
+	</string>
+	<string id="lname_private_5">
+		<text>アルダシェフ</text>
+	</string>
+	<string id="lname_private_50">
+		<text>ゴロヒン</text>
+	</string>
+	<string id="lname_private_51">
+		<text>ゴリュノフ</text>
+	</string>
+	<string id="lname_private_52">
+		<text>グレベニュク</text>
+	</string>
+	<string id="lname_private_53">
+		<text>グリツァエンコ</text>
+	</string>
+	<string id="lname_private_54">
+		<text>グリツァイ</text>
+	</string>
+	<string id="lname_private_55">
+		<text>グリツェンコフ</text>
+	</string>
+	<string id="lname_private_56">
+		<text>グリシャチョフ</text>
+	</string>
+	<string id="lname_private_57">
+		<text>グリシチュク</text>
+	</string>
+	<string id="lname_private_58">
+		<text>グバル</text>
+	</string>
+	<string id="lname_private_59">
+		<text>グニコ</text>
+	</string>
+	<string id="lname_private_6">
+		<text>バビチ</text>
+	</string>
+	<string id="lname_private_60">
+		<text>グレヴィチ</text>
+	</string>
+	<string id="lname_private_61">
+		<text>デニセンコ</text>
+	</string>
+	<string id="lname_private_62">
+		<text>ドヴガリュク</text>
+	</string>
+	<string id="lname_private_63">
+		<text>ドムブリク</text>
+	</string>
+	<string id="lname_private_64">
+		<text>ドツェンコ</text>
+	</string>
+	<string id="lname_private_65">
+		<text>ドロズドゥシュ</text>
+	</string>
+	<string id="lname_private_66">
+		<text>ドゥベンチュク</text>
+	</string>
+	<string id="lname_private_67">
+		<text>ドゥドロフ</text>
+	</string>
+	<string id="lname_private_68">
+		<text>ドゥカ</text>
+	</string>
+	<string id="lname_private_69">
+		<text>ドゥムコ</text>
+	</string>
+	<string id="lname_private_7">
+		<text>バラン</text>
+	</string>
+	<string id="lname_private_70">
+		<text>ドゥナエフ</text>
+	</string>
+	<string id="lname_private_71">
+		<text>ドゥイクロフ</text>
+	</string>
+	<string id="lname_private_72">
+		<text>エロフェエフ</text>
+	</string>
+	<string id="lname_private_73">
+		<text>エフレモフ</text>
+	</string>
+	<string id="lname_private_74">
+		<text>ジャベンコ</text>
+	</string>
+	<string id="lname_private_75">
+		<text>ジムイエフ</text>
+	</string>
+	<string id="lname_private_76">
+		<text>ジュラコフスキー</text>
+	</string>
+	<string id="lname_private_77">
+		<text>ザブイヤゴダ</text>
+	</string>
+	<string id="lname_private_78">
+		<text>ザゴロドニュク</text>
+	</string>
+	<string id="lname_private_79">
+		<text>ザモセンチュク</text>
+	</string>
+	<string id="lname_private_8">
+		<text>バラノフ</text>
+	</string>
+	<string id="lname_private_80">
+		<text>ザルビン</text>
+	</string>
+	<string id="lname_private_81">
+		<text>ザハリン</text>
+	</string>
+	<string id="lname_private_82">
+		<text>ズヴォンニツキー</text>
+	</string>
+	<string id="lname_private_83">
+		<text>ジノヴィエフ</text>
+	</string>
+	<string id="lname_private_84">
+		<text>ゾゾ</text>
+	</string>
+	<string id="lname_private_85">
+		<text>ゾロタリ</text>
+	</string>
+	<string id="lname_private_86">
+		<text>ズバレフ</text>
+	</string>
+	<string id="lname_private_87">
+		<text>ズブコフ</text>
+	</string>
+	<string id="lname_private_88">
+		<text>イワノフ</text>
+	</string>
+	<string id="lname_private_89">
+		<text>イグナテンコ</text>
+	</string>
+	<string id="lname_private_9">
+		<text>バラノフスキー</text>
+	</string>
+	<string id="lname_private_90">
+		<text>イジェンコ</text>
+	</string>
+	<string id="lname_private_91">
+		<text>イシチュク</text>
+	</string>
+	<string id="lname_private_92">
+		<text>カザコフ</text>
+	</string>
+	<string id="lname_private_93">
+		<text>カザンツェフ</text>
+	</string>
+	<string id="lname_private_94">
+		<text>カンドゥイバブコ</text>
+	</string>
+	<string id="lname_private_95">
+		<text>カプカ</text>
+	</string>
+	<string id="lname_private_96">
+		<text>カプスチャンコ</text>
+	</string>
+	<string id="lname_private_97">
+		<text>カツ</text>
+	</string>
+	<string id="lname_private_98">
+		<text>キカビゼ</text>
+	</string>
+	<string id="lname_private_99">
+		<text>ガツラ</text>
+	</string>
+	<string id="lname_science_0">
+		<text>シナエフ</text>
+	</string>
+	<string id="lname_science_1">
+		<text>フェイゲリマン</text>
+	</string>
+	<string id="lname_science_10">
+		<text>レデンツォフ</text>
+	</string>
+	<string id="lname_science_11">
+		<text>アルフョーロフ</text>
+	</string>
+	<string id="lname_science_12">
+		<text>アンチピン</text>
+	</string>
+	<string id="lname_science_13">
+		<text>ブリノフ</text>
+	</string>
+	<string id="lname_science_14">
+		<text>ボゴモロフ</text>
+	</string>
+	<string id="lname_science_15">
+		<text>ヴァシレヴィチ</text>
+	</string>
+	<string id="lname_science_16">
+		<text>ゲシュケンベイン</text>
+	</string>
+	<string id="lname_science_17">
+		<text>ジャコノフ</text>
+	</string>
+	<string id="lname_science_18">
+		<text>エロヒン</text>
+	</string>
+	<string id="lname_science_19">
+		<text>ザイキン</text>
+	</string>
+	<string id="lname_science_2">
+		<text>ザハロフ</text>
+	</string>
+	<string id="lname_science_20">
+		<text>イフチェンコ</text>
+	</string>
+	<string id="lname_science_21">
+		<text>カバノフ</text>
+	</string>
+	<string id="lname_science_22">
+		<text>ラリン</text>
+	</string>
+	<string id="lname_science_23">
+		<text>マニコ</text>
+	</string>
+	<string id="lname_science_24">
+		<text>ミロノフ</text>
+	</string>
+	<string id="lname_science_25">
+		<text>ステパネンコ</text>
+	</string>
+	<string id="lname_science_26">
+		<text>オガネシャン</text>
+	</string>
+	<string id="lname_science_27">
+		<text>チェルノドゥブ</text>
+	</string>
+	<string id="lname_science_28">
+		<text>シロフ</text>
+	</string>
+	<string id="lname_science_3">
+		<text>チリコフ</text>
+	</string>
+	<string id="lname_science_4">
+		<text>ベリャヴィン</text>
+	</string>
+	<string id="lname_science_5">
+		<text>ファデエフ</text>
+	</string>
+	<string id="lname_science_6">
+		<text>ステクロフ</text>
+	</string>
+	<string id="lname_science_7">
+		<text>アンドレエフ</text>
+	</string>
+	<string id="lname_science_8">
+		<text>スピリン</text>
+	</string>
+	<string id="lname_science_9">
+		<text>バリトスキー</text>
+	</string>
+	<string id="lname_sergeant_0">
+		<text>アブドゥルフマノフ</text>
+	</string>
+	<string id="lname_sergeant_1">
+		<text>アルトゥインニク</text>
+	</string>
+	<string id="lname_sergeant_10">
+		<text>バルサク</text>
+	</string>
+	<string id="lname_sergeant_100">
+		<text>キレエフ</text>
+	</string>
+	<string id="lname_sergeant_101">
+		<text>クリメンコ</text>
+	</string>
+	<string id="lname_sergeant_102">
+		<text>コヴァリチュク</text>
+	</string>
+	<string id="lname_sergeant_103">
+		<text>コエフ</text>
+	</string>
+	<string id="lname_sergeant_104">
+		<text>コズロフ</text>
+	</string>
+	<string id="lname_sergeant_105">
+		<text>コロンタリョフ</text>
+	</string>
+	<string id="lname_sergeant_106">
+		<text>コロンタリ</text>
+	</string>
+	<string id="lname_sergeant_107">
+		<text>コンドラテンコ</text>
+	</string>
+	<string id="lname_sergeant_108">
+		<text>コルキン</text>
+	</string>
+	<string id="lname_sergeant_109">
+		<text>コルネエフ</text>
+	</string>
+	<string id="lname_sergeant_11">
+		<text>バウル</text>
+	</string>
+	<string id="lname_sergeant_110">
+		<text>クラフチェンコ</text>
+	</string>
+	<string id="lname_sergeant_111">
+		<text>クリヴダ</text>
+	</string>
+	<string id="lname_sergeant_112">
+		<text>クリヴォハトスキー</text>
+	</string>
+	<string id="lname_sergeant_113">
+		<text>クズネツォフ</text>
+	</string>
+	<string id="lname_sergeant_114">
+		<text>クジミチ</text>
+	</string>
+	<string id="lname_sergeant_115">
+		<text>クジャキン</text>
+	</string>
+	<string id="lname_sergeant_116">
+		<text>クリチトスキー</text>
+	</string>
+	<string id="lname_sergeant_117">
+		<text>クンツェフ</text>
+	</string>
+	<string id="lname_sergeant_118">
+		<text>クルヴィツ</text>
+	</string>
+	<string id="lname_sergeant_119">
+		<text>クチェルク</text>
+	</string>
+	<string id="lname_sergeant_12">
+		<text>バシャコフ</text>
+	</string>
+	<string id="lname_sergeant_120">
+		<text>クシュナリョフ</text>
+	</string>
+	<string id="lname_sergeant_121">
+		<text>カハラゼ</text>
+	</string>
+	<string id="lname_sergeant_122">
+		<text>ラヴリク</text>
+	</string>
+	<string id="lname_sergeant_123">
+		<text>ラヴロフ</text>
+	</string>
+	<string id="lname_sergeant_124">
+		<text>リフシツ</text>
+	</string>
+	<string id="lname_sergeant_125">
+		<text>リシチャンスキー</text>
+	</string>
+	<string id="lname_sergeant_126">
+		<text>リトヴィン</text>
+	</string>
+	<string id="lname_sergeant_127">
+		<text>ルイマレンコ</text>
+	</string>
+	<string id="lname_sergeant_128">
+		<text>マゼーパ</text>
+	</string>
+	<string id="lname_sergeant_129">
+		<text>マカレンコ</text>
+	</string>
+	<string id="lname_sergeant_13">
+		<text>バシュマコフ</text>
+	</string>
+	<string id="lname_sergeant_130">
+		<text>マリツェフ</text>
+	</string>
+	<string id="lname_sergeant_131">
+		<text>ママエフ</text>
+	</string>
+	<string id="lname_sergeant_132">
+		<text>メルズリャエフ</text>
+	</string>
+	<string id="lname_sergeant_133">
+		<text>ミリチェンコ</text>
+	</string>
+	<string id="lname_sergeant_134">
+		<text>ミロニュク</text>
+	</string>
+	<string id="lname_sergeant_135">
+		<text>モレル</text>
+	</string>
+	<string id="lname_sergeant_136">
+		<text>モロゾフ</text>
+	</string>
+	<string id="lname_sergeant_137">
+		<text>モストヴォイ</text>
+	</string>
+	<string id="lname_sergeant_138">
+		<text>ムンチャン</text>
+	</string>
+	<string id="lname_sergeant_139">
+		<text>ムハメドフ</text>
+	</string>
+	<string id="lname_sergeant_14">
+		<text>ベシェヴリー</text>
+	</string>
+	<string id="lname_sergeant_140">
+		<text>ムイシコフ</text>
+	</string>
+	<string id="lname_sergeant_141">
+		<text>ナヴロツキー</text>
+	</string>
+	<string id="lname_sergeant_142">
+		<text>ネプリツキー</text>
+	</string>
+	<string id="lname_sergeant_143">
+		<text>ニカノロフ</text>
+	</string>
+	<string id="lname_sergeant_144">
+		<text>ニケシン</text>
+	</string>
+	<string id="lname_sergeant_145">
+		<text>ニクリン</text>
+	</string>
+	<string id="lname_sergeant_146">
+		<text>ノヴィコフ</text>
+	</string>
+	<string id="lname_sergeant_147">
+		<text>ノルジエフ</text>
+	</string>
+	<string id="lname_sergeant_148">
+		<text>ノサニ</text>
+	</string>
+	<string id="lname_sergeant_149">
+		<text>オポレフ</text>
+	</string>
+	<string id="lname_sergeant_15">
+		<text>ビノエフ</text>
+	</string>
+	<string id="lname_sergeant_150">
+		<text>オルレヴィチ</text>
+	</string>
+	<string id="lname_sergeant_151">
+		<text>オルロフ</text>
+	</string>
+	<string id="lname_sergeant_152">
+		<text>ペトケヴィチ</text>
+	</string>
+	<string id="lname_sergeant_153">
+		<text>ペトレンコ</text>
+	</string>
+	<string id="lname_sergeant_154">
+		<text>ペトロフ</text>
+	</string>
+	<string id="lname_sergeant_155">
+		<text>プロヘンコ</text>
+	</string>
+	<string id="lname_sergeant_156">
+		<text>ポジャチェフ</text>
+	</string>
+	<string id="lname_sergeant_157">
+		<text>ポリャニン</text>
+	</string>
+	<string id="lname_sergeant_158">
+		<text>ポプラフスキー</text>
+	</string>
+	<string id="lname_sergeant_159">
+		<text>ポポフ</text>
+	</string>
+	<string id="lname_sergeant_16">
+		<text>ブリノフ</text>
+	</string>
+	<string id="lname_sergeant_160">
+		<text>ポルトヌイフ</text>
+	</string>
+	<string id="lname_sergeant_161">
+		<text>プラソロフ</text>
+	</string>
+	<string id="lname_sergeant_162">
+		<text>プロコペンコ</text>
+	</string>
+	<string id="lname_sergeant_163">
+		<text>プロスクリン</text>
+	</string>
+	<string id="lname_sergeant_164">
+		<text>プロツェンコ</text>
+	</string>
+	<string id="lname_sergeant_165">
+		<text>プルドフ</text>
+	</string>
+	<string id="lname_sergeant_166">
+		<text>プストヴァル</text>
+	</string>
+	<string id="lname_sergeant_167">
+		<text>プチェク</text>
+	</string>
+	<string id="lname_sergeant_168">
+		<text>ラビノヴィチ</text>
+	</string>
+	<string id="lname_sergeant_169">
+		<text>ラドケヴィチ</text>
+	</string>
+	<string id="lname_sergeant_17">
+		<text>ボブロフ</text>
+	</string>
+	<string id="lname_sergeant_170">
+		<text>レズン</text>
+	</string>
+	<string id="lname_sergeant_171">
+		<text>ロゴザ</text>
+	</string>
+	<string id="lname_sergeant_172">
+		<text>ロドニャンスキー</text>
+	</string>
+	<string id="lname_sergeant_173">
+		<text>ロタニ</text>
+	</string>
+	<string id="lname_sergeant_174">
+		<text>ルブリョフ</text>
+	</string>
+	<string id="lname_sergeant_175">
+		<text>ルジク</text>
+	</string>
+	<string id="lname_sergeant_176">
+		<text>ルサノフ</text>
+	</string>
+	<string id="lname_sergeant_177">
+		<text>ルイチャギルスキー</text>
+	</string>
+	<string id="lname_sergeant_178">
+		<text>サフチェンコ</text>
+	</string>
+	<string id="lname_sergeant_179">
+		<text>サフチュク</text>
+	</string>
+	<string id="lname_sergeant_18">
+		<text>ボグダノフ</text>
+	</string>
+	<string id="lname_sergeant_180">
+		<text>サギトフ</text>
+	</string>
+	<string id="lname_sergeant_181">
+		<text>スヴィリドフ</text>
+	</string>
+	<string id="lname_sergeant_182">
+		<text>セドゥイフ</text>
+	</string>
+	<string id="lname_sergeant_183">
+		<text>セレダ</text>
+	</string>
+	<string id="lname_sergeant_184">
+		<text>シドレンコ</text>
+	</string>
+	<string id="lname_sergeant_185">
+		<text>シドロフ</text>
+	</string>
+	<string id="lname_sergeant_186">
+		<text>シニー</text>
+	</string>
+	<string id="lname_sergeant_187">
+		<text>シニツィン</text>
+	</string>
+	<string id="lname_sergeant_188">
+		<text>スカメイカ</text>
+	</string>
+	<string id="lname_sergeant_189">
+		<text>スルツキー</text>
+	</string>
+	<string id="lname_sergeant_19">
+		<text>ボイコ</text>
+	</string>
+	<string id="lname_sergeant_190">
+		<text>スメロフ</text>
+	</string>
+	<string id="lname_sergeant_191">
+		<text>スモリー</text>
+	</string>
+	<string id="lname_sergeant_192">
+		<text>ソロキン</text>
+	</string>
+	<string id="lname_sergeant_193">
+		<text>スタツュラ</text>
+	</string>
+	<string id="lname_sergeant_194">
+		<text>ステプチン</text>
+	</string>
+	<string id="lname_sergeant_195">
+		<text>スチチンスキー</text>
+	</string>
+	<string id="lname_sergeant_196">
+		<text>スイクラ</text>
+	</string>
+	<string id="lname_sergeant_197">
+		<text>タルナフスキー</text>
+	</string>
+	<string id="lname_sergeant_198">
+		<text>タタルチュク</text>
+	</string>
+	<string id="lname_sergeant_199">
+		<text>チムチュク</text>
+	</string>
+	<string id="lname_sergeant_2">
+		<text>アンドレイチュク</text>
+	</string>
+	<string id="lname_sergeant_20">
+		<text>ボイチェンコ</text>
+	</string>
+	<string id="lname_sergeant_21">
+		<text>ボルデスクル</text>
+	</string>
+	<string id="lname_sergeant_22">
+		<text>ボンダレフ</text>
+	</string>
+	<string id="lname_sergeant_23">
+		<text>ボリソフ</text>
+	</string>
+	<string id="lname_sergeant_24">
+		<text>ブリチ</text>
+	</string>
+	<string id="lname_sergeant_25">
+		<text>ブロンシュテイン</text>
+	</string>
+	<string id="lname_sergeant_26">
+		<text>ブリャク</text>
+	</string>
+	<string id="lname_sergeant_27">
+		<text>ブトゥリン</text>
+	</string>
+	<string id="lname_sergeant_28">
+		<text>ビャロ</text>
+	</string>
+	<string id="lname_sergeant_29">
+		<text>ヴァレンチノフ</text>
+	</string>
+	<string id="lname_sergeant_3">
+		<text>アンドルシチェンコ</text>
+	</string>
+	<string id="lname_sergeant_30">
+		<text>ヴァシリエフ</text>
+	</string>
+	<string id="lname_sergeant_31">
+		<text>ヴェセロフ</text>
+	</string>
+	<string id="lname_sergeant_32">
+		<text>ヴィノグラドフ</text>
+	</string>
+	<string id="lname_sergeant_33">
+		<text>ヴォヴネンコ</text>
+	</string>
+	<string id="lname_sergeant_34">
+		<text>ヴォランチュク</text>
+	</string>
+	<string id="lname_sergeant_35">
+		<text>ヴォロダリ</text>
+	</string>
+	<string id="lname_sergeant_36">
+		<text>ヴォロシン</text>
+	</string>
+	<string id="lname_sergeant_37">
+		<text>ヴォロンツォフ</text>
+	</string>
+	<string id="lname_sergeant_38">
+		<text>ヴォロハエフ</text>
+	</string>
+	<string id="lname_sergeant_39">
+		<text>ヴィユシンスキー</text>
+	</string>
+	<string id="lname_sergeant_4">
+		<text>アニシイェフ</text>
+	</string>
+	<string id="lname_sergeant_40">
+		<text>ガルキン</text>
+	</string>
+	<string id="lname_sergeant_41">
+		<text>ガンジュク</text>
+	</string>
+	<string id="lname_sergeant_42">
+		<text>ガルコヴェンコ</text>
+	</string>
+	<string id="lname_sergeant_43">
+		<text>ガルクシャ</text>
+	</string>
+	<string id="lname_sergeant_44">
+		<text>ゲオルゴフ</text>
+	</string>
+	<string id="lname_sergeant_45">
+		<text>グレボフスキー</text>
+	</string>
+	<string id="lname_sergeant_46">
+		<text>グナテュク</text>
+	</string>
+	<string id="lname_sergeant_47">
+		<text>ゴンチャレンコ</text>
+	</string>
+	<string id="lname_sergeant_48">
+		<text>ゴルジエンコ</text>
+	</string>
+	<string id="lname_sergeant_49">
+		<text>ゴルレヴォイ</text>
+	</string>
+	<string id="lname_sergeant_5">
+		<text>アルダシェフ</text>
+	</string>
+	<string id="lname_sergeant_50">
+		<text>ゴロヒン</text>
+	</string>
+	<string id="lname_sergeant_51">
+		<text>ゴリュノフ</text>
+	</string>
+	<string id="lname_sergeant_52">
+		<text>グレベニュク</text>
+	</string>
+	<string id="lname_sergeant_53">
+		<text>グリツァエンコ</text>
+	</string>
+	<string id="lname_sergeant_54">
+		<text>グリツァイ</text>
+	</string>
+	<string id="lname_sergeant_55">
+		<text>グリツェンコフ</text>
+	</string>
+	<string id="lname_sergeant_56">
+		<text>グリシャチョフ</text>
+	</string>
+	<string id="lname_sergeant_57">
+		<text>グリシチュク</text>
+	</string>
+	<string id="lname_sergeant_58">
+		<text>グバル</text>
+	</string>
+	<string id="lname_sergeant_59">
+		<text>グニコ</text>
+	</string>
+	<string id="lname_sergeant_6">
+		<text>バビチ</text>
+	</string>
+	<string id="lname_sergeant_60">
+		<text>グレヴィチ</text>
+	</string>
+	<string id="lname_sergeant_61">
+		<text>デニセンコ</text>
+	</string>
+	<string id="lname_sergeant_62">
+		<text>ドヴガリュク</text>
+	</string>
+	<string id="lname_sergeant_63">
+		<text>ドムブリク</text>
+	</string>
+	<string id="lname_sergeant_64">
+		<text>ドツェンコ</text>
+	</string>
+	<string id="lname_sergeant_65">
+		<text>ドロズドゥシュ</text>
+	</string>
+	<string id="lname_sergeant_66">
+		<text>ドゥベンチュク</text>
+	</string>
+	<string id="lname_sergeant_67">
+		<text>ドゥドロフ</text>
+	</string>
+	<string id="lname_sergeant_68">
+		<text>ドゥカ</text>
+	</string>
+	<string id="lname_sergeant_69">
+		<text>ドゥムコ</text>
+	</string>
+	<string id="lname_sergeant_7">
+		<text>バラン</text>
+	</string>
+	<string id="lname_sergeant_70">
+		<text>ドゥナエフ</text>
+	</string>
+	<string id="lname_sergeant_71">
+		<text>ドゥイクロフ</text>
+	</string>
+	<string id="lname_sergeant_72">
+		<text>エロフェエフ</text>
+	</string>
+	<string id="lname_sergeant_73">
+		<text>エフレモフ</text>
+	</string>
+	<string id="lname_sergeant_74">
+		<text>ジャベンコ</text>
+	</string>
+	<string id="lname_sergeant_75">
+		<text>ジムイエフ</text>
+	</string>
+	<string id="lname_sergeant_76">
+		<text>ジュラコフスキー</text>
+	</string>
+	<string id="lname_sergeant_77">
+		<text>ザブイヤゴダ</text>
+	</string>
+	<string id="lname_sergeant_78">
+		<text>ザゴロドニュク</text>
+	</string>
+	<string id="lname_sergeant_79">
+		<text>ザモセンチュク</text>
+	</string>
+	<string id="lname_sergeant_8">
+		<text>バラノフ</text>
+	</string>
+	<string id="lname_sergeant_80">
+		<text>ザルビン</text>
+	</string>
+	<string id="lname_sergeant_81">
+		<text>ザハリン</text>
+	</string>
+	<string id="lname_sergeant_82">
+		<text>ズヴォンニツキー</text>
+	</string>
+	<string id="lname_sergeant_83">
+		<text>ジノヴィエフ</text>
+	</string>
+	<string id="lname_sergeant_84">
+		<text>ゾゾ</text>
+	</string>
+	<string id="lname_sergeant_85">
+		<text>ゾロタリ</text>
+	</string>
+	<string id="lname_sergeant_86">
+		<text>ズバレフ</text>
+	</string>
+	<string id="lname_sergeant_87">
+		<text>ズブコフ</text>
+	</string>
+	<string id="lname_sergeant_88">
+		<text>イワノフ</text>
+	</string>
+	<string id="lname_sergeant_89">
+		<text>イグナテンコ</text>
+	</string>
+	<string id="lname_sergeant_9">
+		<text>バラノフスキー</text>
+	</string>
+	<string id="lname_sergeant_90">
+		<text>イジェンコ</text>
+	</string>
+	<string id="lname_sergeant_91">
+		<text>イシチュク</text>
+	</string>
+	<string id="lname_sergeant_92">
+		<text>カザコフ</text>
+	</string>
+	<string id="lname_sergeant_93">
+		<text>カザンツェフ</text>
+	</string>
+	<string id="lname_sergeant_94">
+		<text>カンドゥイバブコ</text>
+	</string>
+	<string id="lname_sergeant_95">
+		<text>カプカ</text>
+	</string>
+	<string id="lname_sergeant_96">
+		<text>カプスチャンコ</text>
+	</string>
+	<string id="lname_sergeant_97">
+		<text>カツ</text>
+	</string>
+	<string id="lname_sergeant_98">
+		<text>キカビゼ</text>
+	</string>
+	<string id="lname_sergeant_99">
+		<text>ガツラ</text>
+	</string>
+	<string id="lname_stalker_0">
+		<text>ベールイ</text>
+	</string>
+	<string id="lname_stalker_1">
+		<text>ゼリョーヌイ</text>
+	</string>
+	<string id="lname_stalker_10">
+		<text>ベススメルトヌイ</text>
+	</string>
+	<string id="lname_stalker_100">
+		<text>ルジャヴイ</text>
+	</string>
+	<string id="lname_stalker_101">
+		<text>ロマンチク</text>
+	</string>
+	<string id="lname_stalker_102">
+		<text>スヴィレプイ</text>
+	</string>
+	<string id="lname_stalker_103">
+		<text>シラチ</text>
+	</string>
+	<string id="lname_stalker_104">
+		<text>スカゾチニク</text>
+	</string>
+	<string id="lname_stalker_105">
+		<text>スレポイ</text>
+	</string>
+	<string id="lname_stalker_106">
+		<text>スメルイ</text>
+	</string>
+	<string id="lname_stalker_107">
+		<text>ソプリャ</text>
+	</string>
+	<string id="lname_stalker_108">
+		<text>スポルシチク</text>
+	</string>
+	<string id="lname_stalker_109">
+		<text>スタリク</text>
+	</string>
+	<string id="lname_stalker_11">
+		<text>ベシェヌイ</text>
+	</string>
+	<string id="lname_stalker_110">
+		<text>スチリャガ</text>
+	</string>
+	<string id="lname_stalker_111">
+		<text>ストリチヌイ</text>
+	</string>
+	<string id="lname_stalker_112">
+		<text>スロヴイ</text>
+	</string>
+	<string id="lname_stalker_113">
+		<text>ストゥルイ</text>
+	</string>
+	<string id="lname_stalker_114">
+		<text>スホイ</text>
+	</string>
+	<string id="lname_stalker_115">
+		<text>シャスリフチク</text>
+	</string>
+	<string id="lname_stalker_116">
+		<text>チヒー</text>
+	</string>
+	<string id="lname_stalker_117">
+		<text>トルストゥイ</text>
+	</string>
+	<string id="lname_stalker_118">
+		<text>トルスチャク</text>
+	</string>
+	<string id="lname_stalker_119">
+		<text>トルパク</text>
+	</string>
+	<string id="lname_stalker_12">
+		<text>ビートゥイ</text>
+	</string>
+	<string id="lname_stalker_120">
+		<text>ウムニク</text>
+	</string>
+	<string id="lname_stalker_121">
+		<text>ウハリ</text>
+	</string>
+	<string id="lname_stalker_122">
+		<text>ウシャストゥイ</text>
+	</string>
+	<string id="lname_stalker_123">
+		<text>フィグリャル</text>
+	</string>
+	<string id="lname_stalker_124">
+		<text>ホフマチ</text>
+	</string>
+	<string id="lname_stalker_125">
+		<text>フロモイ</text>
+	</string>
+	<string id="lname_stalker_126">
+		<text>フロニク</text>
+	</string>
+	<string id="lname_stalker_127">
+		<text>フドイ</text>
+	</string>
+	<string id="lname_stalker_128">
+		<text>ツィニク</text>
+	</string>
+	<string id="lname_stalker_129">
+		<text>チュヴァク</text>
+	</string>
+	<string id="lname_stalker_13">
+		<text>ブラジェンヌイ</text>
+	</string>
+	<string id="lname_stalker_130">
+		<text>シャルイ</text>
+	</string>
+	<string id="lname_stalker_131">
+		<text>シュストルイ</text>
+	</string>
+	<string id="lname_stalker_132">
+		<text>エステト</text>
+	</string>
+	<string id="lname_stalker_133">
+		<text>ヤドリョーヌイ</text>
+	</string>
+	<string id="lname_stalker_134">
+		<text>アビトゥリエント</text>
+	</string>
+	<string id="lname_stalker_135">
+		<text>アボリゲン</text>
+	</string>
+	<string id="lname_stalker_136">
+		<text>アヴィアトル</text>
+	</string>
+	<string id="lname_stalker_137">
+		<text>アゲント</text>
+	</string>
+	<string id="lname_stalker_138">
+		<text>アドヴォカト</text>
+	</string>
+	<string id="lname_stalker_139">
+		<text>アイボリート</text>
+	</string>
+	<string id="lname_stalker_14">
+		<text>ブラトノイ</text>
+	</string>
+	<string id="lname_stalker_140">
+		<text>アポストル</text>
+	</string>
+	<string id="lname_stalker_141">
+		<text>アルチスト</text>
+	</string>
+	<string id="lname_stalker_142">
+		<text>アスケト</text>
+	</string>
+	<string id="lname_stalker_143">
+		<text>アフェリスト</text>
+	</string>
+	<string id="lname_stalker_144">
+		<text>バンキル</text>
+	</string>
+	<string id="lname_stalker_145">
+		<text>バルド</text>
+	</string>
+	<string id="lname_stalker_146">
+		<text>バロン</text>
+	</string>
+	<string id="lname_stalker_147">
+		<text>バルイガ</text>
+	</string>
+	<string id="lname_stalker_148">
+		<text>バスルマン</text>
+	</string>
+	<string id="lname_stalker_149">
+		<text>ベグン</text>
+	</string>
+	<string id="lname_stalker_15">
+		<text>ボガトゥイリ</text>
+	</string>
+	<string id="lname_stalker_150">
+		<text>ボエツ</text>
+	</string>
+	<string id="lname_stalker_151">
+		<text>ボムジュ</text>
+	</string>
+	<string id="lname_stalker_152">
+		<text>ボツマン</text>
+	</string>
+	<string id="lname_stalker_153">
+		<text>ブロジャガ</text>
+	</string>
+	<string id="lname_stalker_154">
+		<text>ブルボン</text>
+	</string>
+	<string id="lname_stalker_155">
+		<text>ブルジュイ</text>
+	</string>
+	<string id="lname_stalker_156">
+		<text>ビュロクラト</text>
+	</string>
+	<string id="lname_stalker_157">
+		<text>ヴァンダル</text>
+	</string>
+	<string id="lname_stalker_158">
+		<text>ヴァルヴァル</text>
+	</string>
+	<string id="lname_stalker_159">
+		<text>ヴァフチョール</text>
+	</string>
+	<string id="lname_stalker_16">
+		<text>ボドリャク</text>
+	</string>
+	<string id="lname_stalker_160">
+		<text>ヴェジマク</text>
+	</string>
+	<string id="lname_stalker_161">
+		<text>ヴィジチョル</text>
+	</string>
+	<string id="lname_stalker_162">
+		<text>ヴィキング</text>
+	</string>
+	<string id="lname_stalker_163">
+		<text>ヴォジラ</text>
+	</string>
+	<string id="lname_stalker_164">
+		<text>ヴォドラズ</text>
+	</string>
+	<string id="lname_stalker_165">
+		<text>ヴォシチ</text>
+	</string>
+	<string id="lname_stalker_166">
+		<text>ヴォル</text>
+	</string>
+	<string id="lname_stalker_167">
+		<text>ヴォヤジョル</text>
+	</string>
+	<string id="lname_stalker_168">
+		<text>ヴラチ</text>
+	</string>
+	<string id="lname_stalker_169">
+		<text>フサドニク</text>
+	</string>
+	<string id="lname_stalker_17">
+		<text>ボルトゥン</text>
+	</string>
+	<string id="lname_stalker_170">
+		<text>ギャングスター</text>
+	</string>
+	<string id="lname_stalker_171">
+		<text>ゲオログ</text>
+	</string>
+	<string id="lname_stalker_172">
+		<text>グラジアトル</text>
+	</string>
+	<string id="lname_stalker_173">
+		<text>ゴネツ</text>
+	</string>
+	<string id="lname_stalker_174">
+		<text>ゴスチ</text>
+	</string>
+	<string id="lname_stalker_175">
+		<text>グラフ</text>
+	</string>
+	<string id="lname_stalker_176">
+		<text>グルズチク</text>
+	</string>
+	<string id="lname_stalker_177">
+		<text>ジェート</text>
+	</string>
+	<string id="lname_stalker_178">
+		<text>デゼルチル</text>
+	</string>
+	<string id="lname_stalker_179">
+		<text>デレツ</text>
+	</string>
+	<string id="lname_stalker_18">
+		<text>ボルゾイ</text>
+	</string>
+	<string id="lname_stalker_180">
+		<text>デンディ</text>
+	</string>
+	<string id="lname_stalker_181">
+		<text>デプタト</text>
+	</string>
+	<string id="lname_stalker_182">
+		<text>デスポト</text>
+	</string>
+	<string id="lname_stalker_183">
+		<text>ジカリ</text>
+	</string>
+	<string id="lname_stalker_184">
+		<text>ジプロマト</text>
+	</string>
+	<string id="lname_stalker_185">
+		<text>ドク</text>
+	</string>
+	<string id="lname_stalker_186">
+		<text>ドクトル</text>
+	</string>
+	<string id="lname_stalker_187">
+		<text>ドツェント</text>
+	</string>
+	<string id="lname_stalker_188">
+		<text>ドゥシテリ</text>
+	</string>
+	<string id="lname_stalker_189">
+		<text>イェゲリ</text>
+	</string>
+	<string id="lname_stalker_19">
+		<text>ボシャク</text>
+	</string>
+	<string id="lname_stalker_190">
+		<text>ザコンニク</text>
+	</string>
+	<string id="lname_stalker_191">
+		<text>ゼニトチク</text>
+	</string>
+	<string id="lname_stalker_192">
+		<text>ズナハリ</text>
+	</string>
+	<string id="lname_stalker_193">
+		<text>イグロク</text>
+	</string>
+	<string id="lname_stalker_194">
+		<text>インデエツ</text>
+	</string>
+	<string id="lname_stalker_195">
+		<text>イロケス</text>
+	</string>
+	<string id="lname_stalker_196">
+		<text>カピタン</text>
+	</string>
+	<string id="lname_stalker_197">
+		<text>キダラ</text>
+	</string>
+	<string id="lname_stalker_198">
+		<text>クロウン</text>
+	</string>
+	<string id="lname_stalker_199">
+		<text>クニャージ</text>
+	</string>
+	<string id="lname_stalker_2">
+		<text>クラスヌイ</text>
+	</string>
+	<string id="lname_stalker_20">
+		<text>ブリトゥイ</text>
+	</string>
+	<string id="lname_stalker_200">
+		<text>コザク</text>
+	</string>
+	<string id="lname_stalker_201">
+		<text>コク</text>
+	</string>
+	<string id="lname_stalker_202">
+		<text>コルドゥン</text>
+	</string>
+	<string id="lname_stalker_203">
+		<text>コマンチ</text>
+	</string>
+	<string id="lname_stalker_204">
+		<text>コロリ</text>
+	</string>
+	<string id="lname_stalker_205">
+		<text>クリョーストヌイ・オテツ</text>
+	</string>
+	<string id="lname_stalker_206">
+		<text>クペツ</text>
+	</string>
+	<string id="lname_stalker_207">
+		<text>クリリシチク</text>
+	</string>
+	<string id="lname_stalker_208">
+		<text>クリエール</text>
+	</string>
+	<string id="lname_stalker_209">
+		<text>クチェル</text>
+	</string>
+	<string id="lname_stalker_21">
+		<text>ブイヴァルイ</text>
+	</string>
+	<string id="lname_stalker_210">
+		<text>レギオネル</text>
+	</string>
+	<string id="lname_stalker_211">
+		<text>レカリ</text>
+	</string>
+	<string id="lname_stalker_212">
+		<text>レスニク</text>
+	</string>
+	<string id="lname_stalker_213">
+		<text>ロード</text>
+	</string>
+	<string id="lname_stalker_214">
+		<text>マグナト</text>
+	</string>
+	<string id="lname_stalker_215">
+		<text>マジョル</text>
+	</string>
+	<string id="lname_stalker_216">
+		<text>マニャーク</text>
+	</string>
+	<string id="lname_stalker_217">
+		<text>マルシアニン</text>
+	</string>
+	<string id="lname_stalker_218">
+		<text>マソン</text>
+	</string>
+	<string id="lname_stalker_219">
+		<text>メハニク</text>
+	</string>
+	<string id="lname_stalker_22">
+		<text>ヴァジヌイ</text>
+	</string>
+	<string id="lname_stalker_220">
+		<text>モギリシチク</text>
+	</string>
+	<string id="lname_stalker_221">
+		<text>モデラトル</text>
+	</string>
+	<string id="lname_stalker_222">
+		<text>モロチニク</text>
+	</string>
+	<string id="lname_stalker_223">
+		<text>ミャスニク</text>
+	</string>
+	<string id="lname_stalker_224">
+		<text>ナヨームニク</text>
+	</string>
+	<string id="lname_stalker_225">
+		<text>ナストロイシチク</text>
+	</string>
+	<string id="lname_stalker_226">
+		<text>ナチャリニク</text>
+	</string>
+	<string id="lname_stalker_227">
+		<text>ニンジャ</text>
+	</string>
+	<string id="lname_stalker_228">
+		<text>オペラトル</text>
+	</string>
+	<string id="lname_stalker_229">
+		<text>オルジェイニク</text>
+	</string>
+	<string id="lname_stalker_23">
+		<text>ヴェズンチク</text>
+	</string>
+	<string id="lname_stalker_230">
+		<text>パジシャフ</text>
+	</string>
+	<string id="lname_stalker_231">
+		<text>パラチ</text>
+	</string>
+	<string id="lname_stalker_232">
+		<text>ポルカン</text>
+	</string>
+	<string id="lname_stalker_233">
+		<text>パンク</text>
+	</string>
+	<string id="lname_stalker_234">
+		<text>パパ</text>
+	</string>
+	<string id="lname_stalker_235">
+		<text>パルチザン</text>
+	</string>
+	<string id="lname_stalker_236">
+		<text>パストル</text>
+	</string>
+	<string id="lname_stalker_237">
+		<text>パストゥフ</text>
+	</string>
+	<string id="lname_stalker_238">
+		<text>パストゥイリ</text>
+	</string>
+	<string id="lname_stalker_239">
+		<text>パハリ</text>
+	</string>
+	<string id="lname_stalker_24">
+		<text>ヴェズチー</text>
+	</string>
+	<string id="lname_stalker_240">
+		<text>パツィフィスト</text>
+	</string>
+	<string id="lname_stalker_241">
+		<text>ペレヴォズチク</text>
+	</string>
+	<string id="lname_stalker_242">
+		<text>ピアニスト</text>
+	</string>
+	<string id="lname_stalker_243">
+		<text>ピロト</text>
+	</string>
+	<string id="lname_stalker_244">
+		<text>ピオネル</text>
+	</string>
+	<string id="lname_stalker_245">
+		<text>ピラト</text>
+	</string>
+	<string id="lname_stalker_246">
+		<text>プロトニク</text>
+	</string>
+	<string id="lname_stalker_247">
+		<text>ポドジガテリ</text>
+	</string>
+	<string id="lname_stalker_248">
+		<text>ポジャルニク</text>
+	</string>
+	<string id="lname_stalker_249">
+		<text>ポルズン</text>
+	</string>
+	<string id="lname_stalker_25">
+		<text>ヴェルジラ</text>
+	</string>
+	<string id="lname_stalker_250">
+		<text>ポリャルニク</text>
+	</string>
+	<string id="lname_stalker_251">
+		<text>ポソル</text>
+	</string>
+	<string id="lname_stalker_252">
+		<text>ポチタリオン</text>
+	</string>
+	<string id="lname_stalker_253">
+		<text>ポエト</text>
+	</string>
+	<string id="lname_stalker_254">
+		<text>プリンツ</text>
+	</string>
+	<string id="lname_stalker_255">
+		<text>プロロク</text>
+	</string>
+	<string id="lname_stalker_256">
+		<text>プロフェッソル</text>
+	</string>
+	<string id="lname_stalker_257">
+		<text>プルイグン</text>
+	</string>
+	<string id="lname_stalker_258">
+		<text>プチェロヴォド</text>
+	</string>
+	<string id="lname_stalker_259">
+		<text>ラボチャガ</text>
+	</string>
+	<string id="lname_stalker_26">
+		<text>ヴェルヌイ</text>
+	</string>
+	<string id="lname_stalker_260">
+		<text>ラヴヴィン</text>
+	</string>
+	<string id="lname_stalker_261">
+		<text>ラジスト</text>
+	</string>
+	<string id="lname_stalker_262">
+		<text>ラズボイニク</text>
+	</string>
+	<string id="lname_stalker_263">
+		<text>ラスタマン</text>
+	</string>
+	<string id="lname_stalker_264">
+		<text>ラトニク</text>
+	</string>
+	<string id="lname_stalker_265">
+		<text>ロケル</text>
+	</string>
+	<string id="lname_stalker_266">
+		<text>ルドコプ</text>
+	</string>
+	<string id="lname_stalker_267">
+		<text>サムライ</text>
+	</string>
+	<string id="lname_stalker_268">
+		<text>サピョール</text>
+	</string>
+	<string id="lname_stalker_269">
+		<text>スヴャズノイ</text>
+	</string>
+	<string id="lname_stalker_27">
+		<text>グラザストゥイ</text>
+	</string>
+	<string id="lname_stalker_270">
+		<text>スヴャシチェンニク</text>
+	</string>
+	<string id="lname_stalker_271">
+		<text>セクレタリ</text>
+	</string>
+	<string id="lname_stalker_272">
+		<text>セルツェエト</text>
+	</string>
+	<string id="lname_stalker_273">
+		<text>シムリャント</text>
+	</string>
+	<string id="lname_stalker_274">
+		<text>スキフ</text>
+	</string>
+	<string id="lname_stalker_275">
+		<text>スレドプイト</text>
+	</string>
+	<string id="lname_stalker_276">
+		<text>スレサリ</text>
+	</string>
+	<string id="lname_stalker_277">
+		<text>スメルトニク</text>
+	</string>
+	<string id="lname_stalker_278">
+		<text>ソバチニク</text>
+	</string>
+	<string id="lname_stalker_279">
+		<text>スパサテリ</text>
+	</string>
+	<string id="lname_stalker_28">
+		<text>グルイバ</text>
+	</string>
+	<string id="lname_stalker_280">
+		<text>スポルトスメン</text>
+	</string>
+	<string id="lname_stalker_281">
+		<text>ストランニク</text>
+	</string>
+	<string id="lname_stalker_282">
+		<text>ストゥデント</text>
+	</string>
+	<string id="lname_stalker_283">
+		<text>スジャ</text>
+	</string>
+	<string id="lname_stalker_284">
+		<text>スルタン</text>
+	</string>
+	<string id="lname_stalker_285">
+		<text>ステニョル</text>
+	</string>
+	<string id="lname_stalker_286">
+		<text>シチェトヴォド</text>
+	</string>
+	<string id="lname_stalker_287">
+		<text>タンキスト</text>
+	</string>
+	<string id="lname_stalker_288">
+		<text>タンツォル</text>
+	</string>
+	<string id="lname_stalker_289">
+		<text>チラン</text>
+	</string>
+	<string id="lname_stalker_29">
+		<text>グニロイ</text>
+	</string>
+	<string id="lname_stalker_290">
+		<text>トルガシュ</text>
+	</string>
+	<string id="lname_stalker_291">
+		<text>トロフェイシチク</text>
+	</string>
+	<string id="lname_stalker_292">
+		<text>トルボチスト</text>
+	</string>
+	<string id="lname_stalker_293">
+		<text>トゥゼメツ</text>
+	</string>
+	<string id="lname_stalker_294">
+		<text>トゥリスト</text>
+	</string>
+	<string id="lname_stalker_295">
+		<text>ウビーツァ</text>
+	</string>
+	<string id="lname_stalker_296">
+		<text>ファゴト</text>
+	</string>
+	<string id="lname_stalker_297">
+		<text>フトボリスト</text>
+	</string>
+	<string id="lname_stalker_298">
+		<text>スナイペル</text>
+	</string>
+	<string id="lname_stalker_299">
+		<text>ヒミク</text>
+	</string>
+	<string id="lname_stalker_3">
+		<text>ルジャヴイ</text>
+	</string>
+	<string id="lname_stalker_30">
+		<text>ゴヴォルン</text>
+	</string>
+	<string id="lname_stalker_300">
+		<text>ヒルルク</text>
+	</string>
+	<string id="lname_stalker_301">
+		<text>フドジニク</text>
+	</string>
+	<string id="lname_stalker_302">
+		<text>チャバン</text>
+	</string>
+	<string id="lname_stalker_303">
+		<text>シャマン</text>
+	</string>
+	<string id="lname_stalker_304">
+		<text>シャトゥン</text>
+	</string>
+	<string id="lname_stalker_305">
+		<text>シャフチョール</text>
+	</string>
+	<string id="lname_stalker_306">
+		<text>シェリフ</text>
+	</string>
+	<string id="lname_stalker_307">
+		<text>シェフ</text>
+	</string>
+	<string id="lname_stalker_308">
+		<text>シュコリャル</text>
+	</string>
+	<string id="lname_stalker_309">
+		<text>ショフョール</text>
+	</string>
+	<string id="lname_stalker_31">
+		<text>ゴルブン</text>
+	</string>
+	<string id="lname_stalker_310">
+		<text>シュピオン</text>
+	</string>
+	<string id="lname_stalker_311">
+		<text>エレクトリク</text>
+	</string>
+	<string id="lname_stalker_312">
+		<text>ユンガ</text>
+	</string>
+	<string id="lname_stalker_313">
+		<text>ヤズイチニク</text>
+	</string>
+	<string id="lname_stalker_314">
+		<text>アリガートル</text>
+	</string>
+	<string id="lname_stalker_315">
+		<text>アナコンダ</text>
+	</string>
+	<string id="lname_stalker_316">
+		<text>バブイン</text>
+	</string>
+	<string id="lname_stalker_317">
+		<text>ビゾン</text>
+	</string>
+	<string id="lname_stalker_318">
+		<text>ボビョール</text>
+	</string>
+	<string id="lname_stalker_319">
+		<text>ボゴモル</text>
+	</string>
+	<string id="lname_stalker_32">
+		<text>ゴルドゥイ</text>
+	</string>
+	<string id="lname_stalker_320">
+		<text>ブルドーグ</text>
+	</string>
+	<string id="lname_stalker_321">
+		<text>ブルンドゥク</text>
+	</string>
+	<string id="lname_stalker_322">
+		<text>ブィク</text>
+	</string>
+	<string id="lname_stalker_323">
+		<text>ヴェプリ</text>
+	</string>
+	<string id="lname_stalker_324">
+		<text>ヴォロベイ</text>
+	</string>
+	<string id="lname_stalker_325">
+		<text>ヴォロン</text>
+	</string>
+	<string id="lname_stalker_326">
+		<text>ヴイフホリ</text>
+	</string>
+	<string id="lname_stalker_327">
+		<text>グルハリ</text>
+	</string>
+	<string id="lname_stalker_328">
+		<text>ゴブリン</text>
+	</string>
+	<string id="lname_stalker_329">
+		<text>グラーチ</text>
+	</string>
+	<string id="lname_stalker_33">
+		<text>ゴーリキー</text>
+	</string>
+	<string id="lname_stalker_330">
+		<text>グリフ</text>
+	</string>
+	<string id="lname_stalker_331">
+		<text>グシ</text>
+	</string>
+	<string id="lname_stalker_332">
+		<text>デリフィン</text>
+	</string>
+	<string id="lname_stalker_333">
+		<text>ジノザヴル</text>
+	</string>
+	<string id="lname_stalker_334">
+		<text>ドロズド</text>
+	</string>
+	<string id="lname_stalker_335">
+		<text>ジャーチェル</text>
+	</string>
+	<string id="lname_stalker_336">
+		<text>ヨージ</text>
+	</string>
+	<string id="lname_stalker_337">
+		<text>ジュク</text>
+	</string>
+	<string id="lname_stalker_338">
+		<text>ザヤツ</text>
+	</string>
+	<string id="lname_stalker_339">
+		<text>ズヴェーリ</text>
+	</string>
+	<string id="lname_stalker_34">
+		<text>グロズヌイ</text>
+	</string>
+	<string id="lname_stalker_340">
+		<text>ズメイ</text>
+	</string>
+	<string id="lname_stalker_341">
+		<text>ズブル</text>
+	</string>
+	<string id="lname_stalker_342">
+		<text>インデュク</text>
+	</string>
+	<string id="lname_stalker_343">
+		<text>カバン</text>
+	</string>
+	<string id="lname_stalker_344">
+		<text>カラーシ</text>
+	</string>
+	<string id="lname_stalker_345">
+		<text>ケナリ</text>
+	</string>
+	<string id="lname_stalker_346">
+		<text>クロプ</text>
+	</string>
+	<string id="lname_stalker_347">
+		<text>コブラ</text>
+	</string>
+	<string id="lname_stalker_348">
+		<text>コマル</text>
+	</string>
+	<string id="lname_stalker_349">
+		<text>コニ</text>
+	</string>
+	<string id="lname_stalker_35">
+		<text>グロミラ</text>
+	</string>
+	<string id="lname_stalker_350">
+		<text>コト</text>
+	</string>
+	<string id="lname_stalker_351">
+		<text>クロコジル</text>
+	</string>
+	<string id="lname_stalker_352">
+		<text>クズネチク</text>
+	</string>
+	<string id="lname_stalker_353">
+		<text>レガーヴイ</text>
+	</string>
+	<string id="lname_stalker_354">
+		<text>ローシ</text>
+	</string>
+	<string id="lname_stalker_355">
+		<text>マモント</text>
+	</string>
+	<string id="lname_stalker_356">
+		<text>メドヴェーチ</text>
+	</string>
+	<string id="lname_stalker_357">
+		<text>ミクロブ</text>
+	</string>
+	<string id="lname_stalker_358">
+		<text>モスキト</text>
+	</string>
+	<string id="lname_stalker_359">
+		<text>ムラヴェイ</text>
+	</string>
+	<string id="lname_stalker_36">
+		<text>ドリンヌイ</text>
+	</string>
+	<string id="lname_stalker_360">
+		<text>オヴォド</text>
+	</string>
+	<string id="lname_stalker_361">
+		<text>パウク</text>
+	</string>
+	<string id="lname_stalker_362">
+		<text>パツュク</text>
+	</string>
+	<string id="lname_stalker_363">
+		<text>ピリグリム</text>
+	</string>
+	<string id="lname_stalker_364">
+		<text>ピラニャ</text>
+	</string>
+	<string id="lname_stalker_365">
+		<text>ピトン</text>
+	</string>
+	<string id="lname_stalker_366">
+		<text>ルサク</text>
+	</string>
+	<string id="lname_stalker_367">
+		<text>ソヴァ</text>
+	</string>
+	<string id="lname_stalker_368">
+		<text>ソコル</text>
+	</string>
+	<string id="lname_stalker_369">
+		<text>スロク</text>
+	</string>
+	<string id="lname_stalker_37">
+		<text>ドブリャク</text>
+	</string>
+	<string id="lname_stalker_370">
+		<text>ススリク</text>
+	</string>
+	<string id="lname_stalker_371">
+		<text>スイチ</text>
+	</string>
+	<string id="lname_stalker_372">
+		<text>タラカン</text>
+	</string>
+	<string id="lname_stalker_373">
+		<text>タラントゥル</text>
+	</string>
+	<string id="lname_stalker_374">
+		<text>トゥシュカンチク</text>
+	</string>
+	<string id="lname_stalker_375">
+		<text>ウダフ</text>
+	</string>
+	<string id="lname_stalker_376">
+		<text>フィリン</text>
+	</string>
+	<string id="lname_stalker_377">
+		<text>ホリョク</text>
+	</string>
+	<string id="lname_stalker_378">
+		<text>チェルフ</text>
+	</string>
+	<string id="lname_stalker_379">
+		<text>シャトゥン</text>
+	</string>
+	<string id="lname_stalker_38">
+		<text>ドフルイ</text>
+	</string>
+	<string id="lname_stalker_380">
+		<text>アブソリュト</text>
+	</string>
+	<string id="lname_stalker_381">
+		<text>アノマリヤ</text>
+	</string>
+	<string id="lname_stalker_382">
+		<text>バムペル</text>
+	</string>
+	<string id="lname_stalker_383">
+		<text>バトン</text>
+	</string>
+	<string id="lname_stalker_384">
+		<text>ビートゥイ</text>
+	</string>
+	<string id="lname_stalker_385">
+		<text>ベスプレデル</text>
+	</string>
+	<string id="lname_stalker_386">
+		<text>ボリド</text>
+	</string>
+	<string id="lname_stalker_387">
+		<text>ボルト</text>
+	</string>
+	<string id="lname_stalker_388">
+		<text>ブリトヴァ</text>
+	</string>
+	<string id="lname_stalker_389">
+		<text>ブベン</text>
+	</string>
+	<string id="lname_stalker_39">
+		<text>ドホジャガ</text>
+	</string>
+	<string id="lname_stalker_390">
+		<text>ブブリク</text>
+	</string>
+	<string id="lname_stalker_391">
+		<text>ヴァクウム</text>
+	</string>
+	<string id="lname_stalker_392">
+		<text>ヴァレト</text>
+	</string>
+	<string id="lname_stalker_393">
+		<text>ヴァルン</text>
+	</string>
+	<string id="lname_stalker_394">
+		<text>ヴェンチリャトル</text>
+	</string>
+	<string id="lname_stalker_395">
+		<text>ヴェルトリョート</text>
+	</string>
+	<string id="lname_stalker_396">
+		<text>ヴェテル</text>
+	</string>
+	<string id="lname_stalker_397">
+		<text>ヴィント</text>
+	</string>
+	<string id="lname_stalker_398">
+		<text>ヴォロト</text>
+	</string>
+	<string id="lname_stalker_399">
+		<text>グヴォースチ</text>
+	</string>
+	<string id="lname_stalker_4">
+		<text>ルイジー</text>
+	</string>
+	<string id="lname_stalker_40">
+		<text>ドフリャク</text>
+	</string>
+	<string id="lname_stalker_400">
+		<text>ギリザ</text>
+	</string>
+	<string id="lname_stalker_401">
+		<text>グロブス</text>
+	</string>
+	<string id="lname_stalker_402">
+		<text>グルイバ</text>
+	</string>
+	<string id="lname_stalker_403">
+		<text>グラナタ</text>
+	</string>
+	<string id="lname_stalker_404">
+		<text>グレベニ</text>
+	</string>
+	<string id="lname_stalker_405">
+		<text>グロブ</text>
+	</string>
+	<string id="lname_stalker_406">
+		<text>ダチニク</text>
+	</string>
+	<string id="lname_stalker_407">
+		<text>ドヴィジョク</text>
+	</string>
+	<string id="lname_stalker_408">
+		<text>ジナミト</text>
+	</string>
+	<string id="lname_stalker_409">
+		<text>ドゥイルチク</text>
+	</string>
+	<string id="lname_stalker_41">
+		<text>ドゥイリャーヴイ</text>
+	</string>
+	<string id="lname_stalker_410">
+		<text>ザコン</text>
+	</string>
+	<string id="lname_stalker_411">
+		<text>ザモク</text>
+	</string>
+	<string id="lname_stalker_412">
+		<text>ザトヴォル</text>
+	</string>
+	<string id="lname_stalker_413">
+		<text>イゾトプ</text>
+	</string>
+	<string id="lname_stalker_414">
+		<text>カーメニ</text>
+	</string>
+	<string id="lname_stalker_415">
+		<text>カプカン</text>
+	</string>
+	<string id="lname_stalker_416">
+		<text>カルダン</text>
+	</string>
+	<string id="lname_stalker_417">
+		<text>カルマ</text>
+	</string>
+	<string id="lname_stalker_418">
+		<text>キルピチ</text>
+	</string>
+	<string id="lname_stalker_419">
+		<text>クレイ</text>
+	</string>
+	<string id="lname_stalker_42">
+		<text>ジャジナ</text>
+	</string>
+	<string id="lname_stalker_420">
+		<text>クリュチ</text>
+	</string>
+	<string id="lname_stalker_421">
+		<text>クヌト</text>
+	</string>
+	<string id="lname_stalker_422">
+		<text>コーズィリ</text>
+	</string>
+	<string id="lname_stalker_423">
+		<text>コルパク</text>
+	</string>
+	<string id="lname_stalker_424">
+		<text>コルン</text>
+	</string>
+	<string id="lname_stalker_425">
+		<text>コニャク</text>
+	</string>
+	<string id="lname_stalker_426">
+		<text>コレニ</text>
+	</string>
+	<string id="lname_stalker_427">
+		<text>コサ</text>
+	</string>
+	<string id="lname_stalker_428">
+		<text>コスモス</text>
+	</string>
+	<string id="lname_stalker_429">
+		<text>カステト</text>
+	</string>
+	<string id="lname_stalker_43">
+		<text>ジャルキー</text>
+	</string>
+	<string id="lname_stalker_430">
+		<text>コシャク</text>
+	</string>
+	<string id="lname_stalker_431">
+		<text>クレスト</text>
+	</string>
+	<string id="lname_stalker_432">
+		<text>クリュク</text>
+	</string>
+	<string id="lname_stalker_433">
+		<text>クロク</text>
+	</string>
+	<string id="lname_stalker_434">
+		<text>ラポチ</text>
+	</string>
+	<string id="lname_stalker_435">
+		<text>ロム</text>
+	</string>
+	<string id="lname_stalker_436">
+		<text>マシナ</text>
+	</string>
+	<string id="lname_stalker_437">
+		<text>ミシェニ</text>
+	</string>
+	<string id="lname_stalker_438">
+		<text>モトル</text>
+	</string>
+	<string id="lname_stalker_439">
+		<text>ナソス</text>
+	</string>
+	<string id="lname_stalker_44">
+		<text>ジェレズヌイ</text>
+	</string>
+	<string id="lname_stalker_440">
+		<text>ノチノイ</text>
+	</string>
+	<string id="lname_stalker_441">
+		<text>オブレズ</text>
+	</string>
+	<string id="lname_stalker_442">
+		<text>パナドール</text>
+	</string>
+	<string id="lname_stalker_443">
+		<text>パラシュト</text>
+	</string>
+	<string id="lname_stalker_444">
+		<text>パトロン</text>
+	</string>
+	<string id="lname_stalker_445">
+		<text>ペレクル</text>
+	</string>
+	<string id="lname_stalker_446">
+		<text>ペロ</text>
+	</string>
+	<string id="lname_stalker_447">
+		<text>ピストン</text>
+	</string>
+	<string id="lname_stalker_448">
+		<text>プラスチリン</text>
+	</string>
+	<string id="lname_stalker_449">
+		<text>ポロフ</text>
+	</string>
+	<string id="lname_stalker_45">
+		<text>ジェレジャチニク</text>
+	</string>
+	<string id="lname_stalker_450">
+		<text>ピャタク</text>
+	</string>
+	<string id="lname_stalker_451">
+		<text>ラケタ</text>
+	</string>
+	<string id="lname_stalker_452">
+		<text>ラマ</text>
+	</string>
+	<string id="lname_stalker_453">
+		<text>レアクトル</text>
+	</string>
+	<string id="lname_stalker_454">
+		<text>レザク</text>
+	</string>
+	<string id="lname_stalker_455">
+		<text>レシェト</text>
+	</string>
+	<string id="lname_stalker_456">
+		<text>レシュカ</text>
+	</string>
+	<string id="lname_stalker_457">
+		<text>ロボト</text>
+	</string>
+	<string id="lname_stalker_458">
+		<text>ロガチ</text>
+	</string>
+	<string id="lname_stalker_459">
+		<text>ソヴォク</text>
+	</string>
+	<string id="lname_stalker_46">
+		<text>ジョーヌイ</text>
+	</string>
+	<string id="lname_stalker_460">
+		<text>サモゴン</text>
+	</string>
+	<string id="lname_stalker_461">
+		<text>サポグ</text>
+	</string>
+	<string id="lname_stalker_462">
+		<text>シドル</text>
+	</string>
+	<string id="lname_stalker_463">
+		<text>スメルチ</text>
+	</string>
+	<string id="lname_stalker_464">
+		<text>スピルト</text>
+	</string>
+	<string id="lname_stalker_465">
+		<text>スタメスカ</text>
+	</string>
+	<string id="lname_stalker_466">
+		<text>ストヴォル</text>
+	</string>
+	<string id="lname_stalker_467">
+		<text>スンドゥク</text>
+	</string>
+	<string id="lname_stalker_468">
+		<text>トポル</text>
+	</string>
+	<string id="lname_stalker_469">
+		<text>トレツ</text>
+	</string>
+	<string id="lname_stalker_47">
+		<text>ジフチク</text>
+	</string>
+	<string id="lname_stalker_470">
+		<text>トチロ</text>
+	</string>
+	<string id="lname_stalker_471">
+		<text>トゥース</text>
+	</string>
+	<string id="lname_stalker_472">
+		<text>ウゼル</text>
+	</string>
+	<string id="lname_stalker_473">
+		<text>ファクトル</text>
+	</string>
+	<string id="lname_stalker_474">
+		<text>フォナリ</text>
+	</string>
+	<string id="lname_stalker_475">
+		<text>チェカン</text>
+	</string>
+	<string id="lname_stalker_476">
+		<text>チェルヴェニ</text>
+	</string>
+	<string id="lname_stalker_477">
+		<text>チェスノク</text>
+	</string>
+	<string id="lname_stalker_478">
+		<text>チュチェロ</text>
+	</string>
+	<string id="lname_stalker_479">
+		<text>シャンス</text>
+	</string>
+	<string id="lname_stalker_48">
+		<text>ジルジャイ</text>
+	</string>
+	<string id="lname_stalker_480">
+		<text>シロ</text>
+	</string>
+	<string id="lname_stalker_481">
+		<text>シプ</text>
+	</string>
+	<string id="lname_stalker_482">
+		<text>シュカフ</text>
+	</string>
+	<string id="lname_stalker_483">
+		<text>シュパラ</text>
+	</string>
+	<string id="lname_stalker_484">
+		<text>シュタケト</text>
+	</string>
+	<string id="lname_stalker_485">
+		<text>シュトゥツェル</text>
+	</string>
+	<string id="lname_stalker_486">
+		<text>シュトゥイク</text>
+	</string>
+	<string id="lname_stalker_487">
+		<text>シュトゥイリ</text>
+	</string>
+	<string id="lname_stalker_488">
+		<text>シュルプ</text>
+	</string>
+	<string id="lname_stalker_489">
+		<text>シュヘル</text>
+	</string>
+	<string id="lname_stalker_49">
+		<text>ジロブ</text>
+	</string>
+	<string id="lname_stalker_490">
+		<text>ゴロヴァ</text>
+	</string>
+	<string id="lname_stalker_491">
+		<text>クルイク</text>
+	</string>
+	<string id="lname_stalker_492">
+		<text>コゴチ</text>
+	</string>
+	<string id="lname_stalker_493">
+		<text>コスチ</text>
+	</string>
+	<string id="lname_stalker_494">
+		<text>クラク</text>
+	</string>
+	<string id="lname_stalker_495">
+		<text>ネルフ</text>
+	</string>
+	<string id="lname_stalker_496">
+		<text>スケレト</text>
+	</string>
+	<string id="lname_stalker_497">
+		<text>フヴォスト</text>
+	</string>
+	<string id="lname_stalker_498">
+		<text>フレベト</text>
+	</string>
+	<string id="lname_stalker_499">
+		<text>チェレプ</text>
+	</string>
+	<string id="lname_stalker_5">
+		<text>セドイ</text>
+	</string>
+	<string id="lname_stalker_50">
+		<text>ジモト</text>
+	</string>
+	<string id="lname_stalker_500">
+		<text>バルマレイ</text>
+	</string>
+	<string id="lname_stalker_501">
+		<text>バトゥイ</text>
+	</string>
+	<string id="lname_stalker_502">
+		<text>ボガトゥイリ</text>
+	</string>
+	<string id="lname_stalker_503">
+		<text>ブラチーノ</text>
+	</string>
+	<string id="lname_stalker_504">
+		<text>ヴェジマク</text>
+	</string>
+	<string id="lname_stalker_505">
+		<text>ヴォランド</text>
+	</string>
+	<string id="lname_stalker_506">
+		<text>ゴメル</text>
+	</string>
+	<string id="lname_stalker_507">
+		<text>ゴルィニチ</text>
+	</string>
+	<string id="lname_stalker_508">
+		<text>グロズヌイ</text>
+	</string>
+	<string id="lname_stalker_509">
+		<text>ジョコンダ</text>
+	</string>
+	<string id="lname_stalker_51">
+		<text>ジムル</text>
+	</string>
+	<string id="lname_stalker_510">
+		<text>ドゥレマル</text>
+	</string>
+	<string id="lname_stalker_511">
+		<text>ジェレズニャク</text>
+	</string>
+	<string id="lname_stalker_512">
+		<text>イカール</text>
+	</string>
+	<string id="lname_stalker_513">
+		<text>カザノヴァ</text>
+	</string>
+	<string id="lname_stalker_514">
+		<text>カシチェイ</text>
+	</string>
+	<string id="lname_stalker_515">
+		<text>ケサリ</text>
+	</string>
+	<string id="lname_stalker_516">
+		<text>コロボーク</text>
+	</string>
+	<string id="lname_stalker_517">
+		<text>クトゥーゾフ</text>
+	</string>
+	<string id="lname_stalker_518">
+		<text>マルイシュ</text>
+	</string>
+	<string id="lname_stalker_519">
+		<text>ナポレオン</text>
+	</string>
+	<string id="lname_stalker_52">
+		<text>ザドゥムチヴイ</text>
+	</string>
+	<string id="lname_stalker_520">
+		<text>ネルソン</text>
+	</string>
+	<string id="lname_stalker_521">
+		<text>ネプトゥーン</text>
+	</string>
+	<string id="lname_stalker_522">
+		<text>オスカル</text>
+	</string>
+	<string id="lname_stalker_523">
+		<text>プロメテイ</text>
+	</string>
+	<string id="lname_stalker_524">
+		<text>プーシキン</text>
+	</string>
+	<string id="lname_stalker_525">
+		<text>ピャトニツァ</text>
+	</string>
+	<string id="lname_stalker_526">
+		<text>ランボー</text>
+	</string>
+	<string id="lname_stalker_527">
+		<text>ロクフォール</text>
+	</string>
+	<string id="lname_stalker_528">
+		<text>スサーニン</text>
+	</string>
+	<string id="lname_stalker_529">
+		<text>ターミネーター</text>
+	</string>
+	<string id="lname_stalker_53">
+		<text>ザヌダ</text>
+	</string>
+	<string id="lname_stalker_530">
+		<text>フリント</text>
+	</string>
+	<string id="lname_stalker_531">
+		<text>ツェーザリ</text>
+	</string>
+	<string id="lname_stalker_532">
+		<text>チャパエフ</text>
+	</string>
+	<string id="lname_stalker_533">
+		<text>チャパイ</text>
+	</string>
+	<string id="lname_stalker_534">
+		<text>チェブル</text>
+	</string>
+	<string id="lname_stalker_535">
+		<text>チェブラーシカ</text>
+	</string>
+	<string id="lname_stalker_536">
+		<text>チンガチグーク</text>
+	</string>
+	<string id="lname_stalker_537">
+		<text>チンギス</text>
+	</string>
+	<string id="lname_stalker_538">
+		<text>シュティルリッツ</text>
+	</string>
+	<string id="lname_stalker_539">
+		<text>バナン</text>
+	</string>
+	<string id="lname_stalker_54">
+		<text>ゾルキー</text>
+	</string>
+	<string id="lname_stalker_540">
+		<text>バラバシュカ</text>
+	</string>
+	<string id="lname_stalker_541">
+		<text>バトン</text>
+	</string>
+	<string id="lname_stalker_542">
+		<text>バーチャ</text>
+	</string>
+	<string id="lname_stalker_543">
+		<text>バヤン</text>
+	</string>
+	<string id="lname_stalker_544">
+		<text>ブラタン</text>
+	</string>
+	<string id="lname_stalker_545">
+		<text>ブルキン</text>
+	</string>
+	<string id="lname_stalker_546">
+		<text>ブルドーゼル</text>
+	</string>
+	<string id="lname_stalker_547">
+		<text>ブフェル</text>
+	</string>
+	<string id="lname_stalker_548">
+		<text>ヴァレニク</text>
+	</string>
+	<string id="lname_stalker_549">
+		<text>ヴィスト</text>
+	</string>
+	<string id="lname_stalker_55">
+		<text>ズバストゥイ</text>
+	</string>
+	<string id="lname_stalker_550">
+		<text>ガングレナ</text>
+	</string>
+	<string id="lname_stalker_551">
+		<text>ギブリド</text>
+	</string>
+	<string id="lname_stalker_552">
+		<text>グリュク</text>
+	</string>
+	<string id="lname_stalker_553">
+		<text>ゴブリン</text>
+	</string>
+	<string id="lname_stalker_554">
+		<text>ゴレツ</text>
+	</string>
+	<string id="lname_stalker_555">
+		<text>グラドゥス</text>
+	</string>
+	<string id="lname_stalker_556">
+		<text>グレムリン</text>
+	</string>
+	<string id="lname_stalker_557">
+		<text>ドゥフ</text>
+	</string>
+	<string id="lname_stalker_558">
+		<text>ジャジカ</text>
+	</string>
+	<string id="lname_stalker_559">
+		<text>ズヴェズデツ</text>
+	</string>
+	<string id="lname_stalker_56">
+		<text>ジャブキー</text>
+	</string>
+	<string id="lname_stalker_560">
+		<text>イズゴイ</text>
+	</string>
+	<string id="lname_stalker_561">
+		<text>カゴール</text>
+	</string>
+	<string id="lname_stalker_562">
+		<text>カプスタ</text>
+	</string>
+	<string id="lname_stalker_563">
+		<text>カルビド</text>
+	</string>
+	<string id="lname_stalker_564">
+		<text>カステト</text>
+	</string>
+	<string id="lname_stalker_565">
+		<text>コーズィリ</text>
+	</string>
+	<string id="lname_stalker_566">
+		<text>コマンドル</text>
+	</string>
+	<string id="lname_stalker_567">
+		<text>コロリ</text>
+	</string>
+	<string id="lname_stalker_568">
+		<text>コシャク</text>
+	</string>
+	<string id="lname_stalker_569">
+		<text>ラポチ</text>
+	</string>
+	<string id="lname_stalker_57">
+		<text>イズヴェルグ</text>
+	</string>
+	<string id="lname_stalker_570">
+		<text>リョート</text>
+	</string>
+	<string id="lname_stalker_571">
+		<text>レーシー</text>
+	</string>
+	<string id="lname_stalker_572">
+		<text>マヴル</text>
+	</string>
+	<string id="lname_stalker_573">
+		<text>マデーラ</text>
+	</string>
+	<string id="lname_stalker_574">
+		<text>マカロン</text>
+	</string>
+	<string id="lname_stalker_575">
+		<text>マステル</text>
+	</string>
+	<string id="lname_stalker_576">
+		<text>ムタント</text>
+	</string>
+	<string id="lname_stalker_577">
+		<text>ニシュチャク</text>
+	</string>
+	<string id="lname_stalker_578">
+		<text>オブロム</text>
+	</string>
+	<string id="lname_stalker_579">
+		<text>オムト</text>
+	</string>
+	<string id="lname_stalker_58">
+		<text>インヴァリド</text>
+	</string>
+	<string id="lname_stalker_580">
+		<text>オペル</text>
+	</string>
+	<string id="lname_stalker_581">
+		<text>ペリメーニ</text>
+	</string>
+	<string id="lname_stalker_582">
+		<text>ペレツ</text>
+	</string>
+	<string id="lname_stalker_583">
+		<text>ポゴン</text>
+	</string>
+	<string id="lname_stalker_584">
+		<text>ポンチク</text>
+	</string>
+	<string id="lname_stalker_585">
+		<text>プズィリ</text>
+	</string>
+	<string id="lname_stalker_586">
+		<text>ラシュピリ</text>
+	</string>
+	<string id="lname_stalker_587">
+		<text>レペイ</text>
+	</string>
+	<string id="lname_stalker_588">
+		<text>リャザンスキー</text>
+	</string>
+	<string id="lname_stalker_589">
+		<text>サモゴン</text>
+	</string>
+	<string id="lname_stalker_59">
+		<text>カレカ</text>
+	</string>
+	<string id="lname_stalker_590">
+		<text>スモルチョク</text>
+	</string>
+	<string id="lname_stalker_591">
+		<text>スハーリ</text>
+	</string>
+	<string id="lname_stalker_592">
+		<text>タバク</text>
+	</string>
+	<string id="lname_stalker_593">
+		<text>タベリ</text>
+	</string>
+	<string id="lname_stalker_594">
+		<text>トゥース</text>
+	</string>
+	<string id="lname_stalker_595">
+		<text>トゥイクヴァ</text>
+	</string>
+	<string id="lname_stalker_596">
+		<text>ウプイリ</text>
+	</string>
+	<string id="lname_stalker_597">
+		<text>ファゴト</text>
+	</string>
+	<string id="lname_stalker_598">
+		<text>ファントム</text>
+	</string>
+	<string id="lname_stalker_599">
+		<text>フォクス</text>
+	</string>
+	<string id="lname_stalker_6">
+		<text>シーヴイ</text>
+	</string>
+	<string id="lname_stalker_60">
+		<text>コロトゥン</text>
+	</string>
+	<string id="lname_stalker_61">
+		<text>コマトズニク</text>
+	</string>
+	<string id="lname_stalker_62">
+		<text>コソイ</text>
+	</string>
+	<string id="lname_stalker_63">
+		<text>コソラプイ</text>
+	</string>
+	<string id="lname_stalker_64">
+		<text>コストリャヴイ</text>
+	</string>
+	<string id="lname_stalker_65">
+		<text>クリヴォイ</text>
+	</string>
+	<string id="lname_stalker_66">
+		<text>クリヴォノグ</text>
+	</string>
+	<string id="lname_stalker_67">
+		<text>ロフカチ</text>
+	</string>
+	<string id="lname_stalker_68">
+		<text>ロフマートゥイ</text>
+	</string>
+	<string id="lname_stalker_69">
+		<text>ルイスイ</text>
+	</string>
+	<string id="lname_stalker_7">
+		<text>シニー</text>
+	</string>
+	<string id="lname_stalker_70">
+		<text>リュビムチク</text>
+	</string>
+	<string id="lname_stalker_71">
+		<text>リュトゥイ</text>
+	</string>
+	<string id="lname_stalker_72">
+		<text>マルイシュ</text>
+	</string>
+	<string id="lname_stalker_73">
+		<text>メルトヴェツ</text>
+	</string>
+	<string id="lname_stalker_74">
+		<text>ミョールトヴイ</text>
+	</string>
+	<string id="lname_stalker_75">
+		<text>メースヌイ</text>
+	</string>
+	<string id="lname_stalker_76">
+		<text>ムラチヌイ</text>
+	</string>
+	<string id="lname_stalker_77">
+		<text>ムトヌイ</text>
+	</string>
+	<string id="lname_stalker_78">
+		<text>ミャトゥイ</text>
+	</string>
+	<string id="lname_stalker_79">
+		<text>ナルツィス</text>
+	</string>
+	<string id="lname_stalker_8">
+		<text>チョールヌイ</text>
+	</string>
+	<string id="lname_stalker_80">
+		<text>ネブレジヌイ</text>
+	</string>
+	<string id="lname_stalker_81">
+		<text>ネウダチニク</text>
+	</string>
+	<string id="lname_stalker_82">
+		<text>ネウメハ</text>
+	</string>
+	<string id="lname_stalker_83">
+		<text>ヌドヌイ</text>
+	</string>
+	<string id="lname_stalker_84">
+		<text>ヌイチク</text>
+	</string>
+	<string id="lname_stalker_85">
+		<text>オドノグラズイ</text>
+	</string>
+	<string id="lname_stalker_86">
+		<text>パドラ</text>
+	</string>
+	<string id="lname_stalker_87">
+		<text>パラジト</text>
+	</string>
+	<string id="lname_stalker_88">
+		<text>パラノイク</text>
+	</string>
+	<string id="lname_stalker_89">
+		<text>ピジョン</text>
+	</string>
+	<string id="lname_stalker_9">
+		<text>ネウヤズヴィムイ</text>
+	</string>
+	<string id="lname_stalker_90">
+		<text>プルト</text>
+	</string>
+	<string id="lname_stalker_91">
+		<text>ポドレツ</text>
+	</string>
+	<string id="lname_stalker_92">
+		<text>ポコイニク</text>
+	</string>
+	<string id="lname_stalker_93">
+		<text>プラヴェドヌイ</text>
+	</string>
+	<string id="lname_stalker_94">
+		<text>プロスタク</text>
+	</string>
+	<string id="lname_stalker_95">
+		<text>プシフ</text>
+	</string>
+	<string id="lname_stalker_96">
+		<text>ラボチャガ</text>
+	</string>
+	<string id="lname_stalker_97">
+		<text>ルヴァヌイ</text>
+	</string>
+	<string id="lname_stalker_98">
+		<text>ルヴァチ</text>
+	</string>
+	<string id="lname_stalker_99">
+		<text>レズキー</text>
+	</string>
+</string_table>

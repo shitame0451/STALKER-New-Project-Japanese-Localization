@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="gar_to_secret_hideout">
+		<text>予定変更</text>
+	</string>
+	<string id="gar_find_anyone_talk_with_stalker_title_02">
+		<text>Поговорить с Воробьём</text>
+	</string>
+	<string id="gar_new_friends_subtitle_1">
+		<text>ヴォロベイと話す</text>
+	</string>
+	<string id="gar_new_friends_desc_1">
+		<text>今どうなってるのか、そもそも何があったのか、教えてくれるといいんだが。</text>
+	</string>
+	<string id="gar_find_anyone_task">
+		<text>新しい仲間</text>
+	</string>
+	<string id="gar_find_anyone_title_talk_with_stalker_desc_02">
+		<text>Где-то тут есть лагерь сталкеров. Загляну туда, может, там кто что-то знает.</text>
+	</string>
+	<string id="gar_get_out_from_und">
+		<text>ГДЕ Я?</text>
+	</string>
+	<string id="gar_get_out_from_und_desc">
+		<text>頭が割れそうだ…いったい何があった？ここはどこだ？</text>
+	</string>
+	<string id="gar_get_out_from_und_title">
+		<text>出口を探す</text>
+	</string>
+</string_table>

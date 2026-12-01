@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="st_location_garbage">
+		<text>ガーベジ</text>
+	</string>
+	<string id="st_location_garbage_desc">
+		<text>放射能を帯びた金属くずが山積みになった広大な廃棄物処分場。干上がりかけた小さな沼が点在する。鉄道車庫は隣接するアフロプロム研究所の敷地に直接つながっており、近くの石油貯蔵施設はチョルノービリ一帯の事業所すべてに燃料を供給していたとみられる。ゾーン中の道が交わる場所と呼ばれるだけのことはある。</text>
+	</string>
+	<string id="st_pda_locations_book">
+		<text>ロケーション</text>
+	</string>
+</string_table>

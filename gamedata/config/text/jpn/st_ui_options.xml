@@ -1,0 +1,1029 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="ui_mm_g_version">
+		<text>New Project (Demo) v</text>
+	</string>
+	<string id="ui_mm_e_version">
+		<text>Rentgen-Luch v</text>
+	</string>
+	<string id="ui_mm_options_header">
+		<text>ゲーム設定</text>
+	</string>
+	<string id="ui_mm_options_header_bench">
+		<text>ベンチマーク設定</text>
+	</string>
+	<string id="ui_mm_load_header">
+		<text>ゲームをロード</text>
+	</string>
+	<string id="ui_mm_save_header">
+		<text>ゲームをセーブ</text>
+	</string>
+	<string id="ui_mm_save_header_2">
+		<text>ゲームをセーブ</text>
+	</string>
+	<string id="ui_mm_credits_header">
+		<text>プロジェクトについて</text>
+	</string>
+	<string id="ui_mm_video">
+		<text>画質</text>
+	</string>
+	<string id="ui_mm_sound">
+		<text>サウンド</text>
+	</string>
+	<string id="ui_mm_gameplay">
+		<text>ゲーム</text>
+	</string>
+	<string id="ui_mm_controls">
+		<text>操作</text>
+	</string>
+	<string id="ui_mm_renderer">
+		<text>レンダラー</text>
+	</string>
+	<string id="renderer_r4">
+		<text>フルダイナミックライティング (DX 11)</text>
+	</string>
+	<string id="ui_mm_quality_presets">
+		<text>画質プリセット</text>
+	</string>
+	<string id="Minimum">
+		<text>最低</text>
+	</string>
+	<string id="Low">
+		<text>低</text>
+	</string>
+	<string id="Default">
+		<text>中</text>
+	</string>
+	<string id="High">
+		<text>高</text>
+	</string>
+	<string id="Extreme">
+		<text>最高</text>
+	</string>
+	<string id="CPUMAX">
+		<text>CPU負荷</text>
+	</string>
+	<string id="GPUMAX">
+		<text>GPU負荷</text>
+	</string>
+	<string id="User_CFG">
+		<text>カスタム</text>
+	</string>
+	<string id="ui_mm_resolution">
+		<text>解像度</text>
+	</string>
+	<string id="ui_mm_gamma">
+		<text>ガンマ</text>
+	</string>
+	<string id="ui_mm_contrast">
+		<text>コントラスト</text>
+	</string>
+	<string id="ui_mm_brightness">
+		<text>明るさ</text>
+	</string>
+	<string id="ui_mm_vibrance">
+		<text>彩度</text>
+	</string>
+	<string id="ui_mm_fullscreen">
+		<text>フルスクリーン</text>
+	</string>
+	<string id="ui_mm_fps_counter">
+		<text>FPS表示</text>
+	</string>
+	<string id="ui_mm_video_quality">
+		<text>画質設定</text>
+	</string>
+	<string id="ui_mm_video_preferences">
+		<text>その他</text>
+	</string>
+	<string id="ui_mm_effects">
+		<text>エフェクト</text>
+	</string>
+	<string id="ui_mm_sun_light_and_shadows">
+		<text>照明と影</text>
+	</string>
+	<string id="ui_mm_basic_geometry_settings">
+		<text>3Dジオメトリ</text>
+	</string>
+	<string id="ui_mm_vis_distance">
+		<text>描画距離</text>
+	</string>
+	<string id="ui_mm_vis_distance_desc">
+		<text>レベル内のすべての3Dジオメトリを描画する距離です。</text>
+	</string>
+	<string id="ui_mm_texture_quality">
+		<text>テクスチャ品質</text>
+	</string>
+	<string id="ui_mm_texture_quality_desc">
+		<text>高解像度テクスチャの品質を落として読み込み、GPU、VRAM、システムメモリへの負荷を抑えます。設定を最大にすると、最適化せずに最高品質で読み込みます。</text>
+	</string>
+	<string id="ui_mm_texture_detailing">
+		<text>テクスチャの精細度</text>
+	</string>
+	<string id="ui_mm_anisotropic">
+		<text>異方性フィルタリング</text>
+	</string>
+	<string id="ui_mm_anisotropic_desc">
+		<text>面を斜めから見たときに、テクスチャがぼやけるのを抑えます。</text>
+	</string>
+	<string id="ui_mm_geom_quality_dist_f">
+		<text>高精細描画の範囲</text>
+	</string>
+	<string id="ui_mm_geom_quality_dist_f_desc">
+		<text>この範囲内のオブジェクトは最も細かく描画されます。</text>
+	</string>
+	<string id="ui_mm_use_lod_sprites">
+		<text>LODスプライト</text>
+	</string>
+	<string id="ui_mm_use_lod_sprites_desc">
+		<text>離れた場所のジオメトリをスプライトテクスチャに置き換え、性能の低いグラフィックカードでの動作を改善します。</text>
+	</string>
+	<string id="ui_mm_geom_discard_dist_f">
+		<text>描画省略の開始距離</text>
+	</string>
+	<string id="ui_mm_geom_discard_dist_f_desc">
+		<text>この距離を超えると、オブジェクトのジオメトリの一部が省略され始めます。</text>
+	</string>
+	<string id="ui_mm_detail_density">
+		<text>密度</text>
+	</string>
+	<string id="ui_mm_detail_density_desc">
+		<text>レベル内に生える草の密度です。CPUへの負荷が非常に大きくなります！</text>
+	</string>
+	<string id="ui_mm_grass_distance">
+		<text>描画距離</text>
+	</string>
+	<string id="ui_mm_grass_distance_desc">
+		<text>草を描画する範囲です。CPUへの負荷が非常に大きくなります！</text>
+	</string>
+	<string id="ui_mm_smap_size">
+		<text>シャドウマップの解像度</text>
+	</string>
+	<string id="ui_mm_smap_size_desc">
+		<text>解像度を下げるほど、影の輪郭が角張ります。</text>
+	</string>
+	<string id="SMap_VeryLow">
+		<text>最低 (1.5K)</text>
+	</string>
+	<string id="SMap_Low">
+		<text>低 (2K)</text>
+	</string>
+	<string id="SMap_Default">
+		<text>中 (3K)</text>
+	</string>
+	<string id="SMap_High">
+		<text>高 (4K)</text>
+	</string>
+	<string id="SMap_Ultimate">
+		<text>ウルトラ (6K)</text>
+	</string>
+	<string id="SMap_Maximum">
+		<text>最高 (8K)</text>
+	</string>
+	<string id="ui_mm_light_distance">
+		<text>照明の描画距離</text>
+	</string>
+	<string id="ui_mm_light_distance_desc">
+		<text>ランプや焚き火などの照明をどこまで細かく描画するかを調整します。</text>
+	</string>
+	<string id="ui_mm_particles_distance">
+		<text>描画距離</text>
+	</string>
+	<string id="ui_mm_particles_distance_desc">
+		<text>カメラから一定の距離を超えたパーティクルの描画を省略します。</text>
+	</string>
+	<string id="ui_mm_r2_sun">
+		<text>太陽光による影</text>
+	</string>
+	<string id="ui_mm_r2_sun_desc">
+		<text>太陽光で生じるオブジェクトの影を描画します。</text>
+	</string>
+	<string id="ui_mm_sun_shafts">
+		<text>太陽光線</text>
+	</string>
+	<string id="ui_mm_sun_shafts_desc">
+		<text>太陽から伸びる光の筋を描画します。日の出や日没のときに最も目立ちます。</text>
+	</string>
+	<string id="ui_mm_pp_sunshafts">
+		<text>追加の太陽光線</text>
+	</string>
+	<string id="ui_mm_pp_sunshafts_desc">
+		<text>画面全体を対象に計算し、太陽光の筋を追加します。</text>
+	</string>
+	<string id="ui_mm_r2_sun_quality">
+		<text>影のフィルタリング品質</text>
+	</string>
+	<string id="ui_mm_r2_sun_quality_desc">
+		<text>影の品質とフィルタリングを調整します。</text>
+	</string>
+	<string id="ui_mm_r2_sun_flares">
+		<text>太陽のレンズフレア</text>
+	</string>
+	<string id="ui_mm_r2_sun_flares_desc">
+		<text>プレイヤーが太陽の方を向くと、レンズフレアが発生します。</text>
+	</string>
+	<string id="ui_mm_dof">
+		<text>被写界深度</text>
+	</string>
+	<string id="ui_mm_dof_desc">
+		<text>遠景や照準を合わせたときの画面をぼかします。</text>
+	</string>
+	<string id="ui_mm_w_dof">
+		<text>天候による被写界深度</text>
+	</string>
+	<string id="ui_mm_dof_bokeh">
+		<text>ボケ表現 (被写界深度)</text>
+	</string>
+	<string id="ui_mm_r2_steep_parallax">
+		<text>視差による凹凸表現</text>
+	</string>
+	<string id="ui_mm_r2_steep_parallax_desc">
+		<text>テクスチャ上で形状の起伏を疑似的に再現し、表面を立体的に見せます。</text>
+	</string>
+	<string id="ui_mm_r2_detail_bump">
+		<text>バンプマッピング</text>
+	</string>
+	<string id="ui_mm_r2_detail_bump_desc">
+		<text>バンプマッピングでテクスチャの凹凸を表現します。</text>
+	</string>
+	<string id="ui_mm_r4_tessellation">
+		<text>モデルのテッセレーション</text>
+	</string>
+	<string id="ui_mm_r4_tessellation_desc">
+		<text>DX11の機能でポリゴンを細分化し、モデルの描画品質を高めます。</text>
+	</string>
+	<string id="st_tess_low">
+		<text>低</text>
+	</string>
+	<string id="st_tess_med">
+		<text>中</text>
+	</string>
+	<string id="st_tess_optimum">
+		<text>最適</text>
+	</string>
+	<string id="st_tess_overneeded">
+		<text>過剰</text>
+	</string>
+	<string id="ui_mm_particle_colision">
+		<text>衝突判定</text>
+	</string>
+	<string id="ui_mm_particle_colision_desc">
+		<text>パーティクルがジオメトリと物理的に干渉します。計算は非同期で行われます。</text>
+	</string>
+	<string id="off">
+		<text>オフ</text>
+	</string>
+	<string id="only_with_settings">
+		<text>一部のみ</text>
+	</string>
+	<string id="all">
+		<text>すべて</text>
+	</string>
+	<string id="ui_mm_soft_particles">
+		<text>ソフトパーティクル</text>
+	</string>
+	<string id="ui_mm_soft_particles_desc">
+		<text>パーティクルと周囲の描画が接する部分をなめらかに見せます。</text>
+	</string>
+	<string id="ui_mm_soft_water">
+		<text>水面の境界をなめらかに</text>
+	</string>
+	<string id="ui_mm_soft_water_desc">
+		<text>水面とジオメトリの境界をなめらかにします。</text>
+	</string>
+	<string id="ui_mm_water_obj_refl">
+		<text>水面への映り込み</text>
+	</string>
+	<string id="ui_mm_water_obj_refl_desc">
+		<text>画面全体を使った簡易的な反射を水面に加え、より自然に見せます。</text>
+	</string>
+	<string id="ui_mm_ssao_text">
+		<text>環境遮蔽方式</text>
+	</string>
+	<string id="ui_mm_ssao_text_desc">
+		<text>画面全体に適用する環境遮蔽の方式を選びます。物の隅や細かな凹凸に影を加え、画面のコントラストを高めます。</text>
+	</string>
+	<string id="ui_mm_ssao">
+		<text>SSAO</text>
+	</string>
+	<string id="ui_mm_hdao">
+		<text>HDAO</text>
+	</string>
+	<string id="ui_mm_hbao">
+		<text>HBAO</text>
+	</string>
+	<string id="ui_mm_ssdo">
+		<text>SSDO</text>
+	</string>
+	<string id="ui_mm_aa_text">
+		<text>追加アンチエイリアス</text>
+	</string>
+	<string id="ui_mm_aa_text_desc">
+		<text>最終画像のピクセルの段差をなめらかにします。単独でもMSAAと併用しても使えます。パフォーマンスへの影響はMSAAよりかなり小さくなります。</text>
+	</string>
+	<string id="ui_mm_fxaa">
+		<text>FXAA</text>
+	</string>
+	<string id="ui_mm_smaa">
+		<text>SMAA</text>
+	</string>
+	<string id="ui_mm_qsmaa_desc">
+		<text>品質を上げると、画像の輪郭のぎざつきが減ります。</text>
+	</string>
+	<string id="ui_mm_qsmaa">
+		<text>SMAA品質</text>
+	</string>
+	<string id="st_aa_off">
+		<text>オフ</text>
+	</string>
+	<string id="st_aa_low">
+		<text>低</text>
+	</string>
+	<string id="st_aa_medium">
+		<text>中</text>
+	</string>
+	<string id="st_aa_high">
+		<text>高</text>
+	</string>
+	<string id="st_aa_ultra">
+		<text>ウルトラ</text>
+	</string>
+	<string id="ui_mm_ssao_quality">
+		<text>環境遮蔽の品質</text>
+	</string>
+	<string id="ui_mm_ssao_quality_desc">
+		<text>品質を高めると、環境遮蔽による描画の乱れを抑えられます。</text>
+	</string>
+	<string id="ui_mm_r3_dynamic_wet_surfaces">
+		<text>雨天時の濡れ表現</text>
+	</string>
+	<string id="ui_mm_r3_dynamic_wet_surfaces_desc">
+		<text>雨が降ると、屋外の表面を水が伝う様子を描画します。</text>
+	</string>
+	<string id="ui_mm_msaa">
+		<text>MSAA</text>
+	</string>
+	<string id="ui_mm_msaa_desc">
+		<text>最終画像のピクセルの段差をなめらかにします。グラフィックカードへの負荷が非常に大きくなります。</text>
+	</string>
+	<string id="ui_mm_vsync">
+		<text>垂直同期</text>
+	</string>
+	<string id="ui_mm_frame_rate_cap">
+		<text>フレームレート上限</text>
+	</string>
+	<string id="ui_mm_frame_rate_cap_desc">
+		<text>1秒あたりの描画フレーム数を設定値以下に制限します。</text>
+	</string>
+	<string id="ui_mm_mblur">
+		<text>モーションブラー</text>
+	</string>
+	<string id="ui_mm_mblur_desc">
+		<text>カメラをすばやく回したときに画像をぼかし、速い動きを表現します。</text>
+	</string>
+	<string id="ui_mm_mblur_power">
+		<text>モーションブラーの強さ</text>
+	</string>
+	<string id="ui_mm_mblur_power_desc">
+		<text>カメラをすばやく回したときのぼかしの強さです。</text>
+	</string>
+	<string id="ui_mm_wet_reflections">
+		<text>濡れた面への映り込み</text>
+	</string>
+	<string id="ui_mm_volumetric_lights">
+		<text>ボリュームライティング</text>
+	</string>
+	<string id="ui_mm_volumetric_lights_desc">
+		<text>光源から放たれる光線を描き、光を立体的に見せます。</text>
+	</string>
+	<string id="ui_mm_volumetric_smoke">
+		<text>ボリュームスモーク</text>
+	</string>
+	<string id="ui_mm_volumetric_smoke_desc">
+		<text>レベル内の所定の場所に立体的な蒸気や煙を追加します。</text>
+	</string>
+	<string id="ui_mm_detail_collision">
+		<text>草の接触判定</text>
+	</string>
+	<string id="ui_mm_detail_collision_desc">
+		<text>プレイヤー、アノマリー、NPCなどに触れると草が倒れます。計算は非同期で行われます。</text>
+	</string>
+	<string id="ui_mm_inverse_kinematics">
+		<text>足の接地補正 (IK)</text>
+	</string>
+	<string id="ui_mm_inverse_kinematics_desc">
+		<text>でこぼこの地面を歩くときに、NPCやミュータントの足が宙に浮くのを防ぎます。計算は非同期で行われます。</text>
+	</string>
+	<string id="ui_mm_prefetch">
+		<text>オブジェクトの先読み</text>
+	</string>
+	<string id="ui_mm_prefetch_desc">
+		<text>NPCやアイテムなどのテクスチャを先読みし、プレイ中の一時的な処理落ちを抑えます。</text>
+	</string>
+	<string id="ui_mm_prefetch_ui_textures">
+		<text>インターフェースの先読み</text>
+	</string>
+	<string id="ui_mm_prefetch_ui_textures_desc">
+		<text>UIの一部のテクスチャを先読みし、インベントリを初めて開いたときやPDAにメッセージが届いたときの処理落ちを抑えます。</text>
+	</string>
+	<string id="ui_mm_mt_texture_loading">
+		<text>マルチスレッド読み込み</text>
+	</string>
+	<string id="ui_mm_mt_texture_loading_desc">
+		<text>テクスチャを複数のスレッドで読み込みます。ゲームをSSDや高速なHDDにインストールしている場合に推奨します。</text>
+	</string>
+	<string id="ui_mm_r2_aa">
+		<text>FXAA</text>
+	</string>
+	<string id="ui_mm_r2_sun_details_shadows">
+		<text>太陽光による草の影</text>
+	</string>
+	<string id="ui_mm_r2_sun_details_shadows_desc">
+		<text>太陽光で生じる草の影を描画します。</text>
+	</string>
+	<string id="ui_mm_sun_details_shadows_dist">
+		<text>太陽光による草の影の描画範囲</text>
+	</string>
+	<string id="ui_mm_sun_details_shadows_dist_desc">
+		<text>太陽光で生じる草の影を描画する範囲です。</text>
+	</string>
+	<string id="ui_mm_lights_details_shadows">
+		<text>照明による草の影</text>
+	</string>
+	<string id="ui_mm_lights_details_shadows_desc">
+		<text>焚き火、ランプ、ヘッドランプなどで生じる草の影を描画します。</text>
+	</string>
+	<string id="ui_mm_light_ds_max_dist_from_cam">
+		<text>照明による草の影の描画範囲</text>
+	</string>
+	<string id="ui_mm_light_ds_max_dist_from_cam_desc">
+		<text>焚き火、ランプ、ヘッドランプなどで生じる草の影を描画する範囲です。</text>
+	</string>
+	<string id="ui_mm_shaders_cache">
+		<text>シェーダーキャッシュ</text>
+	</string>
+	<string id="ui_mm_shaders_cache_desc">
+		<text>ロード画面のたびにシェーダーを読み込み直す処理を省きます。</text>
+	</string>
+	<string id="ui_mm_use_custom_thread_aff">
+		<text>CPUコアの割り当て</text>
+	</string>
+	<string id="ui_mm_use_custom_thread_aff_desc">
+		<text>有効にすると、エンジンがCPUコアの割り当てを設定します。メインスレッドを末尾の2コアに固定し、残りは補助スレッドとシステムに使います。CPUコアの負荷が常に高い環境では、動作が改善する場合があります。</text>
+	</string>
+	<string id="st_opt_default">
+		<text>標準</text>
+	</string>
+	<string id="ui_mm_tonemap_type">
+		<text>ブルームのスタイル</text>
+	</string>
+	<string id="ui_mm_tonemap_type_desc">
+		<text>画面の見た目を、一覧から選んだスタイルに近づけます。</text>
+	</string>
+	<string id="st_opt_tm_default">
+		<text>追加「Lost Alpha」</text>
+	</string>
+	<string id="st_opt_tm_2218">
+		<text>ビルド2218</text>
+	</string>
+	<string id="st_opt_tm_csky">
+		<text>追加「クリアスカイ」</text>
+	</string>
+	<string id="ui_mm_msaa_alphatest">
+		<text>アルファテスト対象のMSAA</text>
+	</string>
+	<string id="ui_mm_msaa_alphatest_desc">
+		<text>透過部分をアルファテストで描画する物体の輪郭をなめらかにします。パフォーマンスは大幅に低下します。</text>
+	</string>
+	<string id="st_opt_atest_msaa_dx10_0">
+		<text>DX 10のアンチエイリアス</text>
+	</string>
+	<string id="st_opt_atest_msaa_dx10_1">
+		<text>DX 10.1のアンチエイリアス</text>
+	</string>
+	<string id="ui_mm_alife_distance">
+		<text>A-Lifeの切替距離</text>
+	</string>
+	<string id="ui_mm_alife_distance_desc">
+		<text>オブジェクトがオンラインになる範囲を調整します。範囲を広げると、一時的なフレームレートの落ち込みは減りますが、全体のフレームレートは下がります。CPUの性能が低い環境では、高い設定値は推奨しません。</text>
+	</string>
+	<string id="ui_mm_optimize_static_geom">
+		<text>静的オブジェクトの最適化</text>
+	</string>
+	<string id="ui_mm_optimize_static_geom_desc">
+		<text>茂みや木、車両など、小さなオブジェクトの形状を強制的に簡略化します。画質は目に見えて低下しますが、特にシングルスレッド性能の低いCPUでは負荷が軽くなる場合があります。ポリゴン数が減るため、性能の低いGPUでも動作が軽くなる場合があります。</text>
+	</string>
+	<string id="ui_mm_optimize_dyn_geom">
+		<text>動的オブジェクトの最適化</text>
+	</string>
+	<string id="ui_mm_optimize_dyn_geom_desc">
+		<text>箱、NPC、ミュータントなど、小さなオブジェクトの形状を強制的に簡略化します。画質は目に見えて低下しますが、特にシングルスレッド性能の低いCPUでは負荷が軽くなる場合があります。ポリゴン数が減るため、性能の低いGPUでも動作が軽くなる場合があります。</text>
+	</string>
+	<string id="ui_mm_high_optimize_shadows">
+		<text>影の追加最適化</text>
+	</string>
+	<string id="ui_mm_high_optimize_shadows_desc">
+		<text>この範囲内では、一部の小さなオブジェクトの影を描画しません。画質は下がりますが、FPSは目に見えて向上します。シングルスレッド性能が低い環境でのみ推奨します。</text>
+	</string>
+	<string id="st_opt_off">
+		<text>オフ</text>
+	</string>
+	<string id="st_opt_low">
+		<text>低</text>
+	</string>
+	<string id="st_opt_medium">
+		<text>中</text>
+	</string>
+	<string id="st_opt_high">
+		<text>高</text>
+	</string>
+	<string id="st_opt_ultra">
+		<text>ウルトラ</text>
+	</string>
+	<string id="st_opt_extreme">
+		<text>最高</text>
+	</string>
+	<string id="ui_mm_advanced">
+		<text>詳細</text>
+	</string>
+	<string id="ui_mm_simply">
+		<text>基本</text>
+	</string>
+	<string id="ui_mm_sound_general">
+		<text>全般</text>
+	</string>
+	<string id="ui_mm_sound_effects">
+		<text>エフェクト</text>
+	</string>
+	<string id="ui_mm_sound_subtitles">
+		<text>字幕</text>
+	</string>
+	<string id="ui_mm_master_volume">
+		<text>全体の音量</text>
+	</string>
+	<string id="ui_mm_music_volume">
+		<text>BGMの音量</text>
+	</string>
+	<string id="ui_mm_music_volume_desc">
+		<text>ゲーム全編で流れるBGMの音量です。</text>
+	</string>
+	<string id="ui_mm_narrative_volume">
+		<text>演出用BGMの音量</text>
+	</string>
+	<string id="ui_mm_narrative_volume_desc">
+		<text>重要な人物との出会いなど、特定の場面で流れるBGMの音量です。</text>
+	</string>
+	<string id="ui_mm_snd_device">
+		<text>オーディオデバイス</text>
+	</string>
+	<string id="ui_mm_snd_accel">
+		<text>サウンドのハードウェアアクセラレーション</text>
+	</string>
+	<string id="ui_mm_subtitles">
+		<text>字幕</text>
+	</string>
+	<string id="ui_mm_subtitles_slow">
+		<text>字幕のなめらかな表示</text>
+	</string>
+	<string id="st_opt_subtitles_font_size">
+		<text>字幕サイズ</text>
+	</string>
+	<string id="st_opt_subtitles_font_small">
+		<text>小</text>
+	</string>
+	<string id="st_opt_subtitles_font_medium">
+		<text>中</text>
+	</string>
+	<string id="st_opt_subtitles_font_large">
+		<text>大</text>
+	</string>
+	<string id="ui_mm_streamer_mode">
+		<text>配信向けの音楽</text>
+	</string>
+	<string id="ui_mm_eax">
+		<text>環境音響効果 (EAX)</text>
+	</string>
+	<string id="ui_mm_eax_desc">
+		<text>地下や屋外など、場所に応じて異なる残響効果を適用します。</text>
+	</string>
+	<string id="ui_mm_difficulty">
+		<text>難易度</text>
+	</string>
+	<string id="gd_novice">
+		<text>ルーキー</text>
+	</string>
+	<string id="gd_stalker">
+		<text>ストーカー</text>
+	</string>
+	<string id="gd_veteran">
+		<text>ベテラン</text>
+	</string>
+	<string id="gd_master">
+		<text>マスター</text>
+	</string>
+	<string id="ui_mm_language">
+		<text>言語 | Language</text>
+	</string>
+	<string id="eng">
+		<text>英語</text>
+	</string>
+	<string id="ger">
+		<text>ドイツ語</text>
+	</string>
+	<string id="fra">
+		<text>フランス語</text>
+	</string>
+	<string id="rus">
+		<text>ロシア語</text>
+	</string>
+	<string id="ita">
+		<text>イタリア語</text>
+	</string>
+	<string id="ukr">
+		<text>ウクライナ語</text>
+	</string>
+	<string id="ui_mm_hud_type">
+		<text>インターフェースのスタイル</text>
+	</string>
+	<string id="hud_1">
+		<text>New Project 標準</text>
+	</string>
+	<string id="hud_2">
+		<text>クラシック (半透明)</text>
+	</string>
+	<string id="hud_3">
+		<text>ミニマル</text>
+	</string>
+	<string id="hud_4">
+		<text>ミニマル (半透明)</text>
+	</string>
+	<string id="ui_mm_crosshair_type">
+		<text>照準の形状</text>
+	</string>
+	<string id="st_opt_cross_0">
+		<text>円</text>
+	</string>
+	<string id="st_opt_cross_1">
+		<text>点</text>
+	</string>
+	<string id="st_opt_cross_2">
+		<text>ダイナミック1</text>
+	</string>
+	<string id="st_opt_cross_3">
+		<text>ダイナミック2</text>
+	</string>
+	<string id="st_opt_cross_4">
+		<text>ダイナミック3</text>
+	</string>
+	<string id="ui_mm_show_crosshair">
+		<text>照準</text>
+	</string>
+	<string id="ui_mm_show_weapon">
+		<text>手と武器</text>
+	</string>
+	<string id="ui_mm_crosshair_distance">
+		<text>対象までの距離</text>
+	</string>
+	<string id="ui_mm_head_bobbing">
+		<text>カメラの揺れ</text>
+	</string>
+	<string id="ui_mm_show_clock">
+		<text>時計</text>
+	</string>
+	<string id="ui_mm_show_hud">
+		<text>HUDの表示</text>
+	</string>
+	<string id="ui_mm_show_compass">
+		<text>横型コンパス</text>
+	</string>
+	<string id="ui_mm_use_attached_text">
+		<text>操作ヒントを対象に表示</text>
+	</string>
+	<string id="ui_mm_use_attached_text_desc">
+		<text>照準を合わせた対象の位置に、操作ヒントのアイコンを表示します。オフの場合は画面中央に表示します。</text>
+	</string>
+	<string id="ui_mm_show_minimap">
+		<text>ミニマップ</text>
+	</string>
+	<string id="ui_mm_tips">
+		<text>NPCの識別表示</text>
+	</string>
+	<string id="ui_mm_3d_tips">
+		<text>NPCの識別表示 (別方式)</text>
+	</string>
+	<string id="ui_mm_intro">
+		<text>オープニング映像</text>
+	</string>
+	<string id="ui_mm_show_actor_body">
+		<text>一人称視点での身体表示</text>
+	</string>
+	<string id="ui_mm_fov">
+		<text>カメラの視野角</text>
+	</string>
+	<string id="ui_mm_hud_fov">
+		<text>武器・手元の視野角</text>
+	</string>
+	<string id="ui_mm_mouse_sense">
+		<text>マウス感度</text>
+	</string>
+	<string id="ui_mm_invert_mouse">
+		<text>マウス操作の反転</text>
+	</string>
+	<string id="ui_mm_hold_zoom">
+		<text>長押しで照準</text>
+	</string>
+	<string id="ui_mm_mouse_setup">
+		<text>マウス設定</text>
+	</string>
+	<string id="ui_mm_keyboard_setup">
+		<text>キーボード設定</text>
+	</string>
+	<string id="ui_mm_default">
+		<text>初期設定に戻す</text>
+	</string>
+	<string id="ui_mm_key">
+		<text>キー</text>
+	</string>
+	<string id="ui_mm_action">
+		<text>操作</text>
+	</string>
+	<string id="ui_mm_alternative">
+		<text>予備キー</text>
+	</string>
+	<string id="ui_mm_apply">
+		<text>適用</text>
+	</string>
+	<string id="ui_mm_back">
+		<text>戻る</text>
+	</string>
+	<string id="ui_mm_cancel">
+		<text>キャンセル</text>
+	</string>
+	<string id="ui_mm_load">
+		<text>ロード</text>
+	</string>
+	<string id="ui_mm_save">
+		<text>セーブ</text>
+	</string>
+	<string id="ui_mm_delete">
+		<text>削除</text>
+	</string>
+	<string id="st_level_changer_1">
+		<text>エリア移動</text>
+	</string>
+	<string id="st_level_changer_2">
+		<text>[$$ACTION_USE$$]を長押しして移動</text>
+	</string>
+	<string id="ui_mm_adv_options_disclaimer">
+		<text>詳細設定に慣れていない場合は、手動での変更を避けてください。値を上げすぎると、動作が重くなったりエラーが発生したりする場合があります。</text>
+	</string>
+	<string id="ui_st_input_save_name">
+		<text>セーブ名を入力してください</text>
+	</string>
+	<string id="ui_mm_delete_existing_file_q">
+		<text>このセーブデータを削除しますか？</text>
+	</string>
+	<string id="ui_mm_level_restart">
+		<text>変更はレベルの読み込み時に反映されます。</text>
+	</string>
+	<string id="ui_mm_need_restart">
+		<text>ゲームの再起動が必要です。\n今すぐ再起動しますか？</text>
+	</string>
+	<string id="ui_st_cant_run_r2">
+		<text>このPCではレンダラー2を起動できません。</text>
+	</string>
+	<string id="ui_st_load_game_confirm">
+		<text>セーブしていない進行状況は失われます。\n続行しますか？</text>
+	</string>
+	<string id="ui_st_invalid_saved_game">
+		<text>セーブデータのバージョンが一致しないか、\nデータが破損しています。</text>
+	</string>
+	<string id="ui_st_want_to_leave_game_q">
+		<text>ゲームを終了しますか？</text>
+	</string>
+	<string id="ui_mm_load_game">
+		<text>ゲームをロード</text>
+	</string>
+	<string id="ui_mm_last_save">
+		<text>最新のセーブ</text>
+	</string>
+	<string id="ui_mm_newgame">
+		<text>ニューゲーム</text>
+	</string>
+	<string id="ui_mm_novice">
+		<text>ルーキー</text>
+	</string>
+	<string id="ui_mm_stalker">
+		<text>ストーカー</text>
+	</string>
+	<string id="ui_mm_veteran">
+		<text>ベテラン</text>
+	</string>
+	<string id="ui_mm_master">
+		<text>マスター</text>
+	</string>
+	<string id="ui_mm_options">
+		<text>設定</text>
+	</string>
+	<string id="ui_mm_credits">
+		<text>クレジット</text>
+	</string>
+	<string id="ui_mm_quit2windows">
+		<text>ゲームを終了</text>
+	</string>
+	<string id="ui_mm_quit_windows_message">
+		<text>ゲームを終了しますか？\nセーブしていない進行状況は失われます。</text>
+	</string>
+	<string id="ui_mm_return_game">
+		<text>続ける</text>
+	</string>
+	<string id="ui_mm_return_bench">
+		<text>ベンチマークに戻る</text>
+	</string>
+	<string id="ui_mm_save_game">
+		<text>ゲームをセーブ</text>
+	</string>
+	<string id="ui_mm_quit_game">
+		<text>メインメニュー</text>
+	</string>
+	<string id="ui_mm_quit_game_message">
+		<text>メインメニューに戻りますか？\nセーブしていない進行状況は失われます。</text>
+	</string>
+	<string id="ui_mm_quit_running_bench_message">
+		<text>ベンチマークを終了しますか？ ゲームが再起動します。</text>
+	</string>
+	<string id="ui_mm_quit_bench_message">
+		<text>ベンチマークを終了し、メインメニューに戻りますか？</text>
+	</string>
+	<string id="ui_mm_quit_mm_simple">
+		<text>メインメニューに戻りますか？</text>
+	</string>
+	<string id="ui_mm_quit_app">
+		<text>アプリケーションを終了しますか？ (テスト結果は「AppData/logs」フォルダーに保存されています)</text>
+	</string>
+	<string id="ui_mm_start_confirm">
+		<text>確定して開始</text>
+	</string>
+	<string id="ui_mm_start_all_confirm">
+		<text>すべての画質プリセットのテストには時間がかかります。続行しますか？</text>
+	</string>
+	<string id="ui_mm_restart_confirm">
+		<text>同じ設定でベンチマークを再実行しますか？</text>
+	</string>
+	<string id="ui_mm_dyn_crosshair">
+		<text>ダイナミック照準</text>
+	</string>
+	<string id="ui_mm_show_actor_body_off">
+		<text>主人公の身体表示</text>
+	</string>
+	<string id="ui_mm_sound_quality">
+		<text>音質</text>
+	</string>
+	<string id="ui_bench_title">
+		<text>ベンチマーク</text>
+	</string>
+	<string id="ui_bench_check_fps">
+		<text>FPS表示</text>
+	</string>
+	<string id="ui_bench_check_show_frame_graph">
+		<text>フレームタイムのグラフ</text>
+	</string>
+	<string id="ui_bench_check_statistics">
+		<text>フレーム統計</text>
+	</string>
+	<string id="ui_bench_check_use_mt">
+		<text>マルチスレッドの使用</text>
+	</string>
+	<string id="ui_bench_cycles_num">
+		<text>サイクル数</text>
+	</string>
+	<string id="ui_bench_current_cycle">
+		<text>サイクル</text>
+	</string>
+	<string id="ui_bench_graphic_settings">
+		<text>設定</text>
+	</string>
+	<string id="ui_bench_finished">
+		<text>ベンチマークが完了しました！</text>
+	</string>
+	<string id="ui_bench_finished_preset">
+		<text>画質プリセット</text>
+	</string>
+	<string id="ui_bench_finished_resulution">
+		<text>画面解像度</text>
+	</string>
+	<string id="ui_bench_finished_mt">
+		<text>マルチスレッド</text>
+	</string>
+	<string id="ui_bench_result_fps">
+		<text>総フレーム数</text>
+	</string>
+	<string id="ui_bench_avrege_result_fps">
+		<text>平均FPS</text>
+	</string>
+	<string id="ui_bench_pc_specs">
+		<text>PCの構成:</text>
+	</string>
+	<string id="ui_bench_pc_specs_cpu">
+		<text>CPU</text>
+	</string>
+	<string id="ui_bench_pc_specs_gpu">
+		<text>GPU</text>
+	</string>
+	<string id="ui_bench_pc_specs_ram">
+		<text>RAM</text>
+	</string>
+	<string id="ui_bench_pc_specs_vmem">
+		<text>VRAM</text>
+	</string>
+	<string id="ui_bench_restart">
+		<text>再実行</text>
+	</string>
+	<string id="ui_bench_start">
+		<text>ベンチマーク開始</text>
+	</string>
+	<string id="ui_bench_start_all">
+		<text>全画質プリセットで実行</text>
+	</string>
+	<string id="ui_bench_start_all_hint">
+		<text>各画質プリセットのベンチマークを順に実行します。エンジンは自動で再起動します。安定した結果を得るには、サイクル数を2～3回に設定してください。結果はappdata\logsフォルダーに保存されます。最後のサイクルが終わってもベンチマークは終了しません。</text>
+	</string>
+	<string id="ui_bench_tobench_cfg">
+		<text>新しいベンチマーク</text>
+	</string>
+	<string id="ui_bench_quit">
+		<text>メニューに戻る</text>
+	</string>
+	<string id="ui_bench_quit_to_win">
+		<text>終了</text>
+	</string>
+	<string id="ui_version">
+		<text>Ver.</text>
+	</string>
+	<string id="ui_bench_result">
+		<text>結果:</text>
+	</string>
+	<string id="ui_bench_result_saved">
+		<text>(結果はappdata\\logsフォルダーに保存されています)</text>
+	</string>
+	<string id="ui_bench_cycle">
+		<text>サイクル</text>
+	</string>
+	<string id="ui_mm_benchmark">
+		<text>ベンチマーク</text>
+	</string>
+	<string id="ui_mm_agroprom_bench">
+		<text>アフロプロム研究所</text>
+	</string>
+	<string id="ui_date">
+		<text>日付:</text>
+	</string>
+	<string id="ui_new_save">
+		<text>新規セーブ</text>
+	</string>
+	<string id="st_plyathrough_chapter">
+		<text>進行状況</text>
+	</string>
+	<string id="st_chapter_one">
+		<text>第1章</text>
+	</string>
+	<string id="st_chapter_two">
+		<text>第2章</text>
+	</string>
+	<string id="st_chapter_tri">
+		<text>第3章</text>
+	</string>
+	<string id="st_chapter_four">
+		<text>フリープレイ</text>
+	</string>
+	<string id="ui_mm_show_wpn_panel">
+		<text>武器パネル</text>
+	</string>
+	<string id="ui_mm_common_gameplay">
+		<text>ゲームプレイ</text>
+	</string>
+	<string id="ui_mm_interface">
+		<text>インターフェースとHUD</text>
+	</string>
+	<string id="ui_mm_crosshair">
+		<text>照準</text>
+	</string>
+	<string id="ui_mm_camera">
+		<text>カメラ</text>
+	</string>
+	<string id="ui_mm_texture_settings">
+		<text>テクスチャ</text>
+	</string>
+	<string id="ui_mm_basic_grass_settings">
+		<text>草</text>
+	</string>
+	<string id="ui_mm_basic_particles_settings">
+		<text>パーティクル</text>
+	</string>
+	<string id="ui_mm_basic_water_settings">
+		<text>水面</text>
+	</string>
+	<string id="ui_mm_basic_smoothing_settings">
+		<text>アンチエイリアスと環境遮蔽</text>
+	</string>
+</string_table>

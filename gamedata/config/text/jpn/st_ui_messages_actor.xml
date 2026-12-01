@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="hmm">
+		<text>ん…</text>
+	</string>
+	<string id="ohh">
+		<text>うっ…</text>
+	</string>
+	<string id="really_tired">
+		<text>%c[ui_7]スパルタク%c[default]: 疲れた。寝ないとな…</text>
+	</string>
+	<string id="really_exhausted">
+		<text>%c[ui_7]スパルタク%c[default]: もう目が開けてられない…</text>
+	</string>
+	<string id="really_thirsty">
+		<text>%c[ui_7]スパルタク%c[default]: ひどく喉が渇いた…</text>
+	</string>
+	<string id="very_thirsty">
+		<text>%c[ui_7]スパルタク%c[default]: ああ…喉が渇いて死にそうだ…</text>
+	</string>
+	<string id="really_hungry">
+		<text>%c[ui_7]スパルタク%c[default]: 何か食わないとな…</text>
+	</string>
+	<string id="very_hungry">
+		<text>%c[ui_7]スパルタク%c[default]: 腹が減って死にそうだ…</text>
+	</string>
+	<string id="nearby_enemy">
+		<text>近くに敵がいる。寝てる場合じゃない！</text>
+	</string>
+	<string id="blow_sleep_need_cover">
+		<text>寝るなら身を隠せる場所を探さないと。</text>
+	</string>
+	<string id="no_need_sleep">
+		<text>疲れてないし、まだ眠くない！</text>
+	</string>
+	<string id="ui_has_pda_module">
+		<text>このモジュールはもう取り付けてある。</text>
+	</string>
+	<string id="havent_torch">
+		<text>ヘッドランプを持ってない。充電しようがないな。</text>
+	</string>
+	<string id="la_actor_sleep_hmmm">
+		<text>ん…</text>
+	</string>
+	<string id="la_actor_sleep_thirsty">
+		<text>喉が渇いた…寝る前に何か飲まないと。</text>
+	</string>
+	<string id="la_actor_sleep_hungry">
+		<text>腹が減った…寝る前に何か食わないと。</text>
+	</string>
+	<string id="la_actor_sleep_enemy">
+		<text>近くに敵がいる。寝てる場合じゃない！</text>
+	</string>
+	<string id="have_a_nap1">
+		<text>%c[ui_7]スパルタク%c[default]: 少しひと眠りしたいな…</text>
+	</string>
+	<string id="have_a_nap2">
+		<text>ひどく眠い…寝場所を探して、寝袋で休まないとな。</text>
+	</string>
+	<string id="have_a_nap3">
+		<text>寝ないとな…寝袋はどこだ？</text>
+	</string>
+	<string id="vodka_dialog">
+		<text>ウォッカを一杯飲んだ。</text>
+	</string>
+	<string id="kolbasa_dialog">
+		<text>ソーセージを食べた。</text>
+	</string>
+	<string id="bread_dialog">
+		<text>パンを食べた。</text>
+	</string>
+	<string id="conserva_dialog">
+		<text>缶詰を食べた。</text>
+	</string>
+	<string id="water_dialog">
+		<text>水を飲んだ。</text>
+	</string>
+	<string id="sleep_warning_all_pleasures">
+		<text>出血と被ばくのため眠れない。</text>
+	</string>
+	<string id="sleep_warning_bleeding">
+		<text>出血しているため眠れない。</text>
+	</string>
+	<string id="sleep_warning_radiation">
+		<text>被ばくしているため眠れない。</text>
+	</string>
+	<string id="kebab_dialog">
+		<text>シャワルマを食べた。</text>
+	</string>
+</string_table>

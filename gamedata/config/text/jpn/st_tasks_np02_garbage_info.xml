@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="task_article_gar_new_friends_step_1_text">
+		<text>コチェルガにヴォロベイ…聞いたことのないストーカーだ。ルーキーか？どちらにせよ、こいつらとうまくやって、ここで何が起きているのか事情をつかむしかない。\n
+\n</text>
+	</string>
+	<string id="task_article_gar_plans_are_being_changing_step_1_text">
+		<text>クソッ…ここはどこだ？何が起きてる？光熱放射が来て、俺たちは逃げて…ちくしょう、さっぱり思い出せない。どうやってここに来たんだ？どこかの地下みたいだが…まさか研究所か？仲間たちはどこだ、生きてるのか？わけが分からない。よし、まずはここから抜け出そう。\n
+\n</text>
+	</string>
+	<string id="task_article_gar_plans_are_being_changing_step_2_text">
+		<text>Значит, Свалка... уже хорошо. Недалеко отсюда у меня с парнями был личный схрон. Надо бы его проверить, может они уже там?</text>
+	</string>
+</string_table>

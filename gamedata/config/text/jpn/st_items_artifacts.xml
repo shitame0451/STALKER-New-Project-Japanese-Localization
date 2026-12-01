@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="st_af_accumulator">
+		<text>アキュムレーター</text>
+	</string>
+	<string id="st_af_accumulator_descr">
+		<text>伝説級のアーティファクト。構成成分が静電気に似た放電を引き起こすことは分かっているが、その仕組みはまだ解明されていない。体に近づけると活力が一気に湧くため、ゾーンの住人に重宝される。ただし、あまりに長くさらされると体力を消耗する。</text>
+	</string>
+	<string id="st_af_baloon_descr">
+		<text>伝説級のアーティファクト。死んだ動物がアノマリーの耐酸性の層に長く触れ続けると生じる。科学者たちも驚くことに、有害な性質を持たない。装着者の化学熱傷への耐性を大幅に高める。</text>
+	</string>
+	<string id="st_af_baloon_name">
+		<text>バブル</text>
+	</string>
+	<string id="st_af_battery_descr">
+		<text>伝説級のアーティファクト。アノマリー「ラスティ・ヘア」や「グラバー」で生まれる。いつ、どのように現れたかは不明。当初は売るしか使い道のない代物とされていたが、ベルトに装着すると皮膚の表面に電磁場を作り、衝撃の大半を吸収することがのちに分かった。希少で値が張り、しかも役に立つ。アーティファクトとしては申し分ない組み合わせだ。放射能を帯びている。</text>
+	</string>
+	<string id="st_af_battery_name">
+		<text>バッテリー</text>
+	</string>
+	<string id="st_af_brown_beads_descr">
+		<text>伝説級のアーティファクト。きわめて強い重力場を持ち、地球の引力を弱めるとともに、ほかの重力作用をすべて遮断する。有害な性質がないため、科学者の間で非常に需要が高い。</text>
+	</string>
+	<string id="st_af_brown_beads_name">
+		<text>ママズ・ビーズ</text>
+	</string>
+	<string id="st_af_chert_descr">
+		<text>良質なアーティファクト。亜鉛とアルミニウムがアノマリーの重力作用を長時間受けると、「フリント」が形成される。半径1メートル以内の地球の引力を弱め、装着者の体をわずかに軽くする。一方で消化を妨げる。</text>
+	</string>
+	<string id="st_af_chert_name">
+		<text>フリント</text>
+	</string>
+	<string id="st_af_chestnut_descr">
+		<text>希少なアーティファクト。アノマリー「バーント・ファズ」で生まれる。手に入れて研究用に持ち込めば、研究所は莫大な額を支払う用意がある。初期の分析によると、何らかの形で腱や骨に作用し、爆発による重傷を防ぐらしい。希少なため値が張る。放射能を帯びている。</text>
+	</string>
+	<string id="st_af_chestnut_name">
+		<text>チェスナット</text>
+	</string>
+	<string id="st_af_crystal_descr">
+		<text>希少なアーティファクト。めったに見つからず、手に入れた者は幸運とされる。あらゆる熱による影響から皮膚をしっかり守る。ユリの花に似た形の結晶で、それが名前の由来だ。放射能を帯びている。</text>
+	</string>
+	<string id="st_af_crystal_flower">
+		<text>リリー</text>
+	</string>
+	<string id="st_af_crystal_flower_descr">
+		<text>良質なアーティファクト。性質が花こう岩に近い石。重力場によって装着者の周囲からあらゆる生物を押しのけ、近接攻撃への耐性を高める。ただし、相応の放射線を出す。</text>
+	</string>
+	<string id="st_af_crystal_name">
+		<text>クリスタル</text>
+	</string>
+	<string id="st_af_crystal_thorn_descr">
+		<text>良質なアーティファクト。アノマリー「ラスティ・ヘア」や「グラバー」で生まれる。出回ることが少なく、実用性も高いため、市場では価値のある品とされている。身につけると皮膚に作用し、かまれたり切りつけられたりしても傷を負いにくくなる。放射能を帯びている。</text>
+	</string>
+	<string id="st_af_crystal_thorn_name">
+		<text>ポーキュパイン</text>
+	</string>
+	<string id="st_af_cuttlefish_descr">
+		<text>良質なアーティファクト。ひどい悪臭を放ち、ほかにも多くの有害な性質がある。その一方で、装着者の血液の止血能力をかなり高める。</text>
+	</string>
+	<string id="st_af_cuttlefish_name">
+		<text>カトルフィッシュ</text>
+	</string>
+	<string id="st_af_discharge_descr">
+		<text>伝説級のアーティファクト。一見すると放電がそのまま固まったように見えることから、この名がついた。不思議なことに、あらゆるプサイ作用に対して高い防護効果がある。値が張り、ストーカーに重宝される。</text>
+	</string>
+	<string id="st_af_discharge_name">
+		<text>ディスチャージ</text>
+	</string>
+	<string id="st_af_drops">
+		<text>ドロップレット</text>
+	</string>
+	<string id="st_af_drops_descr">
+		<text>安価なアーティファクト。黒ずんだしずくの形をしており、つやのある表面はひび割れに覆われている。熱による損傷に対する生物の耐性をいくらか高める。</text>
+	</string>
+	<string id="st_af_dummy_descr">
+		<text>希少なアーティファクト。その名に反して強力な異常重力場を持ち、あらゆる生物を押しのけて、装着者の近接攻撃への耐性を大幅に高める。わずかに放射線を出すが、それを補って余りある利点がある。</text>
+	</string>
+	<string id="st_af_dummy_name">
+		<text>シェル</text>
+	</string>
+	<string id="st_af_fireball_descr">
+		<text>良質なアーティファクト。名前のとおり炎の玉のような外見だが、やけどの心配なく手で持てる。周囲の環境にかかわらず、ごく狭い範囲を約24℃に保つ性質が重宝される。</text>
+	</string>
+	<string id="st_af_fireball_name">
+		<text>ファイアボール</text>
+	</string>
+	<string id="st_af_flash_descr">
+		<text>良質なアーティファクト。電荷を吸収して拡散させる驚くべき性質を持つ。大電流や高電圧の影響から人体を守ることができる。</text>
+	</string>
+	<string id="st_af_flash_name">
+		<text>フラッシュ</text>
+	</string>
+	<string id="st_af_flesh_chunk_descr">
+		<text>希少なアーティファクト。変形した動物組織でできており、肝臓に由来するものとみられている。化学物質で汚染された場所では、既知のあらゆる酸やアルカリを盛んに吸収する。装着者の血液の止血能力をいくらか低下させる。</text>
+	</string>
+	<string id="st_af_flesh_chunk_name">
+		<text>レバー</text>
+	</string>
+	<string id="st_af_fungus_descr">
+		<text>安価なアーティファクト。アノマリー「ラスティ・ヘア」や「グラバー」で生まれる。奇妙な色合いで、一見すると危険そうだ。悪臭を放ち、毒キノコのような姿をしている。大型生物の皮膚に作用し、ミュータントのかみ傷をはじめとする刺し傷や切り傷を負いにくくする。放射能を帯びている。</text>
+	</string>
+	<string id="st_af_fungus_name">
+		<text>トードストゥール</text>
+	</string>
+	<string id="st_af_giblets_descr">
+		<text>安価なアーティファクト。大型の動物の死骸から生じる。有害な性質がいくつもある一方、装着者の血液の止血能力をわずかに高める。</text>
+	</string>
+	<string id="st_af_giblets_name">
+		<text>ガッツ</text>
+	</string>
+	<string id="st_af_gold_beads_descr">
+		<text>希少なアーティファクト。有害な性質はいくつもあるが、血栓の形成を目に見えて促す。ゾーンの猟師や医療従事者に重宝され、科学者たちもこれには大金を払う用意がある。</text>
+	</string>
+	<string id="st_af_gold_beads_name">
+		<text>ゴールデン・ビーズ</text>
+	</string>
+	<string id="st_af_gold_fish_descr">
+		<text>希少なアーティファクト。強力な重力場によって、装着者をほかの重力作用から守る。科学者の間で需要が高い。</text>
+	</string>
+	<string id="st_af_gold_fish_name">
+		<text>ゴールドフィッシュ</text>
+	</string>
+	<string id="st_af_gravi_descr">
+		<text>良質なアーティファクト。科学的に未確認の岩石。ごく近い範囲のあらゆる重力作用を弱める性質がある。</text>
+	</string>
+	<string id="st_af_gravi_name">
+		<text>グラビ</text>
+	</string>
+	<string id="st_af_heart_descr">
+		<text>良質なアーティファクト。アノマリーで死んだ動物の体から生じる。科学者たちは、このアーティファクトが心臓の組織から形成されると考えている。化学熱傷への耐性を大幅に高めるが、血液の止血能力は低下する。</text>
+	</string>
+	<string id="st_af_heart_name">
+		<text>ハート</text>
+	</string>
+	<string id="st_af_hedgehog">
+		<text>ヘッジホッグ</text>
+	</string>
+	<string id="st_af_hedgehog_descr">
+		<text>安価なアーティファクト。触ると柔らかいとげでできている。仕組みは分かっていないが、ゾーンのミュータントを遠ざける。一方で放射線を出す。</text>
+	</string>
+	<string id="st_af_horn">
+		<text>スパイラル</text>
+	</string>
+	<string id="st_af_horn_descr">
+		<text>希少なアーティファクト。調査があまり進んでいない、奇妙な形のアーティファクト。血栓の形成を大幅に促す一方、物理的な作用に対する装着者の防護を大きく低下させる。</text>
+	</string>
+	<string id="st_af_ice_descr">
+		<text>アノマリー「エレクトロ」で生まれる。外見は「コロボーク」に似ており、強力な電場にさらされた「コロボーク」そのものだという説がある。分子構造は実際に雪の結晶に似ている。装着者の筋緊張を急激に高める作用を持つ。放射能を帯びている。</text>
+	</string>
+	<string id="st_af_ice_name">
+		<text>スノーフレーク</text>
+	</string>
+	<string id="st_af_jewel_descr">
+		<text>希少なアーティファクト。かつては何の役にも立たないガラクタとされていた。しかし少し前、常に体に触れさせておけば、どんなに強い幻覚でも完全に抑えられることが分かった。</text>
+	</string>
+	<string id="st_af_jewel_name">
+		<text>バウブル</text>
+	</string>
+	<string id="st_af_knot_descr">
+		<text>安価なアーティファクト。スポンジのような奇妙な形をしている。半径1メートル以内の地球の引力を弱め、装着者の体をわずかに軽くする。その一方で、原因は不明だが消化を妨げる。</text>
+	</string>
+	<string id="st_af_knot_name">
+		<text>ノット</text>
+	</string>
+	<string id="st_af_kolobok_descr">
+		<text>良質なアーティファクト。アノマリー「バーント・ファズ」で生まれる。かなり希少だ。名前の由来は分かっていないが、焚き火のそばでは食べられるのだと冗談交じりに語る者もいる。体を「活性化」させ、どんなに重いけがでも数分で回復させる性質が重宝される。装着者の遺伝物質に作用するという話を科学者たちが広めているが、今のところ裏付けはない。放射能を帯びている。</text>
+	</string>
+	<string id="st_af_kolobok_name">
+		<text>コロボーク</text>
+	</string>
+	<string id="st_af_lightning">
+		<text>ライトニング</text>
+	</string>
+	<string id="st_af_lightning_descr">
+		<text>安価なアーティファクト。有機質のアーティファクト。あらゆるプサイ作用から装着者の精神を守るという独特の性質を持つ。明るい光を放つことから、この名がついた。</text>
+	</string>
+	<string id="st_af_meat_chunk_descr">
+		<text>良質なアーティファクト。ひどくいびつな形をしている。アノマリーに巻き込まれた死体の筋組織から形成される。装着者の傷ついた組織の再生を大幅に早める一方、ほかのさまざまな影響に対する耐性を低下させる。</text>
+	</string>
+	<string id="st_af_meat_chunk_name">
+		<text>ミートチャンク</text>
+	</string>
+	<string id="st_af_medusa">
+		<text>ジェリーフィッシュ</text>
+	</string>
+	<string id="st_af_medusa_descr">
+		<text>安価なアーティファクト。弱い重力場を持ち、動く粒子を内部に捕らえる。ストーカーはこの性質を銃撃から身を守るために利用する。最大の欠点は、放射能を帯びていることだ。</text>
+	</string>
+	<string id="st_af_mercury_ball_descr">
+		<text>良質なアーティファクト。中心にかすかな火が灯っていることから、この名がついた。死んだストーカーの魂だという言い伝えがある。そのためか、装着者の精神はプサイ放射に耐えやすくなる。</text>
+	</string>
+	<string id="st_af_mercury_ball_name">
+		<text>フレーム</text>
+	</string>
+	<string id="st_af_mica_descr">
+		<text>希少なアーティファクト。アノマリーの中で何年もかけて形成された耐酸性の層が剥がれたもの。化学熱傷をよく防ぐが、装着者は強い酩酊状態に陥る。</text>
+	</string>
+	<string id="st_af_mica_name">
+		<text>マイカ</text>
+	</string>
+	<string id="st_af_moonlight_descr">
+		<text>希少なアーティファクト。静電気を帯びるアーティファクトで、電気パルスを受けると共振する。スロットに装着すると最寄りのアノマリーに同調し、電気パルスと逆位相で共振することで、放電の大部分あるいはすべてを打ち消す。</text>
+	</string>
+	<string id="st_af_moonlight_name">
+		<text>ムーンライト</text>
+	</string>
+	<string id="st_af_night_star_descr">
+		<text>希少なアーティファクト。装着者の周囲に強い重力場を作り、銃撃によるダメージを大幅に抑える。わずかに放射能を帯びている。ストーカーの間では非常に重宝される。</text>
+	</string>
+	<string id="st_af_night_star_name">
+		<text>ナイトスター</text>
+	</string>
+	<string id="st_af_pellicle_descr">
+		<text>伝説級のアーティファクト。きわめて希少で、このような物質が自然界に存在することすら知らない研究者も多い。半径2メートルほどの範囲を一定の温度に保ち、皮膚が酸やアルカリの影響を受けにくくする。</text>
+	</string>
+	<string id="st_af_pellicle_name">
+		<text>ペリクル</text>
+	</string>
+	<string id="st_af_pupil_descr">
+		<text>伝説的なアーティファクト。ストーカーなら誰でも一度は耳にしたことがある。これを手にした者は、ほぼ無敵と言っても過言ではない。科学者たちがこぞって探し求めるが、何の害もないこんな掘り出し物を手放したがるストーカーはいない。</text>
+	</string>
+	<string id="st_af_pupil_name">
+		<text>パラサイト</text>
+	</string>
+	<string id="st_af_quartz">
+		<text>クォーツァイト</text>
+	</string>
+	<string id="st_af_quartz_descr">
+		<text>希少なアーティファクト。高熱で生まれた、鉱物に似た構造を持つ光沢のあるアーティファクト。あらゆる種類の電磁波を盛んに吸収するが、触れるとひんやりしている。</text>
+	</string>
+	<string id="st_af_rad_bolt">
+		<text>放射性ボルト</text>
+	</string>
+	<string id="st_af_rad_bolt_descr">
+		<text>ダミー。放射能を帯びた、ごく普通のボルト。なぜか検出器がアノマリー特有の放射を検知するが、役に立つ性質は確認されていない。</text>
+	</string>
+	<string id="st_af_rad_chip">
+		<text>放射性の金属片</text>
+	</string>
+	<string id="st_af_rad_chip_descr">
+		<text>ダミー。放射線を出す、ごく普通の金属片。理由は不明だが、検出器はこの破片からアノマリー反応を検知する。役に立つ性質はない。</text>
+	</string>
+	<string id="st_af_red_beads">
+		<text>アイ</text>
+	</string>
+	<string id="st_af_red_beads_descr">
+		<text>伝説級のアーティファクト。人間の目によく似たこのアーティファクトは、持ち主の体にきわめて高い耐火性を与える。ベテランのストーカーの間では、プサイ放射も防げるという言い伝えがある。</text>
+	</string>
+	<string id="st_af_sea_urchin_descr">
+		<text>希少なアーティファクト。アノマリー「ラスティ・ヘア」や「グラバー」で生まれる。どのような仕組みで働くのか、科学的にはまだ分かっていない。判明しているのは、ほこりほどの大きなものも含め、空気中のあらゆる放射性粒子の動きを遅らせることだけだ。有害な性質はない。</text>
+	</string>
+	<string id="st_af_sea_urchin_name">
+		<text>アーチン</text>
+	</string>
+	<string id="st_af_slime">
+		<text>スライム</text>
+	</string>
+	<string id="st_af_slime_descr">
+		<text>安価なアーティファクト。化学アノマリーは、接している面を溶かしてしまわないよう下に保護層を形成する。その層が十分にたまると、このアーティファクトになる。手触りは不快だ。化学熱傷をある程度防ぐが、代わりに短時間でかなりの酩酊状態を引き起こす。</text>
+	</string>
+	<string id="st_af_slug_descr">
+		<text>良質なアーティファクト。耐酸性の薄膜が何枚も圧着してできている。ひんやりしていて手触りは不快だ。装着者を強く酔わせるが、化学熱傷はある程度防げる。</text>
+	</string>
+	<string id="st_af_slug_name">
+		<text>スラグ</text>
+	</string>
+	<string id="st_af_soother_descr">
+		<text>希少なアーティファクト。周囲に指向性のある球状の重力場を発生させ、地球の引力を大きく弱める。原因は不明だが、消化を妨げる。</text>
+	</string>
+	<string id="st_af_soother_name">
+		<text>トリンケット</text>
+	</string>
+	<string id="st_af_soul">
+		<text>ソウル</text>
+	</string>
+	<string id="st_af_soul_descr">
+		<text>希少なアーティファクト。周囲に作る特殊な場によって心地よい温かさを放ち、気持ちを落ち着ける。アノマリーで命を落としたストーカーの魂のかけらから生まれるという言い伝えがある。組織の再生を大幅に早めるが、ゾーンのさまざまな影響に対する耐性が下がる。</text>
+	</string>
+	<string id="st_af_sparkler">
+		<text>スパークラー</text>
+	</string>
+	<string id="st_af_sparkler_descr">
+		<text>安価なアーティファクト。比較的よく見つかり、値段も安いが、十分に使い道がある。小さな放電に対する追加の防護を得られるため、特に科学者の間で重宝される。</text>
+	</string>
+	<string id="st_af_sphere_descr">
+		<text>アノマリー「バーント・ファズ」で生まれる。心地よく活力の湧く温かさを放ち、急な発火を防ぐ。身につけているうちに皮膚はごわつき、丈夫になる。銃弾は防げないが、爆発にはずっと強くなる。放射能を帯びている。</text>
+	</string>
+	<string id="st_af_sphere_name">
+		<text>スフィア</text>
+	</string>
+	<string id="st_af_spine_descr">
+		<text>アノマリー「バーント・ファズ」で生まれる。かなり粘り気があるが、特定の化学試薬に触れると硬化する。周囲の気温を周期的に下げる性質がある。放射能を帯びている。</text>
+	</string>
+	<string id="st_af_spine_name">
+		<text>スパイン</text>
+	</string>
+	<string id="st_af_spring_descr">
+		<text>伝説級のアーティファクト。きわめて強い重力場を持ち、あらゆる生き物を遠ざけ、動く物体を捕らえる。ストーカーはこの性質を、ミュータントにかまれたり銃で撃たれたりするのを防ぐために利用する。科学者の間では非常に高く評価されている。</text>
+	</string>
+	<string id="st_af_spring_name">
+		<text>スプリング</text>
+	</string>
+	<string id="st_af_stone_bile">
+		<text>ラング</text>
+	</string>
+	<string id="st_af_stone_bile_descr">
+		<text>安価なアーティファクト。化石化した植物の残骸や骨、鉱物が圧縮されてできた黄緑色の塊。人体に有害な化学物質を部分的に中和する。血液の止血能力がわずかに低下する。</text>
+	</string>
+	<string id="st_af_stone_blood">
+		<text>ストーンブラッド</text>
+	</string>
+	<string id="st_af_stone_blood_descr">
+		<text>安価なアーティファクト。重合した植物の残骸や土、骨が押し固められ、奇妙にねじれた赤みがかった塊。見た目はかなりいびつだ。当初は数多くの悪影響が確認されたが、のちに装着者の組織の再生を早めることが分かった。</text>
+	</string>
+	<string id="st_af_stone_flower_descr">
+		<text>良質なアーティファクト。内部に散らばる金属化合物が美しい光の模様を作り、暗闇で眺めていても飽きない。重力場によって持ち主を銃撃から守るが、放射線も出している。</text>
+	</string>
+	<string id="st_af_stone_flower_name">
+		<text>ストーン・フラワー</text>
+	</string>
+	<string id="st_af_thorn">
+		<text>ソーン</text>
+	</string>
+	<string id="st_af_thorn_descr">
+		<text>安価なアーティファクト。アノマリー「グラバー」で生まれる。比較的ありふれていて安価だが、科学者にとってもストーカーにとっても興味深い。わずかな神経パルスを脳に送り、空腹をつかさどる部位の働きを乱す。人体に危険はないが、食事の必要量は減る。放射能を帯びている。</text>
+	</string>
+	<string id="st_af_twinkle_descr">
+		<text>良質なアーティファクト。ひときわ明るく輝くことからこの名がついた。幻覚を抑える作用がある。</text>
+	</string>
+	<string id="st_af_twinkle_name">
+		<text>キャンドル</text>
+	</string>
+	<string id="st_af_vyvert">
+		<text>レンチド</text>
+	</string>
+	<string id="st_af_vyvert_descr">
+		<text>安価なアーティファクト。周囲に磁場を作り、ほかのあらゆる重力場や衝撃の力を弱める。よく見つかるので、ストーカーの間では高値がつかない。</text>
+	</string>
+	<string id="st_af_glass_name">
+		<text>ファイアフライ</text>
+	</string>
+</string_table>

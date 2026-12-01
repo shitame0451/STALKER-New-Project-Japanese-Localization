@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="st_bolt">
+		<text>ボルト</text>
+	</string>
+	<string id="st_knife">
+		<text>ナイフ</text>
+	</string>
+	<string id="st_knife_desc">
+		<text>ナイフ。装備としてのナイフの価値を軽んじる者は多いが、経験を積んだ者は必ず持ち歩く。</text>
+	</string>
+	<string id="st_pistols">
+		<text>Пистолеты</text>
+	</string>
+	<string id="st_wpn_pm">
+		<text>ПМ</text>
+	</string>
+	<string id="st_wpn_pm_desc">
+		<text>%c[ui_7]Пистолет%c[default]. Пистолет Макарова, самое распространённое оружие в Зоне. Малая ёмкость магазина и сильный разброс с лихвой уравновновешиваются его надёжностью и дешевизной.</text>
+	</string>
+	<string id="st_wpn_pm_old">
+		<text>古びたPM</text>
+	</string>
+	<string id="st_wpn_pm_old_descr">
+		<text>ピストル。おなじみのPMだが、そろそろ寿命かもしれない。</text>
+	</string>
+</string_table>

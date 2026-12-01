@@ -1,0 +1,858 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="actor">
+		<text>ストーカー</text>
+	</string>
+	<string id="actor_btn_hint">
+		<text>マークド・ワンを中央に表示</text>
+	</string>
+	<string id="add_spot_btn_hint">
+		<text>マーカーを追加</text>
+	</string>
+	<string id="bandit">
+		<text>バンディット</text>
+	</string>
+	<string id="blowout_hideplace_hint">
+		<text>光熱放射からの避難場所</text>
+	</string>
+	<string id="blowout_hideplace_hint_d">
+		<text>距離</text>
+	</string>
+	<string id="dialogs_my_car_nm">
+		<text>自分の車</text>
+	</string>
+	<string id="dolg">
+		<text>デューティー</text>
+	</string>
+	<string id="ecolog">
+		<text>科学者</text>
+	</string>
+	<string id="esc_side_ticket_to_home_treasure_spot">
+		<text>Тайник Ястреба</text>
+	</string>
+	<string id="esc_tr_map_sedoj_magaz_spot">
+		<text>Седой</text>
+	</string>
+	<string id="filter_primary_objects_text">
+		<text>ロケーション</text>
+	</string>
+	<string id="filter_quest_npcs_text">
+		<text>重要な対象</text>
+	</string>
+	<string id="filter_secondary_tasks_text">
+		<text>道中のクエスト</text>
+	</string>
+	<string id="filter_special_areas_text">
+		<text>特殊地点</text>
+	</string>
+	<string id="filter_treasures_text">
+		<text>スタッシュ</text>
+	</string>
+	<string id="free_stalker">
+		<text>ローナー</text>
+	</string>
+	<string id="freedom">
+		<text>フリーダム</text>
+	</string>
+	<string id="gar_legend_backslider_nest_unknown_spot">
+		<text>Странный сигнал шел отсюда</text>
+	</string>
+	<string id="gar_secret_lab_entrance_fake_1_spot_text">
+		<text>Возможное место раскопок</text>
+	</string>
+	<string id="gar_secret_lab_entrance_fake_2_spot_text">
+		<text>Возможное место раскопок</text>
+	</string>
+	<string id="gar_secret_lab_entrance_spot_text">
+		<text>Возможное место раскопок</text>
+	</string>
+	<string id="Global Map">
+		<text>広域マップ</text>
+	</string>
+	<string id="global_map">
+		<text>通信</text>
+	</string>
+	<string id="global_map_btn_hint">
+		<text>ゾーンのマップへ</text>
+	</string>
+	<string id="hobby_barman">
+		<text>バーテンダー</text>
+	</string>
+	<string id="hobby_boss">
+		<text>派閥リーダー</text>
+	</string>
+	<string id="hobby_collect">
+		<text>回収屋</text>
+	</string>
+	<string id="hobby_colonel">
+		<text>陸軍大佐</text>
+	</string>
+	<string id="hobby_commander">
+		<text>中隊長</text>
+	</string>
+	<string id="hobby_commander_squad">
+		<text>分隊長</text>
+	</string>
+	<string id="hobby_coordinator">
+		<text>調整役</text>
+	</string>
+	<string id="hobby_courier">
+		<text>運び屋</text>
+	</string>
+	<string id="hobby_digger">
+		<text>ディガー</text>
+	</string>
+	<string id="hobby_electric">
+		<text>電子機器の技師</text>
+	</string>
+	<string id="hobby_fan">
+		<text>狂信者</text>
+	</string>
+	<string id="hobby_free">
+		<text>ローナー</text>
+	</string>
+	<string id="hobby_gopstop">
+		<text>チンピラ</text>
+	</string>
+	<string id="hobby_guard">
+		<text>警備員</text>
+	</string>
+	<string id="hobby_guider">
+		<text>ガイド</text>
+	</string>
+	<string id="hobby_hunter">
+		<text>ハンター</text>
+	</string>
+	<string id="hobby_mechanic">
+		<text>銃器技師</text>
+	</string>
+	<string id="hobby_medic">
+		<text>医師</text>
+	</string>
+	<string id="hobby_nalet">
+		<text>襲撃犯</text>
+	</string>
+	<string id="hobby_nodata">
+		<text>不明</text>
+	</string>
+	<string id="hobby_oper">
+		<text>工作員</text>
+	</string>
+	<string id="hobby_pahan">
+		<text>親分</text>
+	</string>
+	<string id="hobby_scout">
+		<text>偵察兵</text>
+	</string>
+	<string id="hobby_sergeant">
+		<text>陸軍軍曹</text>
+	</string>
+	<string id="hobby_smotr">
+		<text>縄張りの監督役</text>
+	</string>
+	<string id="hobby_trader">
+		<text>トレーダー</text>
+	</string>
+	<string id="killer">
+		<text>傭兵</text>
+	</string>
+	<string id="lc_escape_to_garbage_01_name">
+		<text>на Свалку</text>
+	</string>
+	<string id="lc_garbage_to_escape_01_name">
+		<text>на Кордон</text>
+	</string>
+	<string id="Local Map">
+		<text>周辺マップ</text>
+	</string>
+	<string id="military">
+		<text>軍人</text>
+	</string>
+	<string id="missions_list">
+		<text>クエスト一覧</text>
+	</string>
+	<string id="monolith">
+		<text>モノリス</text>
+	</string>
+	<string id="monster">
+		<text>ミュータント</text>
+	</string>
+	<string id="month_april">
+		<text>4月</text>
+	</string>
+	<string id="month_august">
+		<text>8月</text>
+	</string>
+	<string id="month_december">
+		<text>12月</text>
+	</string>
+	<string id="month_february">
+		<text>2月</text>
+	</string>
+	<string id="month_january">
+		<text>1月</text>
+	</string>
+	<string id="month_july">
+		<text>7月</text>
+	</string>
+	<string id="month_june">
+		<text>6月</text>
+	</string>
+	<string id="month_march">
+		<text>3月</text>
+	</string>
+	<string id="month_may">
+		<text>5月</text>
+	</string>
+	<string id="month_november">
+		<text>11月</text>
+	</string>
+	<string id="month_october">
+		<text>10月</text>
+	</string>
+	<string id="month_september">
+		<text>9月</text>
+	</string>
+	<string id="pda_btn_accomplished">
+		<text>完了</text>
+	</string>
+	<string id="pda_btn_accomplished_hint">
+		<text>完了したクエストを表示</text>
+	</string>
+	<string id="pda_btn_active">
+		<text>進行中</text>
+	</string>
+	<string id="pda_btn_active_hint">
+		<text>進行中のクエストを表示</text>
+	</string>
+	<string id="pda_btn_close">
+		<text>PDAの電源を切る</text>
+	</string>
+	<string id="pda_btn_contacts">
+		<text>連絡先</text>
+	</string>
+	<string id="pda_btn_contacts_hint">
+		<text>近くにいるストーカーの一覧を表示</text>
+	</string>
+	<string id="pda_btn_diary">
+		<text>日誌</text>
+	</string>
+	<string id="pda_btn_diary_hint">
+		<text>日誌を表示</text>
+	</string>
+	<string id="pda_btn_downs">
+		<text>ダウンロード</text>
+	</string>
+	<string id="pda_btn_downs_hint">
+		<text>PCから受信したデータを表示</text>
+	</string>
+	<string id="pda_btn_enc_hint">
+		<text>百科事典を表示</text>
+	</string>
+	<string id="pda_btn_failed">
+		<text>失敗</text>
+	</string>
+	<string id="pda_btn_failed_hint">
+		<text>失敗したクエストを表示</text>
+	</string>
+	<string id="pda_btn_info">
+		<text>情報</text>
+	</string>
+	<string id="pda_btn_journal">
+		<text>記録</text>
+	</string>
+	<string id="pda_btn_journal_hint">
+		<text>記録を表示</text>
+	</string>
+	<string id="pda_btn_logs">
+		<text>受信履歴</text>
+	</string>
+	<string id="pda_btn_logs_hint">
+		<text>メッセージ履歴を表示</text>
+	</string>
+	<string id="pda_btn_map">
+		<text>マップ</text>
+	</string>
+	<string id="pda_btn_map_hint">
+		<text>ゾーンのマップを表示</text>
+	</string>
+	<string id="pda_btn_news">
+		<text>履歴</text>
+	</string>
+	<string id="pda_btn_news_hint">
+		<text>メッセージ履歴を表示</text>
+	</string>
+	<string id="pda_btn_off_hint">
+		<text>電源を切る</text>
+	</string>
+	<string id="pda_btn_own">
+		<text>自分のマーカー</text>
+	</string>
+	<string id="pda_btn_own_hint">
+		<text>自分のマーカーをマップに表示</text>
+	</string>
+	<string id="pda_btn_quests">
+		<text>マップ</text>
+	</string>
+	<string id="pda_btn_quests_hint">
+		<text>クエスト情報を表示</text>
+	</string>
+	<string id="pda_btn_ranking">
+		<text>統計</text>
+	</string>
+	<string id="pda_btn_ranking_hint">
+		<text>個人の統計を表示</text>
+	</string>
+	<string id="pda_btn_skills">
+		<text>人物</text>
+	</string>
+	<string id="pda_btn_skills_hint">
+		<text>キャラクターの能力を表示</text>
+	</string>
+	<string id="pda_btn_skiped">
+		<text>中止</text>
+	</string>
+	<string id="pda_btn_skiped_hint">
+		<text>中止したクエストを表示</text>
+	</string>
+	<string id="pda_btn_statistics">
+		<text>統計</text>
+	</string>
+	<string id="pda_btn_statistics_hint">
+		<text>プレイ統計を表示</text>
+	</string>
+	<string id="pda_community">
+		<text>派閥</text>
+	</string>
+	<string id="pda_contacts">
+		<text>連絡先</text>
+	</string>
+	<string id="pda_cur_time">
+		<text>現在時刻:</text>
+	</string>
+	<string id="pda_date_filter">
+		<text>日付フィルター</text>
+	</string>
+	<string id="pda_edit_user_task_btn_hint">
+		<text>説明を編集</text>
+	</string>
+	<string id="pda_encyclopedia">
+		<text>百科事典</text>
+	</string>
+	<string id="pda_encyclopedia_catalogMap">
+		<text>記事一覧</text>
+	</string>
+	<string id="pda_filter_news">
+		<text>ニュースを表示</text>
+	</string>
+	<string id="pda_filter_talk">
+		<text>会話を表示</text>
+	</string>
+	<string id="pda_hobby">
+		<text>職業</text>
+	</string>
+	<string id="pda_legend_caption">
+		<text>凡例</text>
+	</string>
+	<string id="pda_name">
+		<text>名前</text>
+	</string>
+	<string id="pda_notes">
+		<text>ノート</text>
+	</string>
+	<string id="pda_personal_goodwill">
+		<text>態度</text>
+	</string>
+	<string id="pda_rank">
+		<text>ランク</text>
+	</string>
+	<string id="pda_relation">
+		<text>関係</text>
+	</string>
+	<string id="pda_remove_btn_hint">
+		<text>マーカーを削除</text>
+	</string>
+	<string id="pda_score">
+		<text>経験値</text>
+	</string>
+	<string id="pda_show_descr_btn_hint">
+		<text>移動</text>
+	</string>
+	<string id="pda_show_location_btn_hint">
+		<text>マップにマーカーを表示</text>
+	</string>
+	<string id="pda_show_pointer_btn_hint">
+		<text>マーカーを有効にする</text>
+	</string>
+	<string id="pda_stat_1">
+		<text>ゾーンでの活動時間:</text>
+	</string>
+	<string id="pda_stat_2">
+		<text>光熱放射を生き延びた回数</text>
+	</string>
+	<string id="pda_stat_3">
+		<text>完了したクエスト</text>
+	</string>
+	<string id="pda_stat_4">
+		<text>倒したミュータント:</text>
+	</string>
+	<string id="pda_stat_5">
+		<text>倒したストーカー:</text>
+	</string>
+	<string id="pda_stat_6">
+		<text>発見したアーティファクト</text>
+	</string>
+	<string id="pda_stat_7">
+		<text>発見したスタッシュ</text>
+	</string>
+	<string id="pda_stat_favorite_weapon">
+		<text>愛用の武器</text>
+	</string>
+	<string id="pda_stat_mutant_killed">
+		<text>倒した中で最も強いミュータント</text>
+	</string>
+	<string id="pda_switch_description_btn_hint">
+		<text>マップとテキストを切り替える</text>
+	</string>
+	<string id="pda_tasks">
+		<text>クエスト</text>
+	</string>
+	<string id="pda_waiting">
+		<text>が待機中です。</text>
+	</string>
+	<string id="remove_spot_btn_hint">
+		<text>マーカーを削除</text>
+	</string>
+	<string id="show_areas_hint">
+		<text>特殊地点のマーカー</text>
+	</string>
+	<string id="st_about_zone">
+		<text>ゾーンでの暮らし</text>
+	</string>
+	<string id="st_change_level">
+		<text>エリア移動</text>
+	</string>
+	<string id="st_communication">
+		<text>通信</text>
+	</string>
+	<string id="st_community_attitude">
+		<text>態度</text>
+	</string>
+	<string id="st_community_goodwill">
+		<text>好感度</text>
+	</string>
+	<string id="st_community_goodwill_delta">
+		<text>対個人</text>
+	</string>
+	<string id="st_community_reputation">
+		<text>評判</text>
+	</string>
+	<string id="st_default_goodwill">
+		<text>派閥間</text>
+	</string>
+	<string id="st_detail_list_for_community_relations">
+		<text>派閥との関係</text>
+	</string>
+	<string id="st_detail_list_for_foo">
+		<text>統計</text>
+	</string>
+	<string id="st_devices">
+		<text>装置</text>
+	</string>
+	<string id="st_diary">
+		<text>日誌</text>
+	</string>
+	<string id="st_enemies">
+		<text>敵対</text>
+	</string>
+	<string id="st_folklore">
+		<text>焚き火で語られる話</text>
+	</string>
+	<string id="st_friend">
+		<text>友人</text>
+	</string>
+	<string id="st_grenade_hint">
+		<text>グレネード</text>
+	</string>
+	<string id="st_jup_b32_has_af">
+		<text>スキャナーがアーティファクトを検出しました:</text>
+	</string>
+	<string id="st_jup_b32_no_af">
+		<text>スキャナーによると、アーティファクトは見当たりません。</text>
+	</string>
+	<string id="st_letters">
+		<text>手紙とメモ</text>
+	</string>
+	<string id="st_location">
+		<text>場所:</text>
+	</string>
+	<string id="st_lore_letters">
+		<text>その他</text>
+	</string>
+	<string id="st_map_actor">
+		<text>スパルタク</text>
+	</string>
+	<string id="st_movement">
+		<text>移動</text>
+	</string>
+	<string id="st_mspot_guide">
+		<text>ガイド</text>
+	</string>
+	<string id="st_mspot_repairer">
+		<text>修理屋</text>
+	</string>
+	<string id="st_mspot_supplier">
+		<text>地元のトレーダー</text>
+	</string>
+	<string id="st_nature_of_zone">
+		<text>自然</text>
+	</string>
+	<string id="st_news">
+		<text>ニュース</text>
+	</string>
+	<string id="st_notes">
+		<text>手紙とメモ</text>
+	</string>
+	<string id="st_pda_bandit">
+		<text>バンディット</text>
+	</string>
+	<string id="st_pda_detail_info">
+		<text>詳細情報</text>
+	</string>
+	<string id="st_pda_dolg">
+		<text>デューティー</text>
+	</string>
+	<string id="st_pda_ecolog">
+		<text>科学者</text>
+	</string>
+	<string id="st_pda_freedom">
+		<text>フリーダム</text>
+	</string>
+	<string id="st_pda_killer">
+		<text>傭兵</text>
+	</string>
+	<string id="st_pda_military">
+		<text>ミリタリー</text>
+	</string>
+	<string id="st_pda_monolith">
+		<text>モノリス</text>
+	</string>
+	<string id="st_pda_monster_kills">
+		<text>倒したミュータント</text>
+	</string>
+	<string id="st_pda_notes">
+		<text>PDAの記録</text>
+	</string>
+	<string id="st_pda_player_statistic">
+		<text>プレイヤー統計</text>
+	</string>
+	<string id="st_pda_quest_complete">
+		<text>完了したクエスト</text>
+	</string>
+	<string id="st_pda_stalker">
+		<text>ローナー</text>
+	</string>
+	<string id="st_pda_stalker_kills">
+		<text>倒したストーカー</text>
+	</string>
+	<string id="st_pda_statistic_reputation">
+		<text>評判</text>
+	</string>
+	<string id="st_pda_statistic_score">
+		<text>統計</text>
+	</string>
+	<string id="st_pda_task_detail_information">
+		<text>クエスト情報を表示</text>
+	</string>
+	<string id="st_pda_top20">
+		<text>優秀なストーカー</text>
+	</string>
+	<string id="st_pda_total">
+		<text>合計</text>
+	</string>
+	<string id="st_pda_trader">
+		<text>トレーダー</text>
+	</string>
+	<string id="st_personal_notes">
+		<text>個人の記録</text>
+	</string>
+	<string id="st_secrets_of_zone">
+		<text>秘密組織</text>
+	</string>
+	<string id="st_story_of_the_zone">
+		<text>ゾーンの誕生</text>
+	</string>
+	<string id="st_survival">
+		<text>サバイバル</text>
+	</string>
+	<string id="st_target">
+		<text>目標</text>
+	</string>
+	<string id="st_tip">
+		<text>メッセージ</text>
+	</string>
+	<string id="st_ui_pda_actor_box">
+		<text>個人用収納箱</text>
+	</string>
+	<string id="st_ui_inventory_box">
+		<text>収納箱</text>
+	</string>
+	<string id="st_ui_pda_anomaly">
+		<text>大規模アノマリー</text>
+	</string>
+	<string id="st_ui_pda_home">
+		<text>安全地帯</text>
+	</string>
+	<string id="st_ui_pda_legend_additional_task">
+		<text>サイドクエスト</text>
+	</string>
+	<string id="st_ui_pda_legend_barman">
+		<text>バーテンダー</text>
+	</string>
+	<string id="st_ui_pda_legend_boss">
+		<text>リーダー</text>
+	</string>
+	<string id="st_ui_pda_legend_campfire">
+		<text>焚き火</text>
+	</string>
+	<string id="st_ui_pda_legend_enemies">
+		<text>敵</text>
+	</string>
+	<string id="st_ui_pda_legend_friends">
+		<text>味方</text>
+	</string>
+	<string id="st_ui_pda_legend_hunter">
+		<text>ハンター</text>
+	</string>
+	<string id="st_ui_pda_legend_leader">
+		<text>派閥リーダー</text>
+	</string>
+	<string id="st_ui_pda_legend_main_task">
+		<text>メインクエスト</text>
+	</string>
+	<string id="st_ui_pda_legend_mechanic">
+		<text>技師</text>
+	</string>
+	<string id="st_ui_pda_legend_medic">
+		<text>医療担当</text>
+	</string>
+	<string id="st_ui_pda_legend_neutrals">
+		<text>中立</text>
+	</string>
+	<string id="st_ui_pda_legend_primary_objects">
+		<text>ロケーション</text>
+	</string>
+	<string id="st_ui_pda_legend_sci">
+		<text>エコロジスト</text>
+	</string>
+	<string id="st_ui_pda_legend_scout">
+		<text>ガイド</text>
+	</string>
+	<string id="st_ui_pda_legend_secrets">
+		<text>スタッシュ</text>
+	</string>
+	<string id="st_ui_pda_legend_squad">
+		<text>分隊長</text>
+	</string>
+	<string id="st_ui_pda_legend_trader">
+		<text>トレーダー</text>
+	</string>
+	<string id="st_ui_pda_legend_vip">
+		<text>重要人物</text>
+	</string>
+	<string id="st_ui_pda_nest">
+		<text>ミュータントの巣</text>
+	</string>
+	<string id="st_ui_pda_question">
+		<text>ランダムイベント</text>
+	</string>
+	<string id="st_ui_pda_secret">
+		<text>スタッシュ</text>
+	</string>
+	<string id="st_weapon">
+		<text>武器</text>
+	</string>
+	<string id="stalker">
+		<text>ストーカー</text>
+	</string>
+	<string id="Time">
+		<text>時刻</text>
+	</string>
+	<string id="to_np01_escape">
+		<text>на Кордон</text>
+	</string>
+	<string id="to_np02_garbage">
+		<text>на Свалку</text>
+	</string>
+	<string id="tr_man_stash_nm">
+		<text>スタッシュ</text>
+	</string>
+	<string id="trader">
+		<text>トレーダー</text>
+	</string>
+	<string id="ui_logs_center_caption">
+		<text>メッセージ履歴</text>
+	</string>
+	<string id="ui_map_btn_center">
+		<text>プレイヤーをマップの中央に表示</text>
+	</string>
+	<string id="ui_map_btn_down">
+		<text>下へ移動</text>
+	</string>
+	<string id="ui_map_btn_left">
+		<text>左へ移動</text>
+	</string>
+	<string id="ui_map_btn_legend">
+		<text>凡例を表示</text>
+	</string>
+	<string id="ui_map_btn_right">
+		<text>右へ移動</text>
+	</string>
+	<string id="ui_map_btn_up">
+		<text>上へ移動</text>
+	</string>
+	<string id="ui_map_btn_zmreset">
+		<text>最小倍率</text>
+	</string>
+	<string id="ui_map_btn_zoom_in">
+		<text>拡大</text>
+	</string>
+	<string id="ui_map_btn_zoom_out">
+		<text>縮小</text>
+	</string>
+	<string id="ui_pda_base_comm">
+		<text>通信</text>
+	</string>
+	<string id="ui_pda_base_comm_hint">
+		<text>離れた場所にいるストーカーと話す</text>
+	</string>
+	<string id="ui_pda_base_contacts">
+		<text>連絡先</text>
+	</string>
+	<string id="ui_pda_base_mplayer">
+		<text>音楽プレイヤー</text>
+	</string>
+	<string id="ui_pda_base_mplayer_hint">
+		<text>暇つぶし…</text>
+	</string>
+	<string id="ui_pda_base_tetris">
+		<text>娯楽</text>
+	</string>
+	<string id="ui_pda_base_tetris_hint">
+		<text>暇つぶし…</text>
+	</string>
+	<string id="ui_pda_details">
+		<text># /情報</text>
+	</string>
+	<string id="ui_pda_downloads">
+		<text># /ダウンロード</text>
+	</string>
+	<string id="ui_pda_task_list">
+		<text>クエスト一覧</text>
+	</string>
+	<string id="ui_ranking_center_caption">
+		<text>実績</text>
+	</string>
+	<string id="ui_show_second_task_wnd">
+		<text>クエスト一覧の表示を切り替える</text>
+	</string>
+	<string id="ui_task_btn_focus_center">
+		<text>クエストの位置をマップの中央に表示</text>
+	</string>
+	<string id="ui_task_btn_focus_center2">
+		<text>クエストの位置をマップの中央に表示</text>
+	</string>
+	<string id="ui_task_btn_visible_map_spot">
+		<text>マップ上のクエストマーカーの表示を切り替える</text>
+	</string>
+	<string id="zombied">
+		<text>ゾンビ</text>
+	</string>
+	<string id="zoom_in_btn_hint">
+		<text>拡大</text>
+	</string>
+	<string id="zoom_out_btn_hint">
+		<text>縮小</text>
+	</string>
+	<string id="to_np02_garbage_und">
+		<text>в подземелья Свалки</text>
+	</string>
+	<string id="gar_legend_backslider_nest_spot">
+		<text>Убежище диггера</text>
+	</string>
+	<string id="st_notes_etc">
+		<text>その他</text>
+	</string>
+	<string id="st_prestory">
+		<text>前史</text>
+	</string>
+	<string id="st_diary_ch_1">
+		<text>第1章</text>
+	</string>
+	<string id="st_diary_ch_2">
+		<text>Глава 2</text>
+	</string>
+	<string id="st_pda_note">
+		<text>PDAの記録</text>
+	</string>
+	<string id="st_pda_quest_fail">
+		<text>失敗したクエスト</text>
+	</string>
+	<string id="st_pda_cyclic">
+		<text>繰り返しクエスト</text>
+	</string>
+	<string id="st_pda_secondary">
+		<text>サイドクエスト</text>
+	</string>
+	<string id="st_pda_main">
+		<text>メインクエスト</text>
+	</string>
+	<string id="pda_btn_relations_hint">
+		<text>派閥との関係</text>
+	</string>
+	<string id="st_enemy">
+		<text>敵対</text>
+	</string>
+	<string id="st_unfriend">
+		<text>不仲</text>
+	</string>
+	<string id="st_neutral">
+		<text>面識なし</text>
+	</string>
+	<string id="st_familiar">
+		<text>知り合い</text>
+	</string>
+	<string id="st_friends">
+		<text>友好</text>
+	</string>
+	<string id="pda_change_tab_enc">
+		<text>ノートのタブを切り替える</text>
+	</string>
+	<string id="pda_change_tab">
+		<text>PDAのタブを切り替える</text>
+	</string>
+	<string id="st_artefacts">
+		<text>アーティファクト</text>
+	</string>
+	<string id="st_artefacts_lvl_1">
+		<text>安価</text>
+	</string>
+	<string id="st_artefacts_lvl_2">
+		<text>良質</text>
+	</string>
+	<string id="st_artefacts_lvl_3">
+		<text>希少</text>
+	</string>
+	<string id="st_artefacts_lvl_4">
+		<text>伝説級</text>
+	</string>
+	<string id="st_secret_docs">
+		<text>機密文書</text>
+	</string>
+	<string id="st_notes_important">
+		<text>重要</text>
+	</string>
+	<string id="st_artefacts_lvl_0">
+		<text>ダミー</text>
+	</string>
+</string_table>

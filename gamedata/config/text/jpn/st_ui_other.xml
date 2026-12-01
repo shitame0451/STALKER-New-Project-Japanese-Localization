@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="general_help">
+		<text>早く回復キットを！死んじまう！</text>
+	</string>
+	<string id="info_dll_attention">
+		<text>注意: ズーム倍率が変わる武器には、改変版の「xrGame」ライブラリが必要。</text>
+	</string>
+	<string id="points_msg">
+		<text>スキルポイントを獲得！</text>
+	</string>
+	<string id="points_update">
+		<text>スキル</text>
+	</string>
+	<string id="sav_warn_attention">
+		<text>注意: バッファーがいっぱいだ。進行中のクエストを完了し、新しいクエストは引き受けず、余分なアイテムをトレーダーに売ってから再度セーブすること。</text>
+	</string>
+	<string id="sav_warn_attention_0">
+		<text>注意: バッファーがいっぱいだ。進行中のクエストを完了し、新しいクエストは引き受けないこと。</text>
+	</string>
+	<string id="sav_warn_critical">
+		<text>注意: バッファーがいっぱいだ。直前のセーブデータのロードを推奨。</text>
+	</string>
+	<string id="sav_warn_note">
+		<text>注意: セーブ数が上限を超えている。不要なセーブデータを削除してからやり直すこと。</text>
+	</string>
+	<string id="sr_gar_to_dark_blocker">
+		<text>Переход в Тёмную долину закрыт</text>
+	</string>
+	<string id="sr_gar_to_esc_blocker">
+		<text>Я не могу просто так всё бросить.
+\nНужно вернуться.</text>
+	</string>
+	<string id="st_and">
+		<text>と</text>
+	</string>
+	<string id="st_health">
+		<text>体力</text>
+	</string>
+	<string id="st_hour">
+		<text>時間</text>
+	</string>
+	<string id="st_hours">
+		<text>時間</text>
+	</string>
+	<string id="st_kandels">
+		<text>cd/m^2</text>
+	</string>
+	<string id="st_kg">
+		<text>kg</text>
+	</string>
+	<string id="st_level">
+		<text>レベル</text>
+	</string>
+	<string id="st_m">
+		<text>m</text>
+	</string>
+	<string id="st_m_sec">
+		<text>m/s</text>
+	</string>
+	<string id="st_minute">
+		<text>分</text>
+	</string>
+	<string id="st_minutes">
+		<text>分</text>
+	</string>
+	<string id="st_mzv">
+		<text>mSv</text>
+	</string>
+	<string id="st_no_electricity_zone">
+		<text>停電区域</text>
+	</string>
+	<string id="st_rentgen">
+		<text>mSv</text>
+	</string>
+	<string id="st_time_real">
+		<text>日付</text>
+	</string>
+	<string id="st_time_zone">
+		<text>ゾーンの時刻</text>
+	</string>
+	<string id="tip_camera">
+		<text>カメラ</text>
+	</string>
+	<string id="ui_sleep_cancel">
+		<text>キャンセル</text>
+	</string>
+	<string id="ui_sleep_caption">
+		<text>何時間眠りますか？</text>
+	</string>
+	<string id="ui_sleep_hour">
+		<text>時間</text>
+	</string>
+	<string id="ui_sleep_hours">
+		<text>時間</text>
+	</string>
+	<string id="ui_sleep_msgbox">
+		<text>眠るにはインベントリを閉じる必要がある。</text>
+	</string>
+	<string id="ui_sleep_rest">
+		<text>休む</text>
+	</string>
+	<string id="ui_sleep_sleep">
+		<text>眠る</text>
+	</string>
+	<string id="ui_sleep_sleep_for">
+		<text>眠る</text>
+	</string>
+	<string id="ui_sleep_sleep_for1">
+		<text>1時間眠る</text>
+	</string>
+	<string id="ui_st_btn_cancel">
+		<text>キャンセル</text>
+	</string>
+	<string id="ui_st_btn_no">
+		<text>いいえ</text>
+	</string>
+	<string id="ui_st_btn_all">
+		<text>すべて</text>
+	</string>
+	<string id="ui_st_btn_ok">
+		<text>OK</text>
+	</string>
+	<string id="ui_st_btn_understand">
+		<text>了解</text>
+	</string>
+	<string id="ui_st_btn_yes">
+		<text>はい</text>
+	</string>
+	<string id="ui_st_days">
+		<text>日</text>
+	</string>
+	<string id="ui_st_error">
+		<text>エラー</text>
+	</string>
+	<string id="ui_st_file_exist_owerwrite_q">
+		<text>同じ名前のファイルが存在する。上書きするか？</text>
+	</string>
+	<string id="ui_st_file_name_is_empty">
+		<text>ファイル名が入力されていない。</text>
+	</string>
+	<string id="ui_st_hours">
+		<text>時間</text>
+	</string>
+	<string id="ui_st_mins">
+		<text>分</text>
+	</string>
+	<string id="ui_st_months">
+		<text>か月</text>
+	</string>
+	<string id="ui_st_secs">
+		<text>秒</text>
+	</string>
+	<string id="warn_cheat_attention">
+		<text>注意: コードに許可されていない変更が検出された。ゲームの再インストールを推奨。</text>
+	</string>
+	<string id="warn_code_attention">
+		<text>注意: ビルドのコードにエラーが見つかった。ゲームをセーブし、セーブデータをログファイルとともにLost Alpha DCの開発者へ送ることを推奨。</text>
+	</string>
+	<string id="warn_load_attention">
+		<text>注意: セーブデータが破損している。現在のプレイを中断し、最後に正常に動作したセーブデータから再開することを推奨。</text>
+	</string>
+	<string id="warn_set_attention">
+		<text>注意: ゲームが正しくインストールされていない。再インストールが必要。</text>
+	</string>
+	<string id="warn_ver_attention">
+		<text>注意: ゲームのバージョンが正しくない。インストールが正しいことを確認し、ゲームを再起動することを推奨。</text>
+	</string>
+	<string id="ui_inv_born_anoms">
+		<text>生成元のアノマリー</text>
+	</string>
+	<string id="st_percent_min">
+		<text>%/分</text>
+	</string>
+	<string id="st_points">
+		<text>単位</text>
+	</string>
+	<string id="st_quicksave">
+		<text>Quick save</text>
+	</string>
+</string_table>

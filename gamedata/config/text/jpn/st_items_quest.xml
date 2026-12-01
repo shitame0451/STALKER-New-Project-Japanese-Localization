@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="gar_intro_und_door_key_name">
+		<text>鍵</text>
+	</string>
+	<string id="gar_intro_und_door_key_desc">
+		<text>どう見ても扉の鍵だが、どの扉のだ？</text>
+	</string>
+	<string id="gar_start_und_ventil_name">
+		<text>バルブ</text>
+	</string>
+	<string id="gar_start_und_ventil_desc">
+		<text>流体を止めたり流量を調整したりする、ごく普通のバルブに見える。何かに使えそうだが…</text>
+	</string>
+	<string id="gar_intro_und_safe_treasure_key_name">
+		<text>金庫の古い鍵</text>
+	</string>
+	<string id="gar_intro_und_safe_treasure_key_desc">
+		<text>金庫の鍵だ。あとは金庫を見つけるだけだ。</text>
+	</string>
+</string_table>

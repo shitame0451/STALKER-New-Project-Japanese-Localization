@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="enc_rat_meat_desc">
+		<text>ラットの肉は食べられるが、よほどのことがない限り口にしない方がいい。</text>
+	</string>
+	<string id="enc_rat_meat_name">
+		<text>ラットの肉</text>
+	</string>
+	<string id="mutant_snork_leg">
+		<text>スノークの足</text>
+	</string>
+	<string id="mutant_snork_leg_description">
+		<text>スノークの足は人間のものより腱が多く、驚異的な弾力を備えている。並外れた跳躍力はこれに由来する。</text>
+	</string>
+	<string id="mutant_zombie_hand">
+		<text>ゾンビの手</text>
+	</string>
+	<string id="mutant_zombie_hand_description">
+		<text>ミュータントの部位。チョルノービリのゾンビが見せる「つかんだら離さない」握力には、科学者たちも以前から関心を寄せている。おそらく手の腱が並外れて丈夫なためだ。</text>
+	</string>
+	<string id="mutants">
+		<text>Мутанты</text>
+	</string>
+	<string id="enc_zombie_1_name">
+		<text>Зомби-сельчанин</text>
+	</string>
+	<string id="enc_zombie_1_desc">
+		<text>Далеко не все жители окрестных деревень ЧЗО согласились эвакуироваься в безопастные районы. Они остались в своих деревеньках в надежде, что через несколько лет жизнь наладится. Первый выброс убил большую их часть. Выживших же постигла участь куда более страшная – они попали под влияние неизвестного пси-излучения. Лишившись разума они отправились бродить по просторам ЧЗО...</text>
+	</string>
+	<string id="enc_rat_1_name">
+		<text>Крыса</text>
+	</string>
+	<string id="enc_rat_1_desc">
+		<text>Постоянные жители подземелий и заброшенных зданий. Обычно не опасны, но у большинства сталкеров вызывают отвращение в виду необычайно мерзкого запаха. Крысы предпочитают держаться небольшими стаями и питаться падалью.</text>
+	</string>
+</string_table>

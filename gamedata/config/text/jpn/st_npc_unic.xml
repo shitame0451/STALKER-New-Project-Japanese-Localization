@@ -1,0 +1,474 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="actor_name">
+		<text>スパルタク</text>
+	</string>
+	<string id="esc_a1_bars">
+		<text>Барс</text>
+	</string>
+	<string id="esc_a1_bars_bio">
+		<text>Охотник из Оташива. Несмотря на всю свою вредность и гордон он действительно считается одним из самых опытных охотников Кордона.</text>
+	</string>
+	<string id="esc_a1_bolt">
+		<text>Болт</text>
+	</string>
+	<string id="esc_a1_bolt_bio">
+		<text>Техник из Оташива. Приехал в Зону как обычный сталкер в поисках приключений и артефактов, но его талант перебирать оружие и ремонтировать различную технику пригодился ему больше.</text>
+	</string>
+	<string id="esc_a1_fanat">
+		<text>Фанат</text>
+	</string>
+	<string id="esc_a1_fanat_bio">
+		<text>Наставкик всех новичков Кордона, а может и всей Зоны. Всегда говорит, что чувствует личную ответственность за новичков, и готов пойти на что угодно, чтобы они смогли освоиться в Зоне.</text>
+	</string>
+	<string id="esc_a1_semen">
+		<text>Семён</text>
+	</string>
+	<string id="esc_a1_semen_bio">
+		<text>Странный сталкер, сделал себе укрытие в развалинах дома. Ни с кем не общается, никуда не ходит. Местные думают, что он что-то скрывает.</text>
+	</string>
+	<string id="esc_a1_sidor">
+		<text>Сидорович</text>
+	</string>
+	<string id="esc_a1_sidor_bio">
+		<text>Пожалуй, самый известный человек Зоны. Нет такого сталкера, кто ни разу не бывал у этого торговца. Несмотря на свою скупость и жадность именно он даёт новичкам их первые задания и заработок.</text>
+	</string>
+	<string id="esc_a2_absent">
+		<text>Абсент</text>
+	</string>
+	<string id="esc_a2_absent_bio">
+		<text>Бармен из бара «Три колеса». На первый взгляд даже не похож на бандита, но статьи, за которые он отсидел в колонии больше 10 лет, говорят об обратном.</text>
+	</string>
+	<string id="esc_a2_dizel">
+		<text>Дизель</text>
+	</string>
+	<string id="esc_a2_dizel_bio">
+		<text>Охранних из бара «Три колеса». Раньше работал вышибалой в ночных клубах, поэтому не стоит пытаться пройти через него в наглую.</text>
+	</string>
+	<string id="esc_a2_solomon">
+		<text>Соломон</text>
+	</string>
+	<string id="esc_a2_solomon_bio">
+		<text>Местный глава бандитской группировки. В ежовых руковицах держит весь бандитский мир Кордона, ничто не происходит без его ведома. Ходят слухи, что он также организует поставки наркотиков в Зону.</text>
+	</string>
+	<string id="esc_a2_storage_guard">
+		<text>Витёк</text>
+	</string>
+	<string id="esc_a2_storage_guard_bio">
+		<text>Охранник склада на АТП. Неуравновешенный, любит быть один. Похоже, роль пса на привязи ему по душе.</text>
+	</string>
+	<string id="esc_a2_udav">
+		<text>Удав</text>
+	</string>
+	<string id="esc_a2_udav_bio">
+		<text>Один из главных бандитских авторитетов Кордона. Все налёты на сталкеров происходят под его контролем. Поговаривают, что Удав заведует поставками оружия в Зону.</text>
+	</string>
+	<string id="esc_a2_yastreb">
+		<text>Ястреб</text>
+	</string>
+	<string id="esc_a2_yastreb_bio">
+		<text>Молчаливый и угрюмый фраер. Не проронит ни одного слова без надобности. Много времени проводит в баре «Три колеса». Почти никуда не выходит. Даже бандиты подозревают его в чем-то.</text>
+	</string>
+	<string id="esc_a3_buldog">
+		<text>Бульдог</text>
+	</string>
+	<string id="esc_a3_buldog_bio">
+		<text>Охранник прохода под мостом, брат Шакала.</text>
+	</string>
+	<string id="esc_a3_chur">
+		<text>Чур</text>
+	</string>
+	<string id="esc_a3_chur_bio">
+		<text>Смотрящий за проходом под мостом. Вор с большим стажем, любит выискивать различные тайники.</text>
+	</string>
+	<string id="esc_a3_shakal">
+		<text>Шакал</text>
+	</string>
+	<string id="esc_a3_shakal_bio">
+		<text>Охранник прохода под мостом, брат Бульдога.</text>
+	</string>
+	<string id="esc_a4_semen">
+		<text>Семён</text>
+	</string>
+	<string id="esc_a4_semen_bio">
+		<text>Солдат, хотевший сбежать в Зону от командования. Нам удалось уговорить его остаться на заставе.</text>
+	</string>
+	<string id="esc_a4_sheremetev">
+		<text>Полк. Шереметьев</text>
+	</string>
+	<string id="esc_a4_sheremetev_bio">
+		<text>Полковник и командир военной заставы на Кордоне. Суровый офицер, но среди остального военного состава ходят разговоры, что за ним часто наблюдали нерешительность и растерянность.</text>
+	</string>
+	<string id="esc_a4_yastreb">
+		<text>Ястреб</text>
+	</string>
+	<string id="esc_a4_yastreb_bio">
+		<text>Солдат, скрывавшийся от командования на АТП. Нам удалось уговорить его вернуться на заставу.</text>
+	</string>
+	<string id="esc_a4_zaicev">
+		<text>Сержант Зайцев</text>
+	</string>
+	<string id="esc_a4_zaicev_bio">
+		<text>Сержант военной заставы, заведует снабжением. Многие солдаты считают его продажным и нечестным, хотя он очень усердно пытается это скрывать.</text>
+	</string>
+	<string id="esc_a5_shilov">
+		<text>Капитан Шилов</text>
+	</string>
+	<string id="esc_a5_shilov_bio">
+		<text>Командир разведывательного отряда Кордона. Один из самых честных и адекватных военных на военной заставе. Имеет большой авторитет среди обычных солдат.</text>
+	</string>
+	<string id="esc_a8_batrak">
+		<text>Батрак</text>
+	</string>
+	<string id="esc_a8_batrak_bio">
+		<text>Лидер группы, штурмовавшей лагерь бандитов под мостом. Дерзкий и справедливый, пользовался большим уважеием среди сталкеров.</text>
+	</string>
+	<string id="esc_alesha_bio">
+		<text>Местный авантюрист и искатель приключений. Сталкеры из Оташива смеются над его стремлением искать проблемы на свою задницу.</text>
+	</string>
+	<string id="esc_alesha">
+		<text>Алёшка</text>
+	</string>
+	<string id="esc_bolus">
+		<text>Шарик</text>
+	</string>
+	<string id="esc_bolus_bio">
+		<text>Охранник бара «Три колеса». Неуравновешенный и дерзкий. Никто не знает, почему его называют Шарик. А он и не против.</text>
+	</string>
+	<string id="esc_corpse_gromov">
+		<text>Громов</text>
+	</string>
+	<string id="esc_corpse_gromov_bio">
+		<text>Механик-автослесарь. 45-50 лет, руки вечно в масле, поэтому держит их широко разведя от тела в стороны. Вместе с Колобком и Митяем бежал на Кордон после очередного выброса.</text>
+	</string>
+	<string id="esc_corpse_kolobok">
+		<text>Колобок</text>
+	</string>
+	<string id="esc_corpse_kolobok_bio">
+		<text>Бывший военный. Служил на Кордоне, затерялся в одном из рейдов. Смог добратся до базы «Долга», так там и остался. Вместе с Митяем и Громовым бежал с Агропрома во время выброса.</text>
+	</string>
+	<string id="esc_kruk">
+		<text>Крюк</text>
+	</string>
+	<string id="esc_kruk_bio">
+		<text>Смотрящий за хутором Марьин. Собрал вокруг себя шайку головорезов. Недолюбливает Удава и Соломона, но всё же пользуется их крышей.</text>
+	</string>
+	<string id="esc_krysolov">
+		<text>Крысолов</text>
+	</string>
+	<string id="esc_krysolov_bio">
+		<text>Торговец-контрабандист. Никто не знает, где ему удаётся доставать столь редкие образцы вооружения.</text>
+	</string>
+	<string id="esc_kurenkov">
+		<text>Лейт. Куренков</text>
+	</string>
+	<string id="esc_kurenkov_bio">
+		<text>Один из солдатов заставы. Недолюбливает своё начальство, желает поскорее покинуть Зону.</text>
+	</string>
+	<string id="esc_lopata_bio">
+		<text>Один из налётчиков на свиноферме.</text>
+	</string>
+	<string id="esc_lopata_name">
+		<text>Лопата</text>
+	</string>
+	<string id="esc_mangust">
+		<text>Мангуст</text>
+	</string>
+	<string id="esc_mangust_bio">
+		<text>Проводник Оташива, наставник новичков. Вместе с Фанатом они присматривают за порядоком в Оташиве.</text>
+	</string>
+	<string id="esc_mityaj">
+		<text>Митяй</text>
+	</string>
+	<string id="esc_mityaj_bio">
+		<text>Бывший торговец Долга, бежавший с их базы на Агропроме после очередного выброса. Осел в Оташиве, пытается вести обычную сталкерскую жизнь.</text>
+	</string>
+	<string id="esc_note_corpse_15_post_razvedki">
+		<text>Александр</text>
+	</string>
+	<string id="esc_note_corpse_9_selsovet">
+		<text>Влад</text>
+	</string>
+	<string id="esc_petrovitsch">
+		<text>Петрович</text>
+	</string>
+	<string id="esc_petrovitsch_bio">
+		<text>Обычный сталкер из деревни Оташив. Занимается перепродажей артефактов и оружия.</text>
+	</string>
+	<string id="esc_sedoj_bio">
+		<text>Нанят неизвестным заказчиком. Цель пребывания в Зоне неизвестна.</text>
+	</string>
+	<string id="esc_sedoj_name">
+		<text>Седой</text>
+	</string>
+	<string id="esc_side_ep_mor_name">
+		<text>Мор</text>
+	</string>
+	<string id="esc_tocha">
+		<text>Тоха</text>
+	</string>
+	<string id="esc_vlad">
+		<text>Влад</text>
+	</string>
+	<string id="esc_zhuk_name">
+		<text>Жук</text>
+	</string>
+	<string id="gar_a1_check">
+		<text>Чек</text>
+	</string>
+	<string id="gar_a1_chermet_bio">
+		<text>Сталкер до мозга костей. Знает каждый подвал на юге Зоны и умудряется хорошо на этом зарабатывать. Ходит слух, что он был даже в одной из секретных лабораторий.</text>
+	</string>
+	<string id="gar_a1_chermet_name">
+		<text>Чермет</text>
+	</string>
+	<string id="gar_a1_dog_name">
+		<text>Пёс</text>
+	</string>
+	<string id="gar_a1_grach_bio">
+		<text>Грачёв Игорь Эдуардович. Окончил биофак, но всю жизнь увлекался радиотехникой. Отправился в Зону в поисках достойного заработка.</text>
+	</string>
+	<string id="gar_a1_grach_name">
+		<text>Грач</text>
+	</string>
+	<string id="gar_a1_hromoi_bio">
+		<text>Курьер Брака, периодически выполняет для него разные поручения. Никогда не упустит возможность из всего извлечь личную выгоду.</text>
+	</string>
+	<string id="gar_a1_hromoi_name">
+		<text>Хромой</text>
+	</string>
+	<string id="gar_a1_kaleka_bio">
+		<text>Работал цеховым врачом на заводе. Не может нормально ходить из-за врожденного вывиха бедра. Часто срывает свою злостт на посетителях.</text>
+	</string>
+	<string id="gar_a1_kaleka_name">
+		<text>Калека</text>
+	</string>
+	<string id="gar_a1_kapkan">
+		<text>Капкан</text>
+	</string>
+	<string id="gar_a1_klim_bio">
+		<text>Сталкер-одиночка, работающий у Брака. Из-за какого-то несчастного случая в прошлом сильно заикается. Предпочитает быть в стороне и ни с кем не разговаривать.</text>
+	</string>
+	<string id="gar_a1_klim_name">
+		<text>Клим</text>
+	</string>
+	<string id="gar_a1_lom_name">
+		<text>Лом</text>
+	</string>
+	<string id="gar_a1_mars_bio">
+		<text>Охотник-одиночка, предпочитает работать по найму. Редко заходит в бар и большую часть времени проводит за чисткой своего ружья.</text>
+	</string>
+	<string id="gar_a1_mars_name">
+		<text>Марс</text>
+	</string>
+	<string id="gar_a1_mashinist_bio">
+		<text>Бармен в "Последнем вагоне" и один из основателей лагеря в Депо. Многое знает о посетителях своего бара, но просто так не информацией ни с кем не делится.</text>
+	</string>
+	<string id="gar_a1_mashinist_name">
+		<text>Машинист</text>
+	</string>
+	<string id="gar_a1_odincov_name">
+		<text>Одинцов</text>
+	</string>
+	<string id="gar_a1_poacher_bio">
+		<text>Контрабандист. Провозит в Зону ящики с патронами и оружием. Никто не знает, как ему это удаётся, и он никому не раскрывает свои секреты. Часто идёт на большой риск ради денег.</text>
+	</string>
+	<string id="gar_a1_poacher_name">
+		<text>Браконьер</text>
+	</string>
+	<string id="gar_a1_rjaviy_bio">
+		<text>Бывший военный, служил интендантом во времена чеченских воин. В мирное время работал в оружейном магазине и военной полиции. Лучший знаток оружейного дела на юге Зоны.</text>
+	</string>
+	<string id="gar_a1_rjaviy_name">
+		<text>Ржавый</text>
+	</string>
+	<string id="gar_a1_shkiper_name">
+		<text>Шкипер</text>
+	</string>
+	<string id="gar_a1_shmel_bio">
+		<text>Алкоголик из Депо, ранее промышлял сбытом редких артефактов. Не раз был пойман за мелкие кражи. Из-за постоянной пьянки его оставили большинство друзей.</text>
+	</string>
+	<string id="gar_a1_shmel_name">
+		<text>Шмель</text>
+	</string>
+	<string id="gar_a1_sledopyt_name">
+		<text>Следопыт</text>
+	</string>
+	<string id="gar_a11_ataman_name">
+		<text>Атаман</text>
+	</string>
+	<string id="gar_a11_sizyj_name">
+		<text>Сизый</text>
+	</string>
+	<string id="gar_a3_kocherga_bio">
+		<text>ヴォロベイの友人で、弟子でもある。よく一緒に狩りに出かけるほか、無線工作や地下の探検にも熱心だ。</text>
+	</string>
+	<string id="gar_a3_kocherga_name">
+		<text>コチェルガ</text>
+	</string>
+	<string id="gar_a3_vorobey">
+		<text>ヴォロベイ</text>
+	</string>
+	<string id="gar_a3_vorobey_bio">
+		<text>Опытный охотник, промышляющий в районах Свалки и Темной долины. Однажды одним ножом смог справиться с кровососом. Многие молодые сталкеры мечтают попасть в его отряд.</text>
+	</string>
+	<string id="gar_a4_jura_kosmos_name">
+		<text>Юра Космос</text>
+	</string>
+	<string id="gar_a4_sanya_name">
+		<text>Саня</text>
+	</string>
+	<string id="gar_a4_valera_fil_name">
+		<text>Валера Фил</text>
+	</string>
+	<string id="gar_a4_vitya_pchela_name">
+		<text>Витя Пчела</text>
+	</string>
+	<string id="gar_a5_bull_name">
+		<text>Бык</text>
+	</string>
+	<string id="gar_a5_smerch_name">
+		<text>Смерч</text>
+	</string>
+	<string id="gar_a9_kisliy">
+		<text>Кислый</text>
+	</string>
+	<string id="gar_backslider_name">
+		<text>Слепой</text>
+	</string>
+	<string id="gar_metronom_name">
+		<text>Метроном</text>
+	</string>
+	<string id="gar_oper_name">
+		<text>Опер</text>
+	</string>
+	<string id="gar_side_avtoklav_pestrij_name">
+		<text>Пёстрый</text>
+	</string>
+	<string id="gar_yng_brother_mars_name">
+		<text>Сенька</text>
+	</string>
+	<string id="gar_zver">
+		<text>Зверь</text>
+	</string>
+	<string id="npc_unknown">
+		<text>不明</text>
+	</string>
+	<string id="sim_bandit_novice_bio_1">
+		<text>Совсем недавно примкнул к бандитам. Несколько раз пытался ограбить сталкеров.</text>
+	</string>
+	<string id="sim_bandit_novice_bio_2">
+		<text>Новенький среди бандитов. Большую часть времени проводит в баре или у костра.</text>
+	</string>
+	<string id="sim_bandit_novice_bio_3">
+		<text>Мелкий грабитель, примкнул к бандитам несколько недель назад.</text>
+	</string>
+	<string id="sim_bandit_regular_bio_1">
+		<text>Бывший заключённый, скрывается в Зоне от правоохранительных органов.</text>
+	</string>
+	<string id="sim_bandit_regular_bio_2">
+		<text>Вор рецидивист. Приехал в Зону ради быстрого заработка и наживы.</text>
+	</string>
+	<string id="sim_bandit_regular_bio_3">
+		<text>Осуждённый по статье «убийство», в Зоне скрывается от правоохранительных органов.</text>
+	</string>
+	<string id="sim_bandit_regular_bio_4">
+		<text>Мелкий домушник, несколько раз был осуждён по статье «разбой», В Зоне ищен новый способ заработка.</text>
+	</string>
+	<string id="sim_bandit_regular_bio_5">
+		<text>Наркоторговец, разыскивается правоохранительными органами. С недавнего времени сбывает наркотики в Зоне.</text>
+	</string>
+	<string id="sim_killer_general_bio">
+		<text>Цели пребывания в Зоне неизвестны. Подробности личности в базе данных отсутствуют.</text>
+	</string>
+	<string id="sim_stalker_general_bio">
+		<text>ごく普通のストーカー。自分の暮らしを送りながら、アーティファクトを探しては転売している。</text>
+	</string>
+	<string id="sim_stalker_general_bio_1">
+		<text>Обычный сталкер, не первый год в зоне. Зарабатывает на перепродаже артефактов.</text>
+	</string>
+	<string id="sim_stalker_general_bio_2">
+		<text>Бывалый сталкер, не первый раз ходит в ходку. Зарабатывает на перепродаже оружия.</text>
+	</string>
+	<string id="sim_stalker_general_bio_3">
+		<text>Обычный сталкер. Увлекается охотой и стремится на этом как-то заработать.</text>
+	</string>
+	<string id="sim_stalker_general_bio_4">
+		<text>Обычный сталкер. Предпочитает работать на торговцев и других сталкеров.</text>
+	</string>
+	<string id="sim_stalker_general_bio_5">
+		<text>Ничем не отличившийся от других сталкер. Пытается выжит в Зоне и как-то заработать.</text>
+	</string>
+	<string id="sim_stalker_novice_bio_1">
+		<text>Недавно прибывший в Зону сталкер. Много времени проводит в лагерях, старается не выходить из них в одиночку.</text>
+	</string>
+	<string id="sim_stalker_novice_bio_2">
+		<text>Молодой сталкер, чуть более пары месяцев назад прибыл в Зону. Пытается заработать на продаже артефактов.</text>
+	</string>
+	<string id="sim_stalker_novice_bio_3">
+		<text>Новенький среди сталкеров. Старается держаться поближе к более опытным товарищам.</text>
+	</string>
+	<string id="sim_stalker_veteran_bio_1">
+		<text>Весьма опытный сталкер, не первый год в Зоне. Имеет много связей среди торговцев.</text>
+	</string>
+	<string id="sim_stalker_veteran_bio_2">
+		<text>Наставник многих новичков среди сталкеров. Пользуется большим уважением.</text>
+	</string>
+	<string id="sim_stalker_veteran_bio_3">
+		<text>Опытный сталкер, прошедший разные передряги Зоны. Суровый и закалённый трудностями.</text>
+	</string>
+	<string id="st_random_merc">
+		<text>Наёмник</text>
+	</string>
+	<string id="voice_unknown">
+		<text>Голос</text>
+	</string>
+	<string id="st_solder">
+		<text>Солдат</text>
+	</string>
+	<string id="agro_gaz_name">
+		<text>Газ</text>
+	</string>
+	<string id="agro_fint_name">
+		<text>Финт</text>
+	</string>
+	<string id="agro_shumilin_name">
+		<text>Кап. Шумилин</text>
+	</string>
+	<string id="agro_razin_name">
+		<text>Полк. Разин</text>
+	</string>
+	<string id="agro_medvezhatnik_military_name">
+		<text>Прап. Дятлов</text>
+	</string>
+	<string id="agro_filka_name">
+		<text>Филька</text>
+	</string>
+	<string id="agro_chtec_name">
+		<text>Чтец</text>
+	</string>
+	<string id="agro_a3_yakut_name">
+		<text>Якут</text>
+	</string>
+	<string id="agro_a3_zhid_name">
+		<text>Жид</text>
+	</string>
+	<string id="agro_a3_foma_name">
+		<text>Фома</text>
+	</string>
+	<string id="agro_a3_ketamin_name">
+		<text>Кетамин</text>
+	</string>
+	<string id="st_fan_npc">
+		<text>Фанатик</text>
+	</string>
+	<string id="gar_a1_hmyr_name">
+		<text>Хмырь</text>
+	</string>
+	<string id="ghoust_voice">
+		<text>Голос</text>
+	</string>
+	<string id="gar_und_samogonman">
+		<text>密造酒屋</text>
+	</string>
+</string_table>

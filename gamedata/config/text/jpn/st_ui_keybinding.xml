@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="kb_active_jobs">
+		<text>PDA</text>
+	</string>
+	<string id="kb_always_run">
+		<text>歩行</text>
+	</string>
+	<string id="kb_backward">
+		<text>後退</text>
+	</string>
+	<string id="kb_binoculars">
+		<text>双眼鏡</text>
+	</string>
+	<string id="kb_console">
+		<text>コンソール</text>
+	</string>
+	<string id="kb_contacts">
+		<text>PDAの連絡先</text>
+	</string>
+	<string id="kb_crouch">
+		<text>しゃがむ (長押し)</text>
+	</string>
+	<string id="kb_crouch_toggle">
+		<text>しゃがむ (切替)</text>
+	</string>
+	<string id="kb_down">
+		<text>下</text>
+	</string>
+	<string id="kb_drop">
+		<text>武器を落とす</text>
+	</string>
+	<string id="kb_fire">
+		<text>射撃</text>
+	</string>
+	<string id="kb_firemode_next">
+		<text>次の射撃モード</text>
+	</string>
+	<string id="kb_firemode_prev">
+		<text>前の射撃モード</text>
+	</string>
+	<string id="kb_forward">
+		<text>前進</text>
+	</string>
+	<string id="kb_func">
+		<text>アンダーバレル・グレネードランチャー</text>
+	</string>
+	<string id="kb_grp_common">
+		<text>– 共通</text>
+	</string>
+	<string id="kb_grp_other">
+		<text>– その他</text>
+	</string>
+	<string id="kb_grp_direction">
+		<text>– カメラ</text>
+	</string>
+	<string id="kb_grp_inventory">
+		<text>– 装置とアイテム</text>
+	</string>
+	<string id="kb_grp_movement">
+		<text>– 移動</text>
+	</string>
+	<string id="kb_grp_weapons">
+		<text>– 武器</text>
+	</string>
+	<string id="kb_inventory">
+		<text>インベントリ</text>
+	</string>
+	<string id="kb_jump">
+		<text>ジャンプ</text>
+	</string>
+	<string id="kb_left">
+		<text>左</text>
+	</string>
+	<string id="kb_left_lookout">
+		<text>左に身を乗り出す</text>
+	</string>
+	<string id="kb_left_strafe">
+		<text>左移動</text>
+	</string>
+	<string id="kb_map">
+		<text>PDA – ゾーンのマップ</text>
+	</string>
+	<string id="kb_next_slot">
+		<text>次のスロットの武器</text>
+	</string>
+	<string id="kb_night_vision">
+		<text>暗視装置</text>
+	</string>
+	<string id="kb_alive_detector">
+		<text>光学機器 – 目標検出</text>
+	</string>
+	<string id="wpn_zoom_inc">
+		<text>光学機器 – ズームイン</text>
+	</string>
+	<string id="wpn_zoom_dec">
+		<text>光学機器 – ズームアウト</text>
+	</string>
+	<string id="kb_left_hand_device">
+		<text>アーティファクト検出器</text>
+	</string>
+	<string id="kb_pause">
+		<text>一時停止</text>
+	</string>
+	<string id="kb_pda">
+		<text>PDA</text>
+	</string>
+	<string id="quick_save">
+		<text>クイックセーブ</text>
+	</string>
+	<string id="quick_load">
+		<text>最新のセーブをロード</text>
+	</string>
+	<string id="kb_prev_slot">
+		<text>前のスロットの武器</text>
+	</string>
+	<string id="kb_quit">
+		<text>ポーズメニュー</text>
+	</string>
+	<string id="kb_reload">
+		<text>リロード</text>
+	</string>
+	<string id="kb_repair">
+		<text>修理</text>
+	</string>
+	<string id="kb_right">
+		<text>右</text>
+	</string>
+	<string id="kb_right_lookout">
+		<text>右に身を乗り出す</text>
+	</string>
+	<string id="kb_right_strafe">
+		<text>右移動</text>
+	</string>
+	<string id="kb_scores">
+		<text>現在のクエスト</text>
+	</string>
+	<string id="kb_screenshot">
+		<text>スクリーンショット</text>
+	</string>
+	<string id="kb_sprint">
+		<text>ダッシュ</text>
+	</string>
+	<string id="kb_torch">
+		<text>ヘッドランプ</text>
+	</string>
+	<string id="kb_turn_engine">
+		<text>オンにする</text>
+	</string>
+	<string id="ui_mm_cam_1">
+		<text>一人称視点</text>
+	</string>
+	<string id="ui_mm_cam_2">
+		<text>三人称視点1 (ベータ)</text>
+	</string>
+	<string id="ui_mm_cam_3">
+		<text>三人称視点2 (ベータ)</text>
+	</string>
+	<string id="ui_mm_turn_engine">
+		<text>車のエンジンをかける</text>
+	</string>
+	<string id="kb_up">
+		<text>上</text>
+	</string>
+	<string id="kb_use">
+		<text>使用・起動</text>
+	</string>
+	<string id="kb_use_bandage">
+		<text>包帯を使う</text>
+	</string>
+	<string id="kb_use_medkit">
+		<text>回復キットを使う</text>
+	</string>
+	<string id="kb_weapon1">
+		<text>武器 – ナイフ</text>
+	</string>
+	<string id="kb_weapon2">
+		<text>武器 – ピストル</text>
+	</string>
+	<string id="kb_weapon3">
+		<text>武器 – メイン</text>
+	</string>
+	<string id="kb_weapon3b">
+		<text>武器 – サブ</text>
+	</string>
+	<string id="kb_weapon4">
+		<text>武器 – グレネード</text>
+	</string>
+	<string id="kb_weapon5">
+		<text>双眼鏡</text>
+	</string>
+	<string id="kb_weapon6">
+		<text>ボルト</text>
+	</string>
+	<string id="kb_wpn_next">
+		<text>弾種切替</text>
+	</string>
+	<string id="kb_zoom">
+		<text>照準 (スコープ／アイアンサイト)</text>
+	</string>
+	<string id="kb_cur_task">
+		<text>現在のクエスト情報</text>
+	</string>
+	<string id="speech_menu_group">
+		<text>音声メッセージ (1)</text>
+	</string>
+	<string id="speech_menu_personal">
+		<text>音声メッセージ (2)</text>
+	</string>
+	<string id="kb_quick_use_1">
+		<text>ベルトアイテム1</text>
+	</string>
+	<string id="kb_quick_use_2">
+		<text>ベルトアイテム2</text>
+	</string>
+	<string id="kb_quick_use_3">
+		<text>ベルトアイテム3</text>
+	</string>
+	<string id="kb_quick_use_4">
+		<text>ベルトアイテム4</text>
+	</string>
+	<string id="kb_weapon_select">
+		<text>武器クイック選択メニュー</text>
+	</string>
+	<string id="kb_lowered">
+		<text>武器を下げる</text>
+	</string>
+	<string id="st_key_notbinded">
+		<text>未割り当て</text>
+	</string>
+</string_table>

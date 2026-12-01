@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="xray_pda_desc">
+		<text>An extension module for the PDA. Allows you to communicate with other stalkers remotely and play games. It also increases the data storage capacity of your PDA.</text>
+	</string>
+	<string id="ui_pda_base_close">
+		<text>切断</text>
+	</string>
+	<string id="ui_pda_npc_lost_connection">
+		<text>接続が切れた。</text>
+	</string>
+	<string id="ui_pda_base_skills_managment">
+		<text>スキルポイントの割り振り</text>
+	</string>
+	<string id="points_amount">
+		<text>未使用ポイント</text>
+	</string>
+	<string id="ui_pda_base_skills_rank_left">
+		<text>次のポイントまでの経験値</text>
+	</string>
+	<string id="max_level">
+		<text>最大</text>
+	</string>
+	<string id="select_skill">
+		<text>スキルを選択すると説明が表示される。</text>
+	</string>
+	<string id="st_pda_skills_barter">
+		<text>取引</text>
+	</string>
+	<string id="st_pda_skills_endurance">
+		<text>持久力</text>
+	</string>
+	<string id="st_pda_skills_sharpshooter">
+		<text>射撃精度</text>
+	</string>
+	<string id="st_pda_skills_survivor">
+		<text>サバイバル</text>
+	</string>
+	<string id="st_pda_skills_barter_descr">
+		<text>ゾーンで暮らす人々にとって、物々交換や商取引は欠かせない。こんな忌まわしい場所にも、さまざまな品を売買したり、交換したりするトレーダーが大勢いる。「取引」スキルを上げると、品物をより安く購入できる。</text>
+	</string>
+	<string id="st_pda_skills_endurance_descr">
+		<text>ゾーンを旅していると、あとで使ったり売ったりするために持ち帰りたい品がいくつも見つかる。「持久力」スキルを上げると最大所持重量が増え、バックパックが荷台さながらの収納力を発揮する。</text>
+	</string>
+	<string id="st_pda_skills_sharpshooter_descr">
+		<text>ゾーンは忘れ去られた場所だが、ときには足を踏み入れたくなる厳重な警備区域もある。遠くから見張りを倒すには高い「射撃精度」スキルが必要だ。スキルが高いほど照準を合わせるときに手がぶれにくくなり、正確に撃てる。</text>
+	</string>
+	<string id="st_pda_skills_survivor_descr">
+		<text>自分がストーカーだということを忘れてはならない。ゾーンは子どもの遊び場ではない。長く生き延びるためにも「サバイバル」スキルを鍛えておこう。スキルが高いほど、この恐ろしい場所のあちこちで命を落としたストーカーからスタッシュの情報を得やすくなる。受けるダメージも減るので、銃撃戦でも倒れにくくなる。1段階につき被ダメージが3.5%減少し、スタッシュの情報を得る確率が2.8%上がる。</text>
+	</string>
+	<string id="points_amount_descr">
+		<text>獲得したスキルポイントを確認できる。敵を倒した数やクエストの達成、ほかのストーカーへの助力に応じてポイントを獲得し、スキルの強化に使える。一度使ったポイントは戻せないため、よく考えて割り振る必要がある。</text>
+	</string>
+	<string id="ui_pda_base_contact_details">
+		<text>連絡先の詳細</text>
+	</string>
+	<string id="ui_st_pda_contacts_bio">
+		<text>経歴</text>
+	</string>
+	<string id="ui_pda_base_contact_group">
+		<text>所属</text>
+	</string>
+	<string id="ui_pda_base_contact_stat">
+		<text>状態</text>
+	</string>
+	<string id="ui_pda_base_chat_start">
+		<text>話す</text>
+	</string>
+	<string id="ui_wind_ui_comm_press_nm">
+		<text>(T)を押す</text>
+	</string>
+	<string id="ui_pda_talk_chat_end">
+		<text>会話を終える</text>
+	</string>
+	<string id="st_found_new_treasure">
+		<text>スタッシュ:</text>
+	</string>
+</string_table>

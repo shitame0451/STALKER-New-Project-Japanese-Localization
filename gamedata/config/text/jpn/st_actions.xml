@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="st_action_left">
+		<text>$$ACTION_LEFT$$</text>
+	</string>
+	<string id="st_action_right">
+		<text>$$ACTION_RIGHT$$</text>
+	</string>
+	<string id="st_action_up">
+		<text>$$ACTION_UP$$</text>
+	</string>
+	<string id="st_action_down">
+		<text>$$ACTION_DOWN$$</text>
+	</string>
+	<string id="st_action_crouch">
+		<text>$$ACTION_CROUCH$$</text>
+	</string>
+	<string id="st_action_crouch_toggle">
+		<text>$$ACTION_CROUCH_TOGGLE$$</text>
+	</string>
+	<string id="st_action_accel">
+		<text>$$ACTION_ACCEL$$</text>
+	</string>
+	<string id="st_action_sprint_toggle">
+		<text>$$ACTION_SPRINT_TOGGLE$$</text>
+	</string>
+	<string id="st_action_forward">
+		<text>$$ACTION_FORWARD$$</text>
+	</string>
+	<string id="st_action_back">
+		<text>$$ACTION_BACK$$</text>
+	</string>
+	<string id="st_action_lstrafe">
+		<text>$$ACTION_LSTRAFE$$</text>
+	</string>
+	<string id="st_action_rstrafe">
+		<text>$$ACTION_RSTRAFE$$</text>
+	</string>
+	<string id="st_action_llookout">
+		<text>$$ACTION_LLOOKOUT$$</text>
+	</string>
+	<string id="st_action_rlookout">
+		<text>$$ACTION_RLOOKOUT$$</text>
+	</string>
+	<string id="st_action_turn_engine">
+		<text>$$ACTION_TURN_ENGINE$$</text>
+	</string>
+	<string id="st_action_cam_1">
+		<text>$$ACTION_CAM_1$$</text>
+	</string>
+	<string id="st_action_cam_2">
+		<text>$$ACTION_CAM_2$$</text>
+	</string>
+	<string id="st_action_cam_3">
+		<text>$$ACTION_CAM_3$$</text>
+	</string>
+	<string id="st_action_cam_4">
+		<text>$$ACTION_CAM_4$$</text>
+	</string>
+	<string id="st_action_cam_zoom_in">
+		<text>$$ACTION_CAM_ZOOM_IN$$</text>
+	</string>
+	<string id="st_action_cam_zoom_out">
+		<text>$$ACTION_CAM_ZOOM_OUT$$</text>
+	</string>
+	<string id="st_action_torch">
+		<text>$$ACTION_TORCH$$</text>
+	</string>
+	<string id="st_action_night_vision">
+		<text>$$ACTION_NIGHT_VISION$$</text>
+	</string>
+	<string id="st_action_alive_detector">
+		<text>$$ACTION_ALIVE_DETECTOR$$</text>
+	</string>
+	<string id="st_action_show_detector">
+		<text>$$ACTION_SHOW_DETECTOR$$</text>
+	</string>
+	<string id="st_action_wpn1">
+		<text>$$ACTION_wpn_1$$</text>
+	</string>
+	<string id="st_action_wpn2">
+		<text>$$ACTION_wpn_2$$</text>
+	</string>
+	<string id="st_action_wpn3">
+		<text>$$ACTION_wpn_3$$</text>
+	</string>
+	<string id="st_action_wpn3b">
+		<text>$$ACTION_wpn_3B$$</text>
+	</string>
+	<string id="st_action_wpn4">
+		<text>$$ACTION_wpn_4$$</text>
+	</string>
+	<string id="st_action_wpn5">
+		<text>$$ACTION_wpn_5$$</text>
+	</string>
+	<string id="st_action_wpn6">
+		<text>$$ACTION_wpn_6$$</text>
+	</string>
+	<string id="st_action_wpn_firemode_next">
+		<text>$$ACTION_WPN_FIREMODE_NEXT$$</text>
+	</string>
+	<string id="st_action_wpn_firemode_prev">
+		<text>$$ACTION_WPN_FIREMODE_PREV$$</text>
+	</string>
+	<string id="st_action_artefact">
+		<text>$$ACTION_ARTEFACT$$</text>
+	</string>
+	<string id="st_action_wpn_fire">
+		<text>$$ACTION_WPN_FIRE$$</text>
+	</string>
+	<string id="st_action_wpn_zoom">
+		<text>$$ACTION_WPN_ZOOM$$</text>
+	</string>
+	<string id="st_action_wpn_zoom_inc">
+		<text>$$ACTION_WPN_ZOOM_INC$$</text>
+	</string>
+	<string id="st_action_wpn_zoom_dec">
+		<text>$$ACTION_WPN_ZOOM_DEC$$</text>
+	</string>
+	<string id="st_action_wpn_reload">
+		<text>$$ACTION_wpn_reload$$</text>
+	</string>
+	<string id="st_action_wpn_func">
+		<text>$$ACTION_WPN_FUNC$$</text>
+	</string>
+	<string id="st_action_wpn_lowered">
+		<text>$$ACTION_WPN_LOWERED$$</text>
+	</string>
+	<string id="st_action_wpn_next">
+		<text>$$ACTION_WPN_NEXT$$</text>
+	</string>
+	<string id="st_action_pause">
+		<text>$$ACTION_PAUSE$$</text>
+	</string>
+	<string id="st_action_drop">
+		<text>$$ACTION_DROP$$</text>
+	</string>
+	<string id="st_action_use">
+		<text>$$ACTION_USE$$</text>
+	</string>
+	<string id="st_action_task_info">
+		<text>$$ACTION_TASK_INFO$$</text>
+	</string>
+	<string id="st_action_screenshot">
+		<text>$$ACTION_SCREENSHOT$$</text>
+	</string>
+	<string id="st_action_quit">
+		<text>$$ACTION_QUIT$$</text>
+	</string>
+	<string id="st_action_console">
+		<text>$$ACTION_CONSOLE$$</text>
+	</string>
+	<string id="st_action_inventory">
+		<text>$$ACTION_INVENTORY$$</text>
+	</string>
+	<string id="st_action_active_jobs">
+		<text>$$ACTION_ACTIVE_JOBS$$</text>
+	</string>
+	<string id="st_action_contacts">
+		<text>$$ACTION_CONTACTS$$</text>
+	</string>
+	<string id="st_action_ext_1">
+		<text>$$ACTION_EXT_1$$</text>
+	</string>
+	<string id="st_action_use_bandage">
+		<text>$$ACTION_USE_BANDAGE$$</text>
+	</string>
+	<string id="st_action_use_medkit">
+		<text>$$ACTION_USE_MEDKIT$$</text>
+	</string>
+	<string id="st_action_quick_save">
+		<text>$$ACTION_QUICK_SAVE$$</text>
+	</string>
+	<string id="st_action_quick_load">
+		<text>$$ACTION_QUICK_LOAD$$</text>
+	</string>
+	<string id="st_action_quick_use_1">
+		<text>$$ACTION_QUICK_USE_1$$</text>
+	</string>
+	<string id="st_action_quick_use_2">
+		<text>$$ACTION_QUICK_USE_2$$</text>
+	</string>
+	<string id="st_action_quick_use_3">
+		<text>$$ACTION_QUICK_USE_3$$</text>
+	</string>
+	<string id="st_action_quick_use_4">
+		<text>$$ACTION_QUICK_USE_4$$</text>
+	</string>
+	<string id="st_tilda">
+		<text>`</text>
+	</string>
+	<string id="st_num_enter">
+		<text>Num Enter</text>
+	</string>
+	<string id="st_fr_num_enter">
+		<text>ENTREE (PAVE NUM.)</text>
+	</string>
+</string_table>

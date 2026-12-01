@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="dlg_stalker_kocherga_11">
+		<text>もう少し聞きたいことがある。</text>
+	</string>
+	<string id="dlg_stalker_kocherga_13">
+		<text>ああ、いいぞ。聞いてくれ。 \n</text>
+	</string>
+	<string id="dlg_stalker_kocherga_14">
+		<text>%c[dlg_end]分かった。ありがとう。</text>
+	</string>
+	<string id="dlg_stalker_kocherga_15">
+		<text>Здорова. Какие дела, сталкер?</text>
+	</string>
+	<string id="dlg_stalker_kocherga_16">
+		<text>%c[dlg_end]Да так, ничего. \n</text>
+	</string>
+	<string id="dlg_stalker_kocherga_17">
+		<text>Ты всё время проводишь в этом подвале?</text>
+	</string>
+	<string id="dlg_stalker_kocherga_19">
+		<text>И да и нет, как бы тебе это сказать... Короче я хочу тут свою небольшую мастерскую сделать. Я вообще радиотехникой увлекаюсь, рации там всякие собираю, приёмники. Место вот нашёл неплохое, только деталей у меня никаких нет. Даже рации никакой на детали не могу найти.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_20">
+		<text>Давай я найду тебе старую рацию.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_21">
+		<text>%c[dlg_end]Понятно. Бывай.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_22">
+		<text>Ну… давай, а чё. Я тебе правда вперёд заплатить не смогу. Пойду лучше пока артефакты поищу, это у меня лучше получается. Как раз за рацию тебе деньги наберу.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_23">
+		<text>%c[dlg_end]По рукам.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_27">
+		<text>Ни хрена себе! Вот это я понимаю техника. Где ты его откопал? А блин, какая разница. Вот деньги, чисто от души спасибо.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_28">
+		<text>%c[dlg_end]Спасибо, бывай.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_29">
+		<text>Ааа, сука… Сталкер, кошмар… Она выпрыгнула прямо как из ни откуда. Воробей погиб, и ещё пара ребят. Похоже, в живых остался только я.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_3">
+		<text>おっと、こんなとこで人に会うとはな。もう少しであの化け物にズタズタにされるところだったぞ。お前は何者だ？ここで何してる？</text>
+	</string>
+	<string id="dlg_stalker_kocherga_30">
+		<text>Я давно ищу эту химеру.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_31">
+		<text>Хреновое вы выбрали место для лагеря.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_32">
+		<text>Не спорю. На свой страх и риск тут костёр ночью разводили. Я теперь не знаю, что делать…</text>
+	</string>
+	<string id="dlg_stalker_kocherga_33">
+		<text>Правда? Может там какие-то охотники подключатся, мы бы её всеми вместе отловили и располосовали. Хотя на самом деле я сейчас совсем не знаю, что делать.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_34">
+		<text>%c[dlg_end]Сейчас давай вместе пойдём в Депо, а там что-то придумаем.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_35">
+		<text>dlg_stalker_kocherga_35 \n</text>
+	</string>
+	<string id="dlg_stalker_kocherga_36">
+		<text>И всё же какие же эти химеры мерзкие. Скотина… Спасибо тебе, Спартак, за помощь. Так я хоть за друзей отомстил, сам бы точно не смог.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_37">
+		<text>%c[dlg_end]Не за что, удачи.</text>
+	</string>
+	<string id="dlg_stalker_kocherga_38">
+		<text>あんたに関係ないだろ。ここから出るのを手伝ってくれ。</text>
+	</string>
+	<string id="dlg_stalker_kocherga_39">
+		<text>ボロ着た間抜けがエレベーターの下から見上げて、「あんたに関係ないだろ」だとよ。笑わせるじゃねえか！キャンプの連中にも聞かせてやらなきゃな。おい、何だってこんなとこにいるんだ？またスノークが来る前にさっさと出てこい。</text>
+	</string>
+	<string id="dlg_stalker_kocherga_4">
+		<text>一人でやってるストーカーだ…ここはどこなんだ？</text>
+	</string>
+	<string id="dlg_stalker_kocherga_40">
+		<text>悪かった。ここから出るのを手伝ってくれ。</text>
+	</string>
+	<string id="dlg_stalker_kocherga_42">
+		<text>今は何年の何月だ？ \n</text>
+	</string>
+	<string id="dlg_stalker_kocherga_43">
+		<text>さあな、日にちなんて気にしちゃいねえ。俺がゾーンに来たのは5年ぐらい前で、そのときは2015年だった。ってことは…今は2020年か。ああ、間違いない。それがどうした？</text>
+	</string>
+	<string id="dlg_stalker_kocherga_44">
+		<text>%c[dlg_end]嘘だろ…じゃあ、そろそろ行く。</text>
+	</string>
+	<string id="dlg_stalker_kocherga_45">
+		<text>ストーカーのキャンプは地上のどこにあるんだ？</text>
+	</string>
+	<string id="dlg_stalker_kocherga_46">
+		<text>俺たちのキャンプなら、さっき言ったとおり真上にある。ここから出りゃ、見落としようがない。そこから少し行った先にもいくつかあるぞ。デポは知ってるか？行ったことは？</text>
+	</string>
+	<string id="dlg_stalker_kocherga_47">
+		<text>そもそも、ここは何なんだ？</text>
+	</string>
+	<string id="dlg_stalker_kocherga_48">
+		<text>古い石油貯蔵施設の地下だ。地下室やカタコンベがあるとは聞いてたが、こりゃ本物の防空壕みたいだな。昔の連中は大したもんを造ったな。今じゃ誰が使うってんだか…ミュータントか、そこらの化け物ぐらいだ。</text>
+	</string>
+	<string id="dlg_stalker_kocherga_49">
+		<text>Нашёл какую-то рацию. Посмотри, такая пойдёт?</text>
+	</string>
+	<string id="dlg_stalker_kocherga_5">
+		<text>あんたは何者なんだ？</text>
+	</string>
+	<string id="dlg_stalker_kocherga_6">
+		<text>まさか一人でここに入ったのか？命知らずだな！ったく…頭は大丈夫か？そんなボロ着で化け物のいる地下に潜り込むなんてな。どうも怪しい奴だ…</text>
+	</string>
+	<string id="dlg_stalker_kocherga_7">
+		<text>ただのストーカーだ。用があってこの辺をうろついてる。お前こそ、どうやってここに来たんだ？装備もなしで…信じらんねえな。見た目もゾンビよりちょっとマシってとこだぞ。何だってこんな奥まで入り込んだんだ？あそこで何をしてた？  \n</text>
+	</string>
+	<string id="dlg_stalker_kocherga_8">
+		<text>無駄話をしてないで、ここから出るのを手伝ってくれ。</text>
+	</string>
+	<string id="dlg_stalker_kocherga_9">
+		<text>手伝うも何も、出口はもうすぐそこだ。そこから出てこい。あとは俺が案内する。</text>
+	</string>
+	<string id="dlg_stalker_kocherga_50">
+		<text>%c[dlg_end]分かった。</text>
+	</string>
+	<string id="dlg_stalker_kocherga_51">
+		<text>あの扉の向こうが地上への出口だ。出たら、ちょうどこの真上にある俺たちのキャンプに寄っていけ。そこでヴォロベイを訪ねれば、この辺の事情を教えてくれる。</text>
+	</string>
+	<string id="dlg_stalker_kocherga_52">
+		<text>何だ、もう出るのはやめたのか？</text>
+	</string>
+	<string id="dlg_stalker_kocherga_53">
+		<text>%c[dlg_end]いや、ちょっと辺りを見て回りたいだけだ。</text>
+	</string>
+</string_table>

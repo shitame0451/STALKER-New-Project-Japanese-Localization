@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="about_garbage_earthquake_dialog_0">
+		<text>%c[dlg_accent]Мне показалось или недавно было землетрясение?%c[default]</text>
+	</string>
+	<string id="about_garbage_earthquake_dialog_1">
+		<text>Нет, не показалось, недавно начались. И никто блин не знает что и почему. Депо из-за них по швам трещит. Если так дальше будет продолжаться, то всё рухнет к чертовой матери. Вот тебе координаты на всякий случай.</text>
+	</string>
+	<string id="about_garbage_earthquake_dialog_2">
+		<text>Нет, не показалось, недавно начались. И никто блин не знает что и почему. Депо из-за них по швам трещит. Если так дальше будет продолжаться, то всё рухнет к чертовой матери.</text>
+	</string>
+	<string id="actor_break_dialog_0">
+		<text>%c[FireBrick]Ладно, бывай.</text>
+	</string>
+	<string id="actor_break_dialog_1">
+		<text>%c[FireBrick]そろそろ行くよ。また会おう。</text>
+	</string>
+	<string id="actor_break_dialog_2">
+		<text>%c[FireBrick]それじゃ、もう行かないと。</text>
+	</string>
+	<string id="actor_break_dialog_3">
+		<text>%c[FireBrick]ああ、じゃあな。</text>
+	</string>
+	<string id="actor_break_dialog_4">
+		<text>%c[FireBrick]また会おう。気をつけてな。</text>
+	</string>
+	<string id="actor_break_dialog_5">
+		<text>%c[FireBrick]元気でな。また会おう。</text>
+	</string>
+	<string id="dm_dialog_add_repair">
+		<text>Слышал, ты ремонтом занимаешься? %c[ui_7][Улучшения]</text>
+	</string>
+	<string id="dm_dialog_add_trade">
+		<text>Как сегодня дела с хабаром? %c[ui_7][Торговля]</text>
+	</string>
+	<string id="dm_general_action_info">
+		<text>Чем ты здесь занимаешься?</text>
+	</string>
+	<string id="dm_general_cool_info">
+		<text>Что можешь интересного рассказать?</text>
+	</string>
+	<string id="dm_general_cool_info_no_more">
+		<text>Больше ничего не знаю.</text>
+	</string>
+	<string id="dm_general_trade_info">
+		<text>Интересует информация. За деньги.</text>
+	</string>
+	<string id="dm_general_trade_info_caption">
+		<text>Могу предложить следующее:</text>
+	</string>
+	<string id="dm_general_trade_info_hasno">
+		<text>Сейчас ничего предложить не могу.</text>
+	</string>
+	<string id="dm_general_trade_info_nothing">
+		<text>Как-нибудь в другой раз.</text>
+	</string>
+	<string id="dm_hello_0">
+		<text>よう、ストーカー。首尾はどうだ？</text>
+	</string>
+	<string id="dm_hello_1">
+		<text>よう、俺に用か？それとも、ただ話しに来ただけか？</text>
+	</string>
+	<string id="dm_hello_10">
+		<text>よお、ストーカー。</text>
+	</string>
+	<string id="dm_hello_11">
+		<text>やあ。</text>
+	</string>
+	<string id="dm_hello_12">
+		<text>何の用だ？</text>
+	</string>
+	<string id="dm_hello_13">
+		<text>何だよ？</text>
+	</string>
+	<string id="dm_hello_14">
+		<text>言ってみろ。</text>
+	</string>
+	<string id="dm_hello_15">
+		<text>お疲れ様です！</text>
+	</string>
+	<string id="dm_hello_16">
+		<text>何の用だ、ストーカー？</text>
+	</string>
+	<string id="dm_hello_17">
+		<text>ご用件を伺います。</text>
+	</string>
+	<string id="dm_hello_18">
+		<text>よお、ストーカー。</text>
+	</string>
+	<string id="dm_hello_2">
+		<text>用件だけ手短にな、ストーカー。どうした？</text>
+	</string>
+	<string id="dm_hello_20">
+		<text>Что ищешь на Кордоне, сталкер? Если ты сюда за артефактами, то сразу тебе скажу – ловить тут нечего.</text>
+	</string>
+	<string id="dm_hello_21">
+		<text>О, здорова. Идёшь к Сидоровичу или что? Он сегодня не в духе, орёт на всех по поводу и без повода. Старый придурок...</text>
+	</string>
+	<string id="dm_hello_22">
+		<text>Привет, парень. Слышал, на Кордоне бандиты орудуют? Новичков грабят. Ты это, поосторожнее тут.</text>
+	</string>
+	<string id="dm_hello_23">
+		<text>О, мы вроде виделись в Оташиве? Нет? Ну, значит обознался. У тебя дело ко мне или как?</text>
+	</string>
+	<string id="dm_hello_3">
+		<text>何だよ？</text>
+	</string>
+	<string id="dm_hello_4">
+		<text>お、来たか。</text>
+	</string>
+	<string id="dm_hello_5">
+		<text>おう、ストーカー。何か用か？</text>
+	</string>
+	<string id="dm_hello_6">
+		<text>やっほー。</text>
+	</string>
+	<string id="dm_hello_7">
+		<text>よう、兄ちゃん。</text>
+	</string>
+	<string id="dm_hello_8">
+		<text>おっ、よう相棒。</text>
+	</string>
+	<string id="dm_hello_9">
+		<text>よう。</text>
+	</string>
+	<string id="dm_hello_general">
+		<text>Привет!</text>
+	</string>
+	<string id="dm_mutation_baloon_recipe">
+		<text>"Пузырь": 5 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_blue_beads_recipe">
+		<text>"Голубые бусы": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_bouquet_recipe">
+		<text>"Букет": 3 500 рублей.</text>
+	</string>
+	<string id="dm_mutation_brown_beads_recipe">
+		<text>"Бурые бусы": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_chestnut_recipe">
+		<text>"Каштан": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_compass_recipe">
+		<text>"Компас": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_crystal_recipe">
+		<text>"Кристалл": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_cuttlefish_recipe">
+		<text>"Каракатица": 5 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_discharge_recipe">
+		<text>"Разряд": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_dummy_recipe">
+		<text>"Пустышка": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_fungus_recipe">
+		<text>"Поганка": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_glass_recipe">
+		<text>"Стёклышко": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_gold_beads_recipe">
+		<text>"Золотые бусы": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_gold_fish_recipe">
+		<text>"Золотая рыбка": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_green_beads_recipe">
+		<text>"Зелёные бусы": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_ice_recipe">
+		<text>"Снежинка": 4 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_lightning_recipe">
+		<text>"Зарница": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_liver_recipe">
+		<text>"Печень": 4 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_mercury_ball_recipe">
+		<text>"Ртутный шар": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_pelicle_recipe">
+		<text>"Плёнка": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_pupil_recipe">
+		<text>"Зрачок": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_recipes_0">
+		<text>Есть какие-нибудь рецепты?</text>
+	</string>
+	<string id="dm_mutation_recipes_1">
+		<text>Да, конечно. Но имейте в виду: их использование проводится на свой страх и риск, так как никаких исследований не производилось, а шанс успешной трансмутации не так велик.</text>
+	</string>
+	<string id="dm_mutation_recipes_done">
+		<text>Хорошо, отличный выбор! Но помните: шанс успеха весьма низок...</text>
+	</string>
+	<string id="dm_mutation_recipes_no">
+		<text>На данный момент рецептов нет. Но вполне возможно, что будут позже!</text>
+	</string>
+	<string id="dm_mutation_recipes_no2">
+		<text>Дороговато как-то. Давайте тогда в другой раз.</text>
+	</string>
+	<string id="dm_mutation_rock_recipe">
+		<text>"Камень": 4 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_spring_recipe">
+		<text>"Пружина": 6 000 рублей.</text>
+	</string>
+	<string id="dm_mutation_tutorial_01">
+		<text>Я слышал о каких-то экспериментах над артефактами, которые тут проводились...</text>
+	</string>
+	<string id="dm_mutation_tutorial_02">
+		<text>Да, я занимаюсь так называемой трансмутацией. Для "слияния" артефактов вместе нужно специальное устройство: оно позволит совмещать артефакты между собой. Если вам интересен принцип работы, то он таков: устройство смешивает между собой полученные компоненты в новое химическое соединение; это соединение подвергается обработке звуком на специальной частоте; наконец, поверхность полученной субстанции подвергается обработке ультрафиолетом... Э-э... так о чём это я? На самом деле всё просто. Рецепт купить не желаете?</text>
+	</string>
+	<string id="dm_mutation_tutorial_03">
+		<text>А эта штука не взорвётся прямо у меня в руках?</text>
+	</string>
+	<string id="dm_mutation_tutorial_04">
+		<text>Нет, что вы! Мы приняли все меры предосторожности! Просто не смешивайте артефакты самостоятельно без наших данных – и ничего страшного не произойдёт.</text>
+	</string>
+	<string id="dm_perform_fix_0">
+		<text>Я слышал, что ты занимаешься ремонтом...</text>
+	</string>
+	<string id="dm_perform_fix_1">
+		<text>Не врут: занимаюсь. Тебе нужно что-то починить?</text>
+	</string>
+	<string id="dm_perform_fix_2">
+		<text>Да, есть несколько вещей, которые стоит починить.</text>
+	</string>
+	<string id="dm_perform_fix_3">
+		<text>Нет, пока всё цело.</text>
+	</string>
+	<string id="dm_perform_fix_ivancov_0">
+		<text>Можешь кое-что починить?</text>
+	</string>
+	<string id="dm_perform_fix_ivancov_1">
+		<text>Да, конечно! Что там у тебя?</text>
+	</string>
+	<string id="dm_perform_fix_ivancov_2">
+		<text>Есть пара вещей...</text>
+	</string>
+	<string id="dm_stalker_searching_artefacts_1">
+		<text>Занимаюсь поиском артефактов.</text>
+	</string>
+	<string id="dm_stalker_searching_artefacts_2">
+		<text>Ну не грибы собираю, артефакты ищу.</text>
+	</string>
+	<string id="dm_stalker_searching_artefacts_3">
+		<text>Артефакты ищу.</text>
+	</string>
+	<string id="dm_universal_actor_exit">
+		<text>%c[FireBrick]Ладно, забудь.</text>
+	</string>
+	<string id="dm_universal_actor_start">
+		<text>Хотел у тебя спросить...</text>
+	</string>
+	<string id="dm_universal_npc_start_0">
+		<text>Давай, времени немного есть, поболтаем.</text>
+	</string>
+	<string id="dm_universal_npc_start_1">
+		<text>Ну, говори.</text>
+	</string>
+	<string id="dm_universal_npc_start_2">
+		<text>Валяй.</text>
+	</string>
+	<string id="dm_universal_npc_start_3">
+		<text>Слушаю.</text>
+	</string>
+	<string id="hello_dialog_enemy">
+		<text>Чего нужно?</text>
+	</string>
+	<string id="hello_dialog_friend">
+		<text>Привет, дружище!</text>
+	</string>
+	<string id="hello_dialog_neutral">
+		<text>Привет.</text>
+	</string>
+	<string id="hello_dialog_wounded_enemy">
+		<text>А-ах... помоги! Пожалуйста!</text>
+	</string>
+	<string id="hello_dialog_wounded_friend">
+		<text>Дружище, аптечку!..</text>
+	</string>
+	<string id="hello_dialog_wounded_neutral">
+		<text>Слышишь, браток, помоги!</text>
+	</string>
+	<string id="surge_dialog_3">
+		<text>%c[dlg_end]Ладно.</text>
+	</string>
+	<string id="actor_surge_dialog_1">
+		<text>Слушай, давай после выброса поболтаем? Не по себе мне сейчас как-то.</text>
+	</string>
+	<string id="actor_surge_dialog_2">
+		<text>Ну тебе вот что прям сейчас за жизнь надо переговорить? Лучше бы заныкался куда подальше, чтобы радиация не достала.</text>
+	</string>
+	<string id="actor_surge_dialog_3">
+		<text>Тебе бы всё лясо точить! Сейчас выброс, олух! Спрячся куда-нибудь!</text>
+	</string>
+	<string id="actor_surge_dialog_4">
+		<text>Не хочу я разговаривать, в прошлый раз так мой товаришь погиб. Заболтался, а оказалось, что в плохом укрытии был.</text>
+	</string>
+	<string id="actor_surge_dialog_5">
+		<text>Давай после выброса поговоим? Как-то не к месту ты сейчас.</text>
+	</string>
+	<string id="badboy_dialog_0">
+		<text>badboy_dialog_0</text>
+	</string>
+	<string id="badboy_dialog_1">
+		<text>badboy_dialog_1</text>
+	</string>
+	<string id="badboy_dialog_2">
+		<text>badboy_dialog_2</text>
+	</string>
+	<string id="badboy_dialog_3">
+		<text>%c[dlg_end]Понятно.</text>
+	</string>
+	<string id="actor_badboy_dialog_1">
+		<text>Тут пацаны говорят, что с тобой лучше дела не иметь. Хреновая про тебя молва ходит... Так что давай, иди куда шёл.</text>
+	</string>
+	<string id="actor_badboy_dialog_2">
+		<text>Чё тебе надо? Как наших пацанов на колени ставить так ты мостак, а как самому помощь нужна так перед тобой выстеливаться надо? Вали отсюда, мудак!</text>
+	</string>
+	<string id="actor_badboy_dialog_3">
+		<text>Чё тебе надо? Слышал я про тебя и твои подвиги... Иди нахер отсюда, пока можешь.</text>
+	</string>
+	<string id="actor_badboy_dialog_4">
+		<text>И не думай ко мне тут подмазываться. Хер тебе в масле, а не здрасте! Вали отсюда, крыса!</text>
+	</string>
+	<string id="actor_badboy_dialog_5">
+		<text>Чё надо? Ничё? Вот и вали отсюда, с крысами не разговариваю.</text>
+	</string>
+	<string id="dm_hello_24">
+		<text>О, здорова! Бывал уже в Депо? Если нет – настоятельно рекомендую. Пойло там отменное.</text>
+	</string>
+	<string id="dm_hello_25">
+		<text>Здорова! Будь осторожнее в этих краях. Говорят тут наёмники нарисовались, и бандиты что-то активизировались не на шутку.</text>
+	</string>
+	<string id="dm_hello_26">
+		<text>Хай, браток! Ты какими судьбами на Сваке, ищёшь куда-то на север или наоборот?</text>
+	</string>
+	<string id="dm_hello_27">
+		<text>Как жизнь, сталкер? Что по артефактам? Я вот уже неделю хожу по всем аномалиям Свалки и хоть бы что найти – а вот ничего.</text>
+	</string>
+	<string id="dm_hello_28">
+		<text>А погодка сегодня хреновая как никогда. Не видно блин ни хрена...</text>
+	</string>
+	<string id="dm_hello_29">
+		<text>Мда, в такую погоду из норы лучше не высовываться. Мутантам-то ведь пофигу, они хоть в лютый ливень тебя учуять могут.</text>
+	</string>
+	<string id="dm_hello_30">
+		<text>Так и знал, что этот грёбаный дождь сегодня пойдёт, жопой чуял!</text>
+	</string>
+</string_table>

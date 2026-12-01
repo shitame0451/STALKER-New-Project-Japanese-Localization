@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="detector_all_artifacts">
+		<text>現存するすべてのアーティファクトを検出</text>
+	</string>
+	<string id="detector_anomalies">
+		<text>アノマリー区域を検出</text>
+	</string>
+	<string id="detector_artifacts">
+		<text>アーティファクトを検出</text>
+	</string>
+	<string id="detector_buzzer_radius">
+		<text>警告音の範囲</text>
+	</string>
+	<string id="detector_radius">
+		<text>検出範囲</text>
+	</string>
+	<string id="esc_station_otashiv_safe_has_key">
+		<text>%c[ui_7]鍵を使う</text>
+	</string>
+	<string id="esc_station_otashiv_safe_locked">
+		<text>%c[FireBrick]金庫は施錠中
+		\n%c[default]鍵が必要</text>
+	</string>
+	<string id="esc_station_otashiv_safe_open">
+		<text>%c[ui_7]金庫を開ける</text>
+	</string>
+	<string id="hide_from_surge_descr_1_a">
+		<text>すぐに最寄りの避難場所へ向かい、光熱放射から身を隠す。</text>
+	</string>
+	<string id="hide_from_surge_descr_2_a">
+		<text>光熱放射が収まるまで、絶対に避難場所から出ない。</text>
+	</string>
+	<string id="hide_from_surge_subtitle_1">
+		<text>避難場所を見つける</text>
+	</string>
+	<string id="hide_from_surge_subtitle_2">
+		<text>避難場所でやり過ごす</text>
+	</string>
+	<string id="hide_from_surge_title_1">
+		<text>光熱放射</text>
+	</string>
+	<string id="item_usages">
+		<text>使用回数</text>
+	</string>
+	<string id="item_use_time">
+		<text>効果が出るまでの時間</text>
+	</string>
+	<string id="save_zone_map_location">
+		<text>安全地帯</text>
+	</string>
+	<string id="sleep_ok_button">
+		<text>眠る</text>
+	</string>
+	<string id="sleep_zone_tip">
+		<text>%c[ui_7]眠る</text>
+	</string>
+	<string id="st_armor_class_1">
+		<text>クラス1</text>
+	</string>
+	<string id="st_armor_class_2">
+		<text>クラス2</text>
+	</string>
+	<string id="st_armor_class_2a">
+		<text>クラス2a</text>
+	</string>
+	<string id="st_armor_class_3">
+		<text>クラス3</text>
+	</string>
+	<string id="st_armor_class_4">
+		<text>クラス4</text>
+	</string>
+	<string id="st_armor_class_5">
+		<text>クラス5</text>
+	</string>
+	<string id="st_armor_class_6">
+		<text>クラス6</text>
+	</string>
+	<string id="st_can_use_weapon_now">
+		<text>ここでは武器を構えられる</text>
+	</string>
+	<string id="st_cur_charge">
+		<text>充電量</text>
+	</string>
+	<string id="st_cur_charge_nvd">
+		<text>暗視装置の充電量</text>
+	</string>
+	<string id="st_cur_charge_visor">
+		<text>赤外線スキャナーの充電量</text>
+	</string>
+	<string id="st_dur">
+		<text>持続時間</text>
+	</string>
+	<string id="st_ed">
+		<text>単位</text>
+	</string>
+	<string id="st_jump_coef_high">
+		<text>ジャンプ高度上昇</text>
+	</string>
+	<string id="st_jump_coef_low">
+		<text>ジャンプ高度低下</text>
+	</string>
+	<string id="st_jump_coef_max">
+		<text>ジャンプ高度大幅上昇</text>
+	</string>
+	<string id="st_max_scope_zoom">
+		<text>最大倍率</text>
+	</string>
+	<string id="st_na">
+		<text>増減幅</text>
+	</string>
+	<string id="st_percent">
+		<text>%</text>
+	</string>
+	<string id="st_power_loss">
+		<text>疲れやすさ</text>
+	</string>
+	<string id="st_power_loss_high">
+		<text>高</text>
+	</string>
+	<string id="st_power_loss_low">
+		<text>低</text>
+	</string>
+	<string id="st_power_loss_max">
+		<text>最高</text>
+	</string>
+	<string id="st_power_loss_med">
+		<text>中</text>
+	</string>
+	<string id="st_power_loss_min">
+		<text>最低</text>
+	</string>
+	<string id="st_run_coef">
+		<text>機動性</text>
+	</string>
+	<string id="st_run_coef_high">
+		<text>高</text>
+	</string>
+	<string id="st_run_coef_low">
+		<text>低</text>
+	</string>
+	<string id="st_run_coef_med">
+		<text>中</text>
+	</string>
+	<string id="st_run_coef_min">
+		<text>きわめて低い</text>
+	</string>
+	<string id="st_run_coef_up">
+		<text>上昇</text>
+	</string>
+	<string id="st_run_coef_vlow">
+		<text>非常に低い</text>
+	</string>
+	<string id="st_save_uni_surge_start">
+		<text>光熱放射</text>
+	</string>
+	<string id="st_second">
+		<text>秒</text>
+	</string>
+	<string id="st_sleep_hours">
+		<text>時間</text>
+	</string>
+	<string id="st_stat_ammo">
+		<text>弾倉</text>
+	</string>
+	<string id="st_stat_ammo_tracer">
+		<text>曳光弾</text>
+	</string>
+	<string id="st_stat_ap">
+		<text>装甲貫通力</text>
+	</string>
+	<string id="st_stat_barrel_resource">
+		<text>耐久寿命</text>
+	</string>
+	<string id="st_stat_box_size">
+		<text>1箱の弾数</text>
+	</string>
+	<string id="st_stat_buck_shot">
+		<text>散弾の粒数</text>
+	</string>
+	<string id="st_stat_bullet_speed">
+		<text>弾速</text>
+	</string>
+	<string id="st_stat_impact">
+		<text>武器の摩耗</text>
+	</string>
+	<string id="st_stat_k_air_resistance">
+		<text>空気抵抗</text>
+	</string>
+	<string id="st_stat_k_disp">
+		<text>弾のばらつき</text>
+	</string>
+	<string id="st_stat_k_dist">
+		<text>射程</text>
+	</string>
+	<string id="st_stat_k_hit">
+		<text>ダメージ</text>
+	</string>
+	<string id="st_stat_k_impulse">
+		<text>衝撃力</text>
+	</string>
+	<string id="st_stat_k_speed">
+		<text>弾速</text>
+	</string>
+	<string id="st_stat_scope_zoom">
+		<text>照準倍率</text>
+	</string>
+	<string id="st_surge_while_asleep">
+		<text>睡眠中にゾーンで光熱放射が発生した。</text>
+	</string>
+	<string id="st_time_left">
+		<text>残り稼働時間</text>
+	</string>
+	<string id="st_time_left_nvd">
+		<text>暗視装置の残り稼働時間</text>
+	</string>
+	<string id="st_time_left_visor">
+		<text>赤外線スキャナーの残り稼働時間</text>
+	</string>
+	<string id="st_unit_mps">
+		<text>m/s</text>
+	</string>
+	<string id="st_unit_rounds">
+		<text>発</text>
+	</string>
+	<string id="st_unit_rpm">
+		<text>発/分</text>
+	</string>
+	<string id="st_use_esc_side_blackbox_search">
+		<text>%c[ui_7]ヘリの操縦席を調べる</text>
+	</string>
+	<string id="st_use_esc_side_mushrooms_phone_use">
+		<text>%c[ui_7]受話器を取る</text>
+	</string>
+	<string id="st_use_esc_side_two_brothers_ferma_wait">
+		<text>%c[ui_7]待つ</text>
+	</string>
+	<string id="st_use_gar_side_package_stash_place">
+		<text>%c[ui_7]ケースをスタッシュに入れる</text>
+	</string>
+	<string id="st_use_gas_light_tip">
+		<text>%c[ui_7]調べる</text>
+	</string>
+	<string id="st_work_time">
+		<text>稼働時間</text>
+	</string>
+	<string id="st_work_time_nvd">
+		<text>暗視装置の総稼働時間</text>
+	</string>
+	<string id="st_work_time_visor">
+		<text>赤外線スキャナーの総稼働時間</text>
+	</string>
+	<string id="st_za">
+		<text>あたり</text>
+	</string>
+	<string id="tip_door_closed_base_alarm">
+		<text>%c[FireBrick]扉は施錠中
+		\n%c[default]キャンプで警報発令中</text>
+	</string>
+	<string id="tip_door_closed_hide_weapon">
+		<text>%c[FireBrick]扉は施錠中
+		\n%c[default]入るには武器を下げる必要がある</text>
+	</string>
+	<string id="ui_ammo_count">
+		<text>弾倉</text>
+	</string>
+	<string id="ui_inv_additional_jump_speed">
+		<text>ジャンプ高度</text>
+	</string>
+	<string id="ui_inv_alco_restore">
+		<text>酔い</text>
+	</string>
+	<string id="ui_inv_art">
+		<text>アーティファクト</text>
+	</string>
+	<string id="ui_inv_art_hint">
+		<text>\nアーティファクト</text>
+	</string>
+	<string id="ui_inv_bleeding">
+		<text>出血</text>
+	</string>
+	<string id="ui_inv_booster_alco">
+		<text>酔い</text>
+	</string>
+	<string id="ui_inv_booster_alco_affect">
+		<text>酔い</text>
+	</string>
+	<string id="ui_inv_booster_alco_restore">
+		<text>酔い</text>
+	</string>
+	<string id="ui_inv_booster_satiety">
+		<text>満腹度</text>
+	</string>
+	<string id="ui_inv_booster_satiety_affect">
+		<text>満腹度</text>
+	</string>
+	<string id="ui_inv_booster_thirst">
+		<text>渇き</text>
+	</string>
+	<string id="ui_inv_booster_thirst_affect">
+		<text>渇き</text>
+	</string>
+	<string id="ui_inv_chemical_burn_protection">
+		<text>化学防護</text>
+	</string>
+	<string id="ui_inv_chemical_burn_protection_hint">
+		<text>%c[ui_7]化学防護: \n</text>
+	</string>
+	<string id="ui_inv_fire_wound_protection_hint">
+		<text>%c[ui_7]総装甲: \n</text>
+	</string>
+	<string id="ui_inv_health">
+		<text>体力</text>
+	</string>
+	<string id="ui_inv_helm">
+		<text>ヘルメット</text>
+	</string>
+	<string id="ui_inv_helm_hint">
+		<text>\nヘルメット</text>
+	</string>
+	<string id="ui_inv_outfit_add_weight">
+		<text>所持重量上限</text>
+	</string>
+	<string id="ui_inv_outfit_add_weight2">
+		<text>所持重量上限</text>
+	</string>
+	<string id="ui_inv_outfit_additional_weight">
+		<text>所持重量上限</text>
+	</string>
+	<string id="ui_inv_outfit_ammo_belt_slots_count">
+		<text>装備ベルトの容量</text>
+	</string>
+	<string id="ui_inv_outfit_art_belt_slots_count">
+		<text>アーティファクト用コンテナ</text>
+	</string>
+	<string id="ui_inv_outfit_burn_protection">
+		<text>熱防護</text>
+	</string>
+	<string id="ui_inv_outfit_burn_protection_hint">
+		<text>%c[ui_7]熱防護: \n</text>
+	</string>
+	<string id="ui_inv_outfit_chemical_burn_protection">
+		<text>化学防護</text>
+	</string>
+	<string id="ui_inv_outfit_chemical_burn_protection_hint">
+		<text>%c[ui_7]化学防護: \n</text>
+	</string>
+	<string id="ui_inv_outfit_explosion_protection">
+		<text>爆発防護</text>
+	</string>
+	<string id="ui_inv_outfit_explosion_protection_hint">
+		<text>%c[ui_7]爆発防護: \n</text>
+	</string>
+	<string id="ui_inv_outfit_fire_wound_protection">
+		<text>胴体装甲</text>
+	</string>
+	<string id="ui_inv_outfit_fire_wound_protection_head">
+		<text>頭部装甲</text>
+	</string>
+	<string id="ui_inv_outfit_fire_wound_protection_hint">
+		<text>%c[ui_7]胴体装甲: \n</text>
+	</string>
+	<string id="ui_inv_outfit_hint">
+		<text>\nスーツ</text>
+	</string>
+	<string id="ui_inv_outfit_nightvision">
+		<text>暗視装置</text>
+	</string>
+	<string id="ui_inv_outfit_params">
+		<text>性能</text>
+	</string>
+	<string id="ui_inv_outfit_power_restore">
+		<text>スタミナ</text>
+	</string>
+	<string id="ui_inv_outfit_radiation_protection">
+		<text>放射線防護</text>
+	</string>
+	<string id="ui_inv_outfit_radiation_protection_hint">
+		<text>%c[ui_7]放射線防護: \n</text>
+	</string>
+	<string id="ui_inv_outfit_shock_protection">
+		<text>電気防護</text>
+	</string>
+	<string id="ui_inv_outfit_shock_protection_hint">
+		<text>%c[ui_7]電気防護: \n</text>
+	</string>
+	<string id="ui_inv_outfit_sprint_allowed">
+		<text>ダッシュ不可</text>
+	</string>
+	<string id="ui_inv_outfit_strike_protection">
+		<text>打撃防護</text>
+	</string>
+	<string id="ui_inv_outfit_strike_protection_hint">
+		<text>%c[ui_7]打撃防護: \n</text>
+	</string>
+	<string id="ui_inv_outfit_telepatic_protection">
+		<text>プサイ防護</text>
+	</string>
+	<string id="ui_inv_outfit_telepatic_protection_hint">
+		<text>%c[ui_7]プサイ防護: \n</text>
+	</string>
+	<string id="ui_inv_outfit_wound_protection">
+		<text>裂傷防護</text>
+	</string>
+	<string id="ui_inv_outfit_wound_protection_hint">
+		<text>%c[ui_7]裂傷防護: \n</text>
+	</string>
+	<string id="ui_inv_personal">
+		<text>スーツ</text>
+	</string>
+	<string id="ui_inv_power">
+		<text>スタミナ</text>
+	</string>
+	<string id="ui_inv_power_affect">
+		<text>スタミナ</text>
+	</string>
+	<string id="ui_inv_psy_health_restore_speed">
+		<text>精神状態</text>
+	</string>
+	<string id="ui_inv_radiation">
+		<text>放射線</text>
+	</string>
+	<string id="ui_inv_radiation_restore">
+		<text>放射線</text>
+	</string>
+	<string id="ui_inv_rate_of_fire">
+		<text>発射速度</text>
+	</string>
+	<string id="ui_inv_satiety">
+		<text>満腹度</text>
+	</string>
+	<string id="ui_inv_thirst">
+		<text>渇き</text>
+	</string>
+	<string id="ui_inv_thirsty">
+		<text>渇き</text>
+	</string>
+	<string id="ui_inv_time">
+		<text>[NO_TEXT]</text>
+	</string>
+	<string id="ui_inv_weight">
+		<text>重量</text>
+	</string>
+	<string id="ui_inv_weight_boost">
+		<text>所持重量上限</text>
+	</string>
+	<string id="ui_inv_alco">
+		<text>酔い</text>
+	</string>
+</string_table>

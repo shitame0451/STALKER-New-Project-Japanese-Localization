@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="st_ammo">
+		<text>弾薬</text>
+	</string>
+	<string id="ammo-9x18-fmj">
+		<text>9x18mm弾</text>
+	</string>
+	<string id="ammo-9x18-fmj_s">
+		<text>9x18</text>
+	</string>
+	<string id="enc_weapons1_ammo_ammo-9x18-fmj">
+		<text>PM、PB、フォルト-12用の標準的なピストル弾。一般的な弾芯を持つ被甲弾で、装甲貫通力は低い。</text>
+	</string>
+	<string id="ammo-9x18-pbp">
+		<text>Патроны 9x18 мм ПМ ПСВ</text>
+	</string>
+	<string id="ammo-9x18-pbp_s">
+		<text>9x18 ПМ ПСВ</text>
+	</string>
+	<string id="enc_weapons1_ammo_ammo-9x18-pbp">
+		<text>Патрон 9х18мм ПМ ПСВ с экспансивной пулей массой 7,5 грамм. Предназначен для спортивной стрельбы и охоты. Несмотря на низкую начальную скорость, пуля обладает отличным останавливающим действием благодаря расширению после попадания в цель.</text>
+	</string>
+	<string id="ammo-9x18-pmm">
+		<text>Патроны 9х18 мм ПММ</text>
+	</string>
+	<string id="ammo-9x18-pmm_s">
+		<text>9х18 ПММ</text>
+	</string>
+	<string id="enc_weapons1_ammo_ammo-9x18-pmm">
+		<text>Усиленный патрон для пистолетов ПМ, ПБ, "Форт-12". По сравнению с обычным патроном ПМ, обладает улучшенными баллистическими характеристиками и более выраженным останавливающим воздействием.</text>
+	</string>
+</string_table>

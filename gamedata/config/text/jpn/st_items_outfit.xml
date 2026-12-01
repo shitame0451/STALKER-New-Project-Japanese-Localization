@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="stalker_light_jacket_desc">
+		<text>軽装スーツ。寒さと雨をしのぐ程度の、ごく普通のジャケットだ。ルーキーの大半は、ゾーンへ向かう前に狩猟用品店でこうした一着を買い求める。</text>
+	</string>
+	<string id="stalker_light_jacket_name">
+		<text>ジャケット</text>
+	</string>
+</string_table>

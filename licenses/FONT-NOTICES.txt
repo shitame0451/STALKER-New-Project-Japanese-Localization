@@ -1,0 +1,38 @@
+New Project Demo 日本語化 — フォントの出典・ライセンス
+
+■ 見出し用フォント（Apache License 2.0）
+対象ディレクトリ（計22組の DDS / INI）:
+  - gamedata/textures/ui/fonts/graffiti19/
+  - gamedata/textures/ui/fonts/graffiti22/
+  - gamedata/textures/ui/fonts/graffiti25/
+  - gamedata/textures/ui/fonts/graffiti32/
+  - gamedata/textures/ui/fonts/graffiti40/
+  - gamedata/textures/ui/fonts/graffiti50/
+
+出典: 鉄瓶ゴシック（07TetsubinGothic、フォントな自由）
+https://booth.pm/ja/items/3970314
+ライセンス: Apache License 2.0（同梱: TetsubinGothic-Apache-2.0.txt、TetsubinGothic-ReadMe.txt）
+源ノ角ゴシック（Noto Sans CJK / Source Han Sans）を基にした書体です。
+Noto is a trademark of Google Inc. and may be registered in certain jurisdictions.
+
+■ 本文用フォント（SIL Open Font License 1.1）
+対象ディレクトリ（計18組の DDS / INI）:
+  - gamedata/textures/ui/fonts/arial14/
+  - gamedata/textures/ui/fonts/arial21/
+  - gamedata/textures/ui/fonts/letterica16/
+  - gamedata/textures/ui/fonts/letterica18/
+  - gamedata/textures/ui/fonts/letterica25/
+
+出典: IBM Plex Sans JP Text（@ibm/plex-sans-jp 3.0.0）
+https://github.com/IBM/plex/releases/tag/%40ibm%2Fplex-sans-jp%403.0.0
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex".
+Copyright 2018 IBM Corp. All rights reserved.（元のTextファイルの著作権表記）
+ライセンス: SIL Open Font License 1.1（同梱: IBM-Plex-Sans-JP-OFL.txt）
+上記の本文用フォントアトラス（DDS）および文字座標ファイル（INI）には、SIL Open Font License 1.1 を適用します。
+
+■ 改変・変換内容
+両書体の元フォントファイルから、BMFontで必要文字セットを抽出・ラスタライズし、
+S.T.A.L.K.E.R.: New Project Demo 用のDDSテクスチャおよび文字座標INIへ変換しました。
+本文用の元フォントにU+2212が収録されていない場合は、同じ書体のU+FF0Dを表示します。
+また、タイトル画面のボタン画像（gamedata/textures/ui/main_menu/*_a_jpn.dds）の制作にも
+IBM Plex Sans JP を使用しています。

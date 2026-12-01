@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="become_bad">
+		<text>からの評判が下がった。</text>
+	</string>
+	<string id="become_good">
+		<text>からの評判が上がった。</text>
+	</string>
+	<string id="become_very_bad">
+		<text>からの評判が大きく下がった。</text>
+	</string>
+	<string id="become_very_good">
+		<text>からの評判が大きく上がった。</text>
+	</string>
+	<string id="reputation_around_bandits">
+		<text>バンディット</text>
+	</string>
+	<string id="reputation_around_ecolog">
+		<text>エコロジスト</text>
+	</string>
+	<string id="reputation_around_killer">
+		<text>傭兵</text>
+	</string>
+	<string id="reputation_around_military">
+		<text>軍</text>
+	</string>
+	<string id="reputation_around_stalkers">
+		<text>ローナー</text>
+	</string>
+	<string id="reputation_around_traders">
+		<text>ゾーンのトレーダー</text>
+	</string>
+	<string id="reputation_in_community">
+		<text>派閥:</text>
+	</string>
+	<string id="personal_goodwill_down">
+		<text>ストーカーからの好感度が下がった。</text>
+	</string>
+	<string id="personal_goodwill_up">
+		<text>ストーカーからの好感度が上がった。</text>
+	</string>
+	<string id="personal_goodwill_trader_up">
+		<text>トレーダーからの好感度が上がった。</text>
+	</string>
+</string_table>

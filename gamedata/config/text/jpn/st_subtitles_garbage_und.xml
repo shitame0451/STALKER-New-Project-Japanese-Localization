@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="st_gar_und_start_alco_dialog_1">
+		<text>ペトロヴィチ うまく考えたな！\nこいつはとんでもなく効くぞ！</text>
+	</string>
+	<string id="st_gar_und_start_alco_dialog_2">
+		<text>当たり前だろ　伊達に化学科を出ちゃいねえ\n俺より上はメンデレーエフぐらいだ！</text>
+	</string>
+	<string id="st_gar_und_start_alco_dialog_3">
+		<text>ペトロヴィチ 天才だな！\nこんな上等な密造酒をよく思いついたもんだ！\n辺り中から量り売りの客が来て 金がどっと入るぞ！\nなあ 秘密を教えてくれよ　アルコールに何を混ぜた？</text>
+	</string>
+	<string id="st_gar_und_start_alco_dialog_4">
+		<text>誰が教えるかよ！企業秘密だ！\n残りを飲んじまえ　次の仕込みもそろそろ蒸留が終わる\nもうじき瓶詰めに行くぞ</text>
+	</string>
+	<string id="st_gar_und_start_alco_dialog_5">
+		<text>そう隠すなよ　今日知り合った仲でもあるまいし…</text>
+	</string>
+	<string id="st_gar_und_start_alco_dialog_6">
+		<text>今日だろうが何だろうが…\nどこで客を見つけてるかなんて 俺は聞かないだろ？\nそういうことだ…あと2分くらいで行くぞ\n空き瓶があったら持ってこい　いいな？</text>
+	</string>
+</string_table>

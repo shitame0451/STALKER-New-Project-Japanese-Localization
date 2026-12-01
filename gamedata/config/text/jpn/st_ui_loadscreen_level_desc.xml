@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="menu_a">
+		<text></text>
+	</string>
+	<string id="st_level_desc_menu_a">
+		<text></text>
+	</string>
+	<string id="st_level_desc_menu_a_egg">
+		<text>Мало кто знает, но за кадром в главном меню стоит полноразмерный макет Хруста с возможностью интерактивного взаимодействия. Каждый желающий, после введения специальной консольной команды, может сбрить ему усы и сфоткаться на память. Ходят слухи, что созданием макета занимался Демосфен. За это он попросил 2 пакета гречки и 45 рублей на карту Альфа-банка.</text>
+	</string>
+	<string id="np02_garbage_und_start">
+		<text>カタコンベ</text>
+	</string>
+	<string id="st_level_desc_np02_garbage_und_start">
+		<text>このカタコンベの存在は、これまで誰にも知られていなかった。\nストーカーも足を踏み入れたことがないようだ。\nそのせいか、地下はすっかりミュータントの巣窟と化している。</text>
+	</string>
+</string_table>

@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="ammo_magazine">
+		<text>弾倉</text>
+	</string>
+	<string id="bad">
+		<text>悪い</text>
+	</string>
+	<string id="Btn_Cancel">
+		<text>キャンセル</text>
+	</string>
+	<string id="btn_fix_caption">
+		<text>修理</text>
+	</string>
+	<string id="Btn_No">
+		<text>いいえ</text>
+	</string>
+	<string id="Btn_OK">
+		<text>OK</text>
+	</string>
+	<string id="Btn_Yes">
+		<text>はい</text>
+	</string>
+	<string id="enemy">
+		<text>敵</text>
+	</string>
+	<string id="excellent">
+		<text>最高</text>
+	</string>
+	<string id="experienced">
+		<text>熟練</text>
+	</string>
+	<string id="friendly">
+		<text>友好</text>
+	</string>
+	<string id="general_complete_task">
+		<text>クエスト完了</text>
+	</string>
+	<string id="general_complete_task_small">
+		<text>クエスト完了</text>
+	</string>
+	<string id="general_fail_task">
+		<text>クエスト失敗</text>
+	</string>
+	<string id="general_fail_task_small">
+		<text>クエスト失敗</text>
+	</string>
+	<string id="general_new_task">
+		<text>新しいクエスト</text>
+	</string>
+	<string id="general_new_task_small">
+		<text>新しいクエスト</text>
+	</string>
+	<string id="general_reserved_task">
+		<text>クエスト中止</text>
+	</string>
+	<string id="general_reserved_task_small">
+		<text>クエスト中止</text>
+	</string>
+	<string id="general_update_task">
+		<text>クエスト更新</text>
+	</string>
+	<string id="general_update_task_small">
+		<text>クエスト更新</text>
+	</string>
+	<string id="good">
+		<text>良い</text>
+	</string>
+	<string id="hud_text_some_minutes_later">
+		<text>数分後</text>
+	</string>
+	<string id="hud_text_some_time_later">
+		<text>しばらくして</text>
+	</string>
+	<string id="indifferent">
+		<text>中立</text>
+	</string>
+	<string id="master">
+		<text>エキスパート</text>
+	</string>
+	<string id="neutral">
+		<text>中立</text>
+	</string>
+	<string id="no_parts_available">
+		<text>修理に使える部品がない。</text>
+	</string>
+	<string id="no_selected_weapons_to_repair">
+		<text>修理するアイテムを選択する。</text>
+	</string>
+	<string id="normal">
+		<text>普通</text>
+	</string>
+	<string id="novice">
+		<text>ルーキー</text>
+	</string>
+	<string id="select_parts">
+		<text>修理に使う部品を選択してください。</text>
+	</string>
+	<string id="st_activate_artefact">
+		<text>アーティファクトを起動</text>
+	</string>
+	<string id="st_anom_det_slot">
+		<text>%c[ui_7]アノマリー検出器%c[default]
+		\n
+		\nこのスロットにアノマリー検出器を装備すると、近くのアノマリーを自動で知らせます。</text>
+	</string>
+	<string id="st_attach_gl_to_rifle">
+		<text>ライフルにグレネードランチャーを取り付ける</text>
+	</string>
+	<string id="st_attach_scope_to_pistol">
+		<text>ピストルに照準器を取り付ける</text>
+	</string>
+	<string id="st_attach_scope_to_rifle">
+		<text>ライフルに照準器を取り付ける</text>
+	</string>
+	<string id="st_attach_silencer_to_pistol">
+		<text>ピストルにサプレッサーを取り付ける</text>
+	</string>
+	<string id="st_attach_silencer_to_rifle">
+		<text>ライフルにサプレッサーを取り付ける</text>
+	</string>
+	<string id="st_base_cost">
+		<text>価格</text>
+	</string>
+	<string id="st_binocular_slot">
+		<text>%c[ui_7]双眼鏡%c[default]
+		\n
+		\nこのスロットに双眼鏡を装備すると、[$$ACTION_WPN_5$$]ですぐに取り出せます。</text>
+	</string>
+	<string id="st_cant_place_in_qslot">
+		<text>このアイテムはスロットに入らない。</text>
+	</string>
+	<string id="st_client_connecting_to">
+		<text>接続中:</text>
+	</string>
+	<string id="st_client_spawning">
+		<text>オブジェクトを生成中</text>
+	</string>
+	<string id="st_client_synchronising">
+		<text>レベルのオブジェクトを準備中</text>
+	</string>
+	<string id="st_condition">
+		<text>状態</text>
+	</string>
+	<string id="st_creating_new_game">
+		<text>新しいシミュレーションを生成中</text>
+	</string>
+	<string id="st_detach_gl">
+		<text>グレネードランチャーを取り外す</text>
+	</string>
+	<string id="st_detach_scope">
+		<text>照準器を取り外す</text>
+	</string>
+	<string id="st_detach_silencer">
+		<text>サプレッサーを取り外す</text>
+	</string>
+	<string id="st_detach_all">
+		<text>アタッチメントをすべて取り外す</text>
+	</string>
+	<string id="st_detector_slot">
+		<text>%c[ui_7]アーティファクト検出器%c[default]
+		\n
+		\nこのスロットにアーティファクト検出器を装備すると、[$$ACTION_SHOW_DETECTOR$$]ですぐに取り出せます。</text>
+	</string>
+	<string id="st_donate">
+		<text>アイテムを渡す</text>
+	</string>
+	<string id="st_dress_outfit">
+		<text>スーツを着る</text>
+	</string>
+	<string id="st_drink">
+		<text>飲む</text>
+	</string>
+	<string id="st_move_amount">
+		<text>移す個数</text>
+	</string>
+	<string id="st_move">
+		<text>移動:</text>
+	</string>
+	<string id="st_drop">
+		<text>捨てる ($$ACTION_DROP$$)</text>
+	</string>
+	<string id="st_drop_all">
+		<text>すべて捨てる</text>
+	</string>
+	<string id="st_eat">
+		<text>食べる</text>
+	</string>
+	<string id="st_extract_battery">
+		<text>電池を取り出す ($$ACTION_WPN_RELOAD$$)</text>
+	</string>
+	<string id="st_inv_art_belt">
+		<text>%c[ui_7]アーティファクト用ポーチ%c[default]
+		\n
+		\n必要な効果のあるアーティファクトを入れてください。アーティファクトの効果が発揮されるのはこのスロットに入れている間だけです。</text>
+	</string>
+	<string id="st_inv_bag">
+		<text>バックパック</text>
+	</string>
+	<string id="st_inventory_belt">
+		<text>%c[ui_7]アイテムベルト%c[default]
+		\n
+		\nメイン武器、サブ武器、ピストルの弾薬とグレネードを装着できます。</text>
+	</string>
+	<string id="st_inv_bleeding_bar">
+		<text>失血</text>
+	</string>
+	<string id="st_inv_health_bar">
+		<text>体力</text>
+	</string>
+	<string id="st_inv_helmet_slot">
+		<text>%c[ui_7]ヘルメット%c[default]
+		\n
+		\n頭を守る装備を装着できます。装備の性能値はスーツの性能値に加算されます。</text>
+	</string>
+	<string id="st_inv_hunger_bar">
+		<text>満腹度</text>
+	</string>
+	<string id="st_inv_mozg_bar">
+		<text>精神状態</text>
+	</string>
+	<string id="st_inv_outfit_slot">
+		<text>%c[ui_7]スーツ%c[default]
+		\n
+		\n用途に合ったスーツや防護服を装備してください。</text>
+	</string>
+	<string id="st_inv_radiation_bar">
+		<text>蓄積した放射線量</text>
+	</string>
+	<string id="st_inv_stamina_bar">
+		<text>疲労</text>
+	</string>
+	<string id="st_inv_thirst_bar">
+		<text>渇き</text>
+	</string>
+	<string id="st_items">
+		<text>アイテム</text>
+	</string>
+	<string id="st_knife_slot">
+		<text>%c[ui_7]近接武器%c[default]
+		\n
+		\nナイフやバール、斧などの近接武器を装備します。取り出すには[$$ACTION_WPN_1$$]を押してください。</text>
+	</string>
+	<string id="st_show_task_descr_wnd">
+		<text>クエスト情報</text>
+	</string>
+	<string id="st_hide_task_descr_wnd">
+		<text>クエスト情報を隠す</text>
+	</string>
+	<string id="st_loading_ai_objects">
+		<text>シミュレーションのオブジェクトを読み込み中</text>
+	</string>
+	<string id="st_loading_alife_simulator">
+		<text>A-Lifeシミュレーションを読み込み中</text>
+	</string>
+	<string id="st_loading_cform">
+		<text>オブジェクトの形状を読み込み中</text>
+	</string>
+	<string id="st_loading_data">
+		<text>シミュレーションを再読み込み中</text>
+	</string>
+	<string id="st_loading_details">
+		<text>細部のオブジェクトを読み込み中</text>
+	</string>
+	<string id="st_loading_geometry">
+		<text>ジオメトリを読み込み中</text>
+	</string>
+	<string id="st_loading_hud">
+		<text>ゲームUIを読み込み中</text>
+	</string>
+	<string id="st_loading_saved_game">
+		<text>ゲームをロード中</text>
+	</string>
+	<string id="st_loading_sectors_portals">
+		<text>セクターとポータルを読み込み中</text>
+	</string>
+	<string id="st_loading_shaders">
+		<text>シェーダーを読み込み中</text>
+	</string>
+	<string id="st_loading_spatial_db">
+		<text>空間データベースを読み込み中</text>
+	</string>
+	<string id="st_loading_textures">
+		<text>テクスチャを読み込み中</text>
+	</string>
+	<string id="st_loading_valumetric_fog">
+		<text>ボリュームスモークを読み込み中</text>
+	</string>
+	<string id="st_low_battery">
+		<text>装置の電池が切れている。</text>
+	</string>
+	<string id="st_move_on_belt">
+		<text>ベルトに装着する</text>
+	</string>
+	<string id="st_move_to_artefact_belt">
+		<text>コンテナに入れる</text>
+	</string>
+	<string id="st_move_to_bag">
+		<text>バックパックにしまう</text>
+	</string>
+	<string id="st_move_to_slot">
+		<text>スロットに移す</text>
+	</string>
+	<string id="st_no_active_task">
+		<text>進行中のクエストはない。</text>
+	</string>
+	<string id="st_no_trade_tip_1">
+		<text>トレーダーはこの種のアイテムを扱っていません。</text>
+	</string>
+	<string id="st_no_trade_tip_2">
+		<text>状態が悪すぎるため売却できません。</text>
+	</string>
+	<string id="st_no_trade_tip_3">
+		<text>トレーダーには重すぎるアイテムです。</text>
+	</string>
+	<string id="st_no_repair_tip_1">
+		<text>技師はこのアイテムの修理のみ行えます。</text>
+	</string>
+	<string id="st_no_repair_tip_2">
+		<text>技師はこの種のアイテムを扱っていません。</text>
+	</string>
+	<string id="st_no_repair_tip_3">
+		<text>状態が悪すぎるため修理できません。</text>
+	</string>
+	<string id="st_no_repair_tip_4">
+		<text>お金が足りません。</text>
+	</string>
+	<string id="st_no_move_allowed_1">
+		<text>個人用PDAは手放せない。</text>
+	</string>
+	<string id="st_no_move_allowed_2">
+		<text>クエストアイテムは手放せない。</text>
+	</string>
+	<string id="st_no_weapon">
+		<text>対応する武器がない。</text>
+	</string>
+	<string id="st_not_enough_money">
+		<text>お金が足りない。</text>
+	</string>
+	<string id="st_not_enough_money_npc">
+		<text>ストーカーの所持金が足りない。</text>
+	</string>
+	<string id="st_opening_stream">
+		<text>ストリーム開始中</text>
+	</string>
+	<string id="st_pistol_slot">
+		<text>%c[ui_7]ピストル%c[default]
+		\n
+		\nどのピストルでも装備できます。すぐに取り出すには[$$ACTION_WPN_2$$]を押してください。</text>
+	</string>
+	<string id="st_pnv_slot">
+		<text>%c[ui_7]暗視装置%c[default]
+		\n
+		\nこのスロットに暗視装置を装備すると、[$$ACTION_NIGHT_VISION$$]でオンにできます。</text>
+	</string>
+	<string id="st_prefetching_objects">
+		<text>オブジェクトをキャッシュ中</text>
+	</string>
+	<string id="st_press_any_key">
+		<text>いずれかのキーを押してください</text>
+	</string>
+	<string id="st_qs_hot_key_indicator_1">
+		<text>$$ACTION_quick_use_1$$</text>
+	</string>
+	<string id="st_qs_hot_key_indicator_2">
+		<text>$$ACTION_quick_use_2$$</text>
+	</string>
+	<string id="st_qs_hot_key_indicator_3">
+		<text>$$ACTION_quick_use_3$$</text>
+	</string>
+	<string id="st_qs_hot_key_indicator_4">
+		<text>$$ACTION_quick_use_4$$</text>
+	</string>
+	<string id="st_quick_use_slots">
+		<text>%c[ui_7]ポケット%c[default]
+		\n
+		\nよく使うアイテムを入れてください。対応するキーを押すとそのアイテムを使えます。</text>
+	</string>
+	<string id="st_repair_weapon">
+		<text>修理する</text>
+	</string>
+	<string id="st_rifles_slot">
+		<text>%c[ui_7]メイン武器%c[default]
+		\n
+		\nメイン武器を装備します。ほかの武器の性能はこのスロットの武器と比較されます。すぐに取り出すには[$$ACTION_WPN_3$$]を押してください。</text>
+	</string>
+	<string id="st_rifles_slot_2">
+		<text>%c[ui_7]サブ武器%c[default]
+		\n
+		\n特定の場面で使う予備の武器を装備します。すぐに取り出すには[$$ACTION_WPN_3b$$]を押してください。</text>
+	</string>
+	<string id="st_sell_item">
+		<text>アイテムを売る</text>
+	</string>
+	<string id="st_server_connecting">
+		<text>サーバー: 接続中</text>
+	</string>
+	<string id="st_server_starting">
+		<text>開始</text>
+	</string>
+	<string id="st_to_quick_slot_1">
+		<text>ベルトアイテム1に設定 [$$ACTION_quick_use_1$$]</text>
+	</string>
+	<string id="st_to_quick_slot_2">
+		<text>ベルトアイテム2に設定 [$$ACTION_quick_use_2$$]</text>
+	</string>
+	<string id="st_to_quick_slot_3">
+		<text>ベルトアイテム3に設定 [$$ACTION_quick_use_3$$]</text>
+	</string>
+	<string id="st_to_quick_slot_4">
+		<text>ベルトアイテム4に設定 [$$ACTION_quick_use_4$$]</text>
+	</string>
+	<string id="st_tourch_slot">
+		<text>%c[ui_7]ヘッドランプ%c[default]
+		\n
+		\nこのスロットにヘッドランプを装備すると、[$$ACTION_TORCH$$]でオンにできます。</text>
+	</string>
+	<string id="st_tx_loading_sync">
+		<text>スレッドを同期中</text>
+	</string>
+	<string id="st_ui_inv_tab_1_all">
+		<text>すべて表示</text>
+	</string>
+	<string id="st_ui_inv_tab_2_weapons">
+		<text>武器</text>
+	</string>
+	<string id="st_ui_inv_tab_3_outfit">
+		<text>スーツとヘルメット</text>
+	</string>
+	<string id="st_ui_inv_tab_4_ammo">
+		<text>弾薬</text>
+	</string>
+	<string id="st_ui_inv_tab_5_2_food">
+		<text>食べ物と飲み物</text>
+	</string>
+	<string id="st_ui_inv_tab_5_medicine">
+		<text>薬品</text>
+	</string>
+	<string id="st_ui_inv_tab_6_devices">
+		<text>装置</text>
+	</string>
+	<string id="st_ui_inv_tab_7_artefacts">
+		<text>アーティファクト</text>
+	</string>
+	<string id="st_ui_inv_tab_8_monster_parts">
+		<text>ミュータントの部位</text>
+	</string>
+	<string id="st_ui_inv_tab_9_misc">
+		<text>その他</text>
+	</string>
+	<string id="st_undress_outfit">
+		<text>スーツを脱ぐ</text>
+	</string>
+	<string id="st_unload_and_drop">
+		<text>弾抜きして捨てる</text>
+	</string>
+	<string id="st_unload_magazine">
+		<text>弾抜きする ($$ACTION_WPN_RELOAD$$)</text>
+	</string>
+	<string id="st_use">
+		<text>使う</text>
+	</string>
+	<string id="st_play">
+		<text>記録を再生する</text>
+	</string>
+	<string id="st_pda_use">
+		<text>情報をダウンロードする</text>
+	</string>
+	<string id="st_weight">
+		<text>重量</text>
+	</string>
+	<string id="terrible">
+		<text>最悪</text>
+	</string>
+	<string id="ui_bt_buy_upg_hint">
+		<text>クリックしてアップグレードを購入</text>
+	</string>
+	<string id="ui_bt_repair_hint">
+		<text>クリックしてアイテムを修理</text>
+	</string>
+	<string id="ui_inv_accuracy">
+		<text>精度</text>
+	</string>
+	<string id="ui_inv_bag">
+		<text>バックパック</text>
+	</string>
+	<string id="ui_inv_belt">
+		<text>ベルト</text>
+	</string>
+	<string id="ui_inv_cancel">
+		<text>キャンセル</text>
+	</string>
+	<string id="ui_inv_clear">
+		<text>クリア</text>
+	</string>
+	<string id="ui_inv_damage">
+		<text>ダメージ</text>
+	</string>
+	<string id="ui_inv_description">
+		<text>説明</text>
+	</string>
+	<string id="ui_inv_dist">
+		<text>攻撃距離</text>
+	</string>
+	<string id="ui_inv_drop">
+		<text>手放す</text>
+	</string>
+	<string id="ui_inv_equipment">
+		<text>装備</text>
+	</string>
+	<string id="ui_inv_exit">
+		<text>閉じる</text>
+	</string>
+	<string id="ui_inv_stats">
+		<text>効果</text>
+	</string>
+	<string id="ui_inv_stats_hint">
+		<text>キャラクターのその他の性能を表示</text>
+	</string>
+	<string id="ui_compare_item">
+		<text>アイテムを比較</text>
+	</string>
+	<string id="ui_inv_handling">
+		<text>取り回し</text>
+	</string>
+	<string id="ui_inv_kandel">
+		<text>明るさ</text>
+	</string>
+	<string id="ui_inv_money">
+		<text>所持金</text>
+	</string>
+	<string id="ui_inv_ok">
+		<text>OK</text>
+	</string>
+	<string id="ui_inv_range">
+		<text>射程</text>
+	</string>
+	<string id="ui_inv_repair">
+		<text>修理する</text>
+	</string>
+	<string id="ui_repair_kit_name">
+		<text>Ремонтный набор</text>
+	</string>
+	<string id="ui_repair_kit_nm">
+		<text>武器の修理</text>
+	</string>
+	<string id="ui_repair_kit_sure">
+		<text>選択した武器を分解するか？</text>
+	</string>
+	<string id="ui_st_buy_items">
+		<text>価格:</text>
+	</string>
+	<string id="ui_st_community">
+		<text>派閥</text>
+	</string>
+	<string id="ui_st_currency">
+		<text>RU</text>
+	</string>
+	<string id="ui_st_leave">
+		<text>立ち去る</text>
+	</string>
+	<string id="ui_st_name">
+		<text>名前</text>
+	</string>
+	<string id="ui_st_opponent_items">
+		<text>価格:</text>
+	</string>
+	<string id="ui_st_params">
+		<text>性能</text>
+	</string>
+	<string id="ui_st_price">
+		<text>価格</text>
+	</string>
+	<string id="ui_st_rank">
+		<text>ランク</text>
+	</string>
+	<string id="ui_st_relation">
+		<text>関係</text>
+	</string>
+	<string id="ui_st_repair_new">
+		<text>修理</text>
+	</string>
+	<string id="ui_st_repair_upgr">
+		<text>アップグレード</text>
+	</string>
+	<string id="ui_st_reputation">
+		<text>評判</text>
+	</string>
+	<string id="ui_st_take_all">
+		<text>すべて取る</text>
+	</string>
+	<string id="ui_st_time_remains">
+		<text>残り</text>
+	</string>
+	<string id="ui_st_trade">
+		<text>取引する</text>
+	</string>
+	<string id="ui_st_trade_2">
+		<text>取引</text>
+	</string>
+	<string id="ui_st_trade_buy">
+		<text>買う</text>
+	</string>
+	<string id="ui_st_trade_sell">
+		<text>売る</text>
+	</string>
+	<string id="ui_st_weight">
+		<text>重量:</text>
+	</string>
+	<string id="ui_st_your_items">
+		<text>マークド・ワンの所持品</text>
+	</string>
+	<string id="ui_take_all_hint">
+		<text>(Shift)を押すとすべて取ります</text>
+	</string>
+	<string id="ui_up_buy_upgrade_yes_not">
+		<text>%d RUを支払ってこのアップグレードを購入するか？</text>
+	</string>
+	<string id="ui_up_caption">
+		<text>修理</text>
+	</string>
+	<string id="ui_up_fix_yes_not">
+		<text>%d RUを支払ってこのアイテムを修理するか？</text>
+	</string>
+	<string id="ui_up_not_enough_money_cost">
+		<text>アップグレードの購入に%d RU足りない。</text>
+	</string>
+	<string id="ui_up_repair_not_needed">
+		<text>修理不要</text>
+	</string>
+	<string id="ui_up_repair_price">
+		<text>修理費:</text>
+	</string>
+	<string id="ui_we_exit">
+		<text>閉じる (F1で開閉)</text>
+	</string>
+	<string id="ui_we_load_default_params">
+		<text>既定値を読み込む</text>
+	</string>
+	<string id="ui_we_load_user_params">
+		<text>一時設定を読み込む</text>
+	</string>
+	<string id="ui_we_print_to_log">
+		<text>ログに保存する</text>
+	</string>
+	<string id="ui_we_save_user_params">
+		<text>一時保存する</text>
+	</string>
+	<string id="ui_we_title">
+		<text>天候エディター</text>
+	</string>
+	<string id="ui_infinity_symbol">
+		<text>†</text>
+	</string>
+	<string id="very_bad">
+		<text>非常に悪い</text>
+	</string>
+	<string id="very_good">
+		<text>非常に良い</text>
+	</string>
+	<string id="veteran">
+		<text>ベテラン</text>
+	</string>
+	<string id="st_blocked_slot">
+		<text>%c[dlg_end]スロット使用不可%c[default]
+		\n
+		\n今のスーツでは追加スロットを利用できない。解放するには技師にスーツをアップグレードしてもらう。</text>
+	</string>
+	<string id="st_pda_slot">
+		<text>%c[ui_7]PDA%c[default]
+		\n
+		\n個人用PDAのスロットです。失くすとクエストの確認やマップの閲覧ができなくなります。</text>
+	</string>
+	<string id="st_no_pda_or_not_in_slot">
+		<text>端末がない。</text>
+	</string>
+	<string id="st_pda">
+		<text>PDA</text>
+	</string>
+	<string id="st_ui_health_static">
+		<text>%c[ui_7]体力%c[default]
+		\n
+		\nプレイヤーの基本的な状態を示します。体力がゼロになると死亡し、ゲームが終了します。回復キットを使うか、医師に診てもらえば体力を回復できます。</text>
+	</string>
+	<string id="st_ui_stamina_state">
+		<text>%c[ui_7]スタミナ%c[default]
+		\n
+		\nスタミナが多いほど、疲れずに走ったり障害物を乗り越えたりできます。スタミナが尽きかけると息が上がるので、休むかエナジードリンクを飲んでください。</text>
+	</string>
+	<string id="st_ui_psyhealth_static">
+		<text>%c[ui_7]精神状態%c[default]
+		\n
+		\nゾーンでは、プサイ塔の周辺やプサイ能力を持つミュータントなどの影響で精神状態が悪化します。悪化すると移動や照準射撃が難しくなります。元に戻すには休むか、薬を使ってください。</text>
+	</string>
+	<string id="st_ui_main_sensor">
+		<text>%c[ui_7]放射線量%c[default]
+		\n
+		\n放射線測定器は常に携帯しています。針は周囲の放射線量、赤いバーは体内に蓄積した放射線量を示します。蓄積量を減らすには薬を使うか、医師に診てもらってください。</text>
+	</string>
+	<string id="st_ui_bleeding_sensor">
+		<text>%c[ui_7]出血%c[default]
+		\n
+		\nどんな傷でも出血を放置すると命を落とします。インジケーターは現在の出血の程度を示します。止血するには包帯を使ってください。</text>
+	</string>
+	<string id="st_ui_satiety_sensor">
+		<text>%c[ui_7]満腹度%c[default]
+		\n
+		\n満腹度がスタミナの回復速度を左右します。走ったあとに早く回復できるよう、空腹を避けてください。</text>
+	</string>
+	<string id="st_ui_thirst_sensor">
+		<text>%c[ui_7]渇き%c[default]
+		\n
+		\n喉の渇きは、走ったりジャンプしたりするときのスタミナ消費に影響します。持久力を保つには水を飲んでください。</text>
+	</string>
+	<string id="regular">
+		<text>熟練</text>
+	</string>
+	<string id="hud_text_otashiv_in_20_min">
+		<text>20分後、オタシフにて…</text>
+	</string>
+	<string id="hud_text_otashiv_morning">
+		<text>狩りのあとの朝…</text>
+	</string>
+	<string id="hud_text_in_sanatorij">
+		<text>翌日、サナトリウムの近くで…</text>
+	</string>
+	<string id="hud_text_otashiv_evening">
+		<text>その日の夕方、オタシフにて…</text>
+	</string>
+	<string id="hud_text_near_elevator">
+		<text>30分後、穀物倉庫の近くで…</text>
+	</string>
+	<string id="rep_terrible">
+		<text>最悪</text>
+	</string>
+	<string id="rep_very_bad">
+		<text>非常に悪い</text>
+	</string>
+	<string id="rep_bad">
+		<text>悪い</text>
+	</string>
+	<string id="rep_neutral">
+		<text>中立</text>
+	</string>
+	<string id="rep_good">
+		<text>良い</text>
+	</string>
+	<string id="rep_very_good">
+		<text>非常に良い</text>
+	</string>
+	<string id="rep_excellent">
+		<text>最高</text>
+	</string>
+	<string id="ui_sleep_dialog">
+		<text>何時まで眠るか選択してください</text>
+	</string>
+	<string id="hud_text_chapter_1">
+		<text>第1章: 声</text>
+	</string>
+	<string id="hud_text_chapter_2">
+		<text>第2章: 槌と金床</text>
+	</string>
+	<string id="st_best_enemy">
+		<text>最大の敵</text>
+	</string>
+	<string id="ui_repair_button_hint">
+		<text>選択した武器を修理する</text>
+	</string>
+</string_table>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="diary_gar_story_1_name">
+		<text>ここはどこだ？</text>
+	</string>
+	<string id="diary_start_story_name">
+		<text>Начало</text>
+	</string>
+	<string id="st_lscreen_story_gar_playthrough_info_1">
+		<text>ここはどこだ？ちっ、頭が割れそうだ…どうやってここに来たんだ？みんなはどこだ？フラム、アルチスト、スホイは？頭をひどく打ったみたいだ…ここから地上に出ないと。何だここは、どこかの地下室か？クソッ、ライフルまでなくしてる！まあいい、これよりひどい目にも遭ってきた。近くにストーカーのキャンプがあるといいんだが…</text>
+	</string>
+	<string id="st_lscreen_story_gar_playthrough_info_1_title">
+		<text>Пролог</text>
+	</string>
+	<string id="st_lscreen_story_part1_start">
+		<text>またもや4人のストーカーが、ゾーンの中心部を目指して旅立った。\nその先には山ほどのアーティファクトと願望機が待っていると信じていた。\nだが、現実はまるで違った。突如襲ってきた光熱放射から身を隠す間もなく、\n凄まじいアノマリーのエネルギーに呑み込まれた…それでも、彼らは生き延びた。\n\n俺の名はスパルタク。そのうちの一人だ。これは、その後の俺たちの物語だ。\n</text>
+	</string>
+	<string id="st_lscreen_story_part1_start_title">
+		<text>プロローグ</text>
+	</string>
+</string_table>

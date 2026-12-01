@@ -1,0 +1,28 @@
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor / IDE / temporary files
+*.bak
+*.tmp
+*.temp
+*.orig
+*.swp
+*~
+.vscode/
+.idea/
+
+# Archives & build outputs
+*.zip
+*.7z
+*.rar
+*.xdb*
+
+# Game runtime / log / user data
+*.log
+appdata/
+logs/
+savedgames/
+user.ltx

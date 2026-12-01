@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="st_gar_kocherga_meet_bye_1">
+		<text>じゃあな！</text>
+	</string>
+	<string id="st_gar_kocherga_meet_bye_2">
+		<text>じゃあ 気をつけてな！</text>
+	</string>
+	<string id="st_gar_kocherga_meet_bye_3">
+		<text>うまくやれよ！</text>
+	</string>
+	<string id="st_gar_kocherga_meet_first">
+		<text>おい！そこでゴソゴソやってるのは誰だ？</text>
+	</string>
+	<string id="st_gar_kocherga_meet_hello_1">
+		<text>よう！何の用だ？</text>
+	</string>
+	<string id="st_gar_kocherga_meet_hello_2">
+		<text>ああ またお前か？</text>
+	</string>
+	<string id="st_gar_kocherga_meet_hello_3">
+		<text>どうだ ストーカー？</text>
+	</string>
+	<string id="st_gar_kocherga_meet_scared">
+		<text>クソッ！お前 誰だ！？</text>
+	</string>
+	<string id="st_gar_kocherga_racia_a">
+		<text>みんな 地下から客だ\n普通のストーカーに見える　道に迷ったらしい</text>
+	</string>
+	<string id="st_gar_kocherga_racia_b">
+		<text>地下から？上がらせろ　会ってみるか</text>
+	</string>
+	<string id="st_gar_spartak_start_game">
+		<text>クソッ…ここはどこだ？\nフラム アルチスト いるか？</text>
+	</string>
+	<string id="st_gar_spartak_what_is_this_place">
+		<text>クソッ 何なんだ ここは？</text>
+	</string>
+	<string id="st_gar_start_und_spartak_ventils_complete">
+		<text>これでよさそうだ</text>
+	</string>
+	<string id="st_gar_start_und_spartak_ventils_fail">
+		<text>クソッ</text>
+	</string>
+
+</string_table>

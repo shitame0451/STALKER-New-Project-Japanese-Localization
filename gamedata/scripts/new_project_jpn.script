@@ -1,0 +1,129 @@
+local applied = false
+local patched_string_upper = false
+local patched_post_spam = false
+local patched_db_add_actor = false
+local patched_wpn_params = false
+
+local function patch_ts_utils()
+    if patched_string_upper then
+        return
+    end
+    if ts_utils and type(ts_utils.string_upper) == "function" then
+        patched_string_upper = true
+        local orig_string_upper = ts_utils.string_upper
+        ts_utils.string_upper = function(s)
+            if type(s) ~= "string" then
+                return s
+            end
+            if get_console():get_string("language") == "jpn" then
+                return (string.gsub(s, "[a-z]", string.upper))
+            end
+            return orig_string_upper(s)
+        end
+    end
+end
+
+local function patch_news_manager()
+    if patched_post_spam then
+        return
+    end
+    if news_manager and type(news_manager.post_spam) == "function" then
+        patched_post_spam = true
+        local orig_post_spam = news_manager.post_spam
+        news_manager.post_spam = function(news_caption, news_text, texture, delay, showtime, news_type, sound, ...)
+            if sound == "pda_money" and type(news_text) == "string" and get_console():get_string("language") == "jpn" then
+                news_text = string.gsub(news_text, " \149 %%c%[dlg_", " \226\128\162 %%c[dlg_", 1)
+                if string.find(news_text, "%%c%[default%] \240\243\225%.$") then
+                    local currency = game.translate_string("ui_st_currency")
+                    if type(currency) == "string" and currency ~= "" then
+                        news_text = string.gsub(news_text, "%%c%[default%] \240\243\225%.$", function()
+                            return "%c[default] " .. currency
+                        end, 1)
+                    end
+                end
+            end
+            return orig_post_spam(news_caption, news_text, texture, delay, showtime, news_type, sound, ...)
+        end
+    end
+end
+
+local function sanitize_jpn_tooltip(text)
+    text = string.gsub(text, "^\149 ", "\226\128\162 ")
+    text = string.gsub(text, "\\n\149 ", "\\n\226\128\162 ")
+    text = string.gsub(text, "\n\149 ", "\n\226\128\162 ")
+    text = string.gsub(text, "%%c%[[^%]]+%]", "")
+    return text
+end
+
+local function patch_ui_wpn_params()
+    if patched_wpn_params or not clsid then
+        return
+    end
+    if ui_wpn_params and type(ui_wpn_params.GetDescription) == "function" then
+        patched_wpn_params = true
+        local orig_get_description = ui_wpn_params.GetDescription
+        ui_wpn_params.GetDescription = function(...)
+            local res = orig_get_description(...)
+            if type(res) == "string" and get_console():get_string("language") == "jpn" then
+                res = sanitize_jpn_tooltip(res)
+            end
+            return res
+        end
+        if type(ui_wpn_params.getUpgradedProperties) == "function" then
+            local orig_get_upgraded_properties = ui_wpn_params.getUpgradedProperties
+            ui_wpn_params.getUpgradedProperties = function(...)
+                local res = orig_get_upgraded_properties(...)
+                if type(res) == "table" and get_console():get_string("language") == "jpn" then
+                    for k, v in pairs(res) do
+                        if type(v) == "string" then
+                            res[k] = sanitize_jpn_tooltip(v)
+                        end
+                    end
+                end
+                return res
+            end
+        end
+    end
+end
+
+local function patch_db_add_actor()
+    if patched_db_add_actor then
+        return
+    end
+    if db and type(db.add_actor) == "function" then
+        patched_db_add_actor = true
+        local orig_add_actor = db.add_actor
+        db.add_actor = function(...)
+            local res = orig_add_actor(...)
+            patch_ui_wpn_params()
+            return res
+        end
+    end
+end
+
+function register()
+    patch_ts_utils()
+    patch_news_manager()
+    patch_db_add_actor()
+    patch_ui_wpn_params()
+
+    local menu = ui_main_menu_v2.main_menu_start
+    local init_controls = menu.InitControls
+
+    menu.InitControls = function(self)
+        if not applied then
+            applied = true
+            local console = get_console()
+            if console:get_string("language") ~= "jpn" then
+                console:execute("language jpn")
+            end
+        end
+
+        patch_ts_utils()
+        patch_news_manager()
+        patch_db_add_actor()
+        patch_ui_wpn_params()
+
+        return init_controls(self)
+    end
+end

@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="st_big_son_3">
+		<text>Дмитрий Ермолаев</text>
+	</string>
+	<string id="st_big_son_3_nick">
+		<text>– Fenix1397 –</text>
+	</string>
+	<string id="st_big_son_3_text">
+		<text>武器のアニメーション・調整 
+\nカメラとNPCのアニメーション</text>
+	</string>
+	<string id="st_big_son_4">
+		<text>Константин Тарасов</text>
+	</string>
+	<string id="st_big_son_4_nick">
+		<text>– Hrust –</text>
+	</string>
+	<string id="st_big_son_4_text">
+		<text>インターフェースのプログラミング
+\nゲームエンジンの修正</text>
+	</string>
+	<string id="st_big_son_5">
+		<text>Жора Цементов</text>
+	</string>
+	<string id="st_big_son_5_nick">
+		<text>– Zhc –</text>
+	</string>
+	<string id="st_big_son_5_text">
+		<text>天候のデザイン・調整
+\nグラフィックデザイン</text>
+	</string>
+	<string id="st_credits_bye">
+		<text>ゾーンでまた会いましょう、ストーカー！</text>
+	</string>
+	<string id="st_credits_copyright_1">
+		<text>権利者の皆さまへ</text>
+	</string>
+	<string id="st_credits_copyright_2">
+		<text>S.T.A.L.K.E.R. New Projectは、GSC Game Worldが制作したS.T.A.L.K.E.R.シリーズ三部作をもとにした、独立型の非公式・非営利アドオンです。</text>
+	</string>
+	<string id="st_credits_copyright_3">
+		<text>本プロジェクトは、GSC Game Worldが開発した公式三部作とX-Rayエンジンの素材をもとに制作しています。また、オンラインマーケットプレイスで購入した素材や、一般に公開されている素材を多数使用しています。</text>
+	</string>
+	<string id="st_credits_copyright_4">
+		<text>ご自身の素材が不正に使用されていると思われる場合は、ご連絡ください。権利を証明する書類や写真をご提示いただければ、該当する素材をプロジェクトから削除します。</text>
+	</string>
+	<string id="st_credits_copyright_5">
+		<text>第三者がS.T.A.L.K.E.R. New Projectの名称や画像を商用目的で使用することは違法です。</text>
+	</string>
+	<string id="st_credits_demo_1">
+		<text>デモ版をクリアしました\n
+S.T.A.L.K.E.R. New Project</text>
+	</string>
+	<string id="st_credits_demo_2">
+		<text>本作に関心をお寄せいただき、ありがとうございます！\n
+最新情報はVKとBoostyの公式ページでご確認ください。</text>
+	</string>
+	<string id="st_credits_dev_1">
+		<text>開発者の皆さまへ</text>
+	</string>
+	<string id="st_credits_dev_10">
+		<text>8. アンビエント音楽の作曲スキル</text>
+	</string>
+	<string id="st_credits_dev_11">
+		<text>9. ゲーム、映画、舞台の脚本執筆経験</text>
+	</string>
+	<string id="st_credits_dev_12">
+		<text>10. オープンで誠実な姿勢、学ぶ意欲、依頼された作業を遂行する意思</text>
+	</string>
+	<string id="st_credits_dev_13">
+		<text>11. 声優志望の場合は25～40歳の男性で、発声や滑舌が良く、指示に沿って台本を読み、高品質な音声を収録できる方</text>
+	</string>
+	<string id="st_credits_dev_2a">
+		<text>新しい開発メンバーを随時募集しています。ゲーム制作やS.T.A.L.K.E.R.向けのMod制作経験をお持ちで、本プロジェクトに参加・協力したい方は、公式チャンネルを通じてご連絡ください。</text>
+	</string>
+	<string id="st_credits_dev_2b">
+		<text>以下のスキルを歓迎します:</text>
+	</string>
+	<string id="st_credits_dev_3">
+		<text>1. C++またはLuaの基礎知識</text>
+	</string>
+	<string id="st_credits_dev_4">
+		<text>2. SDK Level Editorの使用経験</text>
+	</string>
+	<string id="st_credits_dev_5">
+		<text>3. ローポリゴンのモデリングとアニメーションのスキル</text>
+	</string>
+	<string id="st_credits_dev_6">
+		<text>4. イラストの制作経験</text>
+	</string>
+	<string id="st_credits_dev_7">
+		<text>5. ゲームプレイの実装に関する新しいアイデア</text>
+	</string>
+	<string id="st_credits_dev_8">
+		<text>6. 美的感覚、構図づくりと背景の作り込みのスキル</text>
+	</string>
+	<string id="st_credits_dev_9">
+		<text>7. 音声編集のスキル</text>
+	</string>
+	<string id="st_credits_donaters_list_names_1">
+		<text>%c[ui_7]RuBriker\n%c[default]
+%c[ui_7]Пахом Хлебников \n%c[default]\n
+%c[ui_7]Collector\n%c[default]\n
+%c[ui_7]Алекс Таругов\n%c[default]
+%c[ui_7]Даниил Дюбенков\n%c[default]
+%c[ui_7]Once13One\n%c[default]
+%c[ui_7]Артём Амельченко\n%c[default]
+%c[ui_7]VLR\n%c[default]
+%c[ui_7]AuroraWE\n%c[default]\n
+%c[ui_7]Иван Иванов\n%c[default]\n\n
+%c[ui_7]Александр «Куница»\n%c[default]
+%c[ui_7]NilayShimo\n%c[default]
+Андрей Максимов\n
+Michael Ua'Neill\n
+Герасимус Горный\n
+Никита Никитич\n
+Dance Maniac\n
+Cheeki Breaker\n
+Владимир Михайлов\n
+Антон\n</text>
+	</string>
+	<string id="st_credits_donaters_list_names_2">
+		<text>Даниил Дорошенко\n
+%c[default]EndForziht\n
+Максим Булатецкий\n
+Игорь Проскуров\n
+Никита Шиков\n
+Владимир Александрович\n
+Sukalo\n
+Владислав Попов\n
+Сергей Гесс\n
+attache163\n
+Vatrushkin\n
+Роман Шилов\n
+Evil Hedgehog\n
+Daniel Aluev\n
+tranzisttor\n
+Александр Шуринский\n
+Denmin\n
+SATANCURIE\n
+Вячеслав\n
+Denis\n</text>
+	</string>
+	<string id="st_credits_donaters_list_names_3">
+		<text>Odnakko's\n
+Руслан Астратов\n
+Алексей Крутяков\n
+Life Art\n
+Денис\n
+Николай Мягких\n
+Виктор Краснов\n
+Антон Щербаков\n
+AleksStalker\n
+Russian Red Skins\n
+Karl\n
+Чернышев Денис\n
+Феликс Фольгер\n
+Владислав Буров\n
+Дмитрий Терлецкий\n
+se0g1n\n
+Андрей Койнов\n
+Степан\n
+машка калабашка\n
+Виталий\n</text>
+	</string>
+	<string id="st_credits_donaters_list_names_4">
+		<text>Андрей Лавров\n
+Александр Агидов\n
+Narrator Derden\n
+Александр Степанов\n
+Алексей Криптаныч\n
+Константин Куросава\n
+Роман Крылов\n
+Роман Князев\n
+Дмитрий Хадеев\n
+Николай Мягких\n
+Влад Порва\n
+Данила Гуляев\n
+Дмитрий Фоломеев\n
+Сергей Ляховец\n
+Ратмир Дорофеев\n
+Рустам Ахметшин\n
+Дмитрий Лукьянов\n
+Евгений Шабалин\n
+Олег Самородов\n
+Даня Рей\n</text>
+	</string>
+	<string id="st_credits_donaters_list_names_5">
+		<text>Серёга Ликвидатор\n
+Влад Новиков\n
+Orion\n
+Альберт Имаков\n
+Дмитрий Куртенок\n
+Юра Буторин
+Dreamer\n
+Rigi\n
+Викиенот\n
+Руслан Ремезок
+Алексей Колесников\n
+Руслан Ремезок\n
+Саша Фахрисламов\n
+Влад Новиков\n
+Аноним Ю\n
+Николай Вуйчик\n
+Daniel Aluev</text>
+	</string>
+	<string id="st_credits_donaters_text">
+		<text>また、ご支援くださったVK DonutとBoostyの\n
+すべての購読者の皆さまに、心より感謝申し上げます！</text>
+	</string>
+	<string id="st_credits_donaters_title">
+		<text>謝辞</text>
+	</string>
+	<string id="st_credits_helpers_list_1">
+		<text>SkyLoader\n
+XottabDUTY\n
+Denis Malakhov\n
+Famisheddd\n
+Ilya Rerik\n
+Faust\n
+Болотный доктор\n
+SkiF</text>
+	</string>
+	<string id="st_credits_helpers_list_2">
+		<text>ValeroK\n
+vij1924\n
+Wolfskopf\n
+ARTLantist\n
+Lan_x8lls\n
+denmin10\n
+sperisimo\n
+Юрий Идрисов</text>
+	</string>
+	<string id="st_credits_helpers_list_3">
+		<text>NOrkein\n
+Overfirst\n
+Selden\n
+MFB\n
+Наполнитель KyZя\n
+dmr11228\n
+armor</text>
+	</string>
+	<string id="st_credits_news_1">
+		<text>プロジェクトの最新情報</text>
+	</string>
+	<string id="st_credits_news_2">
+		<text>S.T.A.L.K.E.R. New Projectは現在、鋭意開発中です。開発状況は定期的にお知らせし、プレイヤーの皆さまからの質問にもお答えしています。</text>
+	</string>
+	<string id="st_credits_news_3">
+		<text>現在、当チームが一般公開している作品は以下のとおりです。</text>
+	</string>
+	<string id="st_credits_news_3_list_of_released_projects_1">
+		<text>S.T.A.L.K.E.R. New Project Benchmark (2021)</text>
+	</string>
+	<string id="st_credits_news_3_list_of_released_projects_2">
+		<text>S.T.A.L.K.E.R. New Project Demo (2024)</text>
+	</string>
+	<string id="st_credits_news_4">
+		<text>開発は引き続き進行中で、現在はゲームの第1部を制作しています。</text>
+	</string>
+	<string id="st_credits_news_5">
+		<text>最新情報はVK、AP-PRO、Boosty、YouTube、Discordをフォローしてご確認ください。ゲームの最新スクリーンショットやロケーション紹介をご覧いただけるほか、開発者との交流など、さまざまなコンテンツをお届けしています。</text>
+	</string>
+	<string id="st_credits_news_6">
+		<text>各サイトへのリンクは下記にあります！</text>
+	</string>
+	<string id="st_credits_papa_1">
+		<text>Рафаэль Искаков</text>
+	</string>
+	<string id="st_credits_papa_1_nick">
+		<text>– Rafa –</text>
+	</string>
+	<string id="st_credits_papa_1_text">
+		<text>ゲームエンジンとSDKのプログラミング
+\nゲームプレイの調整
+\nプログラムの不具合修正</text>
+	</string>
+	<string id="st_credits_papa_2">
+		<text>Александр Лямин</text>
+	</string>
+	<string id="st_credits_papa_2_nick">
+		<text>– Alexl –</text>
+	</string>
+	<string id="st_credits_papa_2_text">
+		<text>ゲーム内のレベル制作
+\nゲームロジックのプログラミング
+\nゲーム内音楽の作曲
+\nクエストの実装</text>
+	</string>
+	<string id="st_credits_papa_3">
+		<text>Роман Данковцев</text>
+	</string>
+	<string id="st_credits_papa_3_nick">
+		<text>– Usman_Shinobi –</text>
+	</string>
+	<string id="st_credits_papa_3_text">
+		<text>ゲーム内のレベルの作り込み
+\n音響制作・作曲
+\nストーリーとサイドクエストの執筆</text>
+	</string>
+	<string id="st_credits_papa_4">
+		<text>Денис Фоменко</text>
+	</string>
+	<string id="st_credits_papa_4_nick">
+		<text>– Den –</text>
+	</string>
+	<string id="st_credits_papa_4_text">
+		<text>ゲーム内のレベル制作
+\nオブジェクトのモデリング
+\nテクスチャ制作</text>
+	</string>
+	<string id="st_credits_patreon_1">
+		<text>ご支援について</text>
+	</string>
+	<string id="st_credits_patreon_2">
+		<text>開発チーム一同、VK DonutとBoostyで本プロジェクトを資金面から支えてくださる皆さまに、心より感謝申し上げます！</text>
+	</string>
+	<string id="st_credits_patreon_3">
+		<text>資金面でのご支援をご希望の方は、VK DonutまたはBoostyのページからお手続きいただけます。私たちを信頼し、応援してくださる皆さまに感謝します！</text>
+	</string>
+	<string id="st_credits_patreon_list_1">
+		<text>%c[ui_7]RuBriker\n%c[default]
+%c[ui_7]Пахом Хлебников \n%c[default]\n
+%c[ui_7]Collector\n%c[default]\n
+%c[ui_7]Алекс Таругов\n%c[default]
+%c[ui_7]Даниил Дюбенков\n%c[default]
+%c[ui_7]Once13One\n%c[default]
+%c[ui_7]Артём Амельченко\n%c[default]
+%c[ui_7]VLR\n%c[default]
+%c[ui_7]AuroraWE\n%c[default]\n
+%c[ui_7]Иван Иванов\n%c[default]\n\n</text>
+	</string>
+	<string id="st_credits_patreon_list_2">
+		<text>%c[ui_7]Александр «Куница»\n%c[default]
+%c[ui_7]NilayShimo\n%c[default]
+Андрей Максимов\n
+Michael Ua'Neill\n
+Герасимус Горный\n
+Никита Никитич\n
+Dance Maniac\n
+Cheeki Breaker\n
+Владимир Михайлов\n
+Игорь Кузовлеев</text>
+	</string>
+	<string id="st_credits_patreon_list_3">
+		<text>Антон\n
+Даниил Дорошенко\n
+%c[default]EndForziht\n\n
+Аноним Ю\n
+Николай Вуйчик\n
+Максим Булатецкий\n
+Игорь Проскуров\n
+Никита Шиков\n
+Владимир Александрович\n
+Sukalo\n</text>
+	</string>
+	<string id="st_credits_patreon_list_4">
+		<text>Владислав Попов\n
+Сергей Гесс\n
+attache163\n
+Vatrushkin\n
+Роман Шилов\n
+Evil Hedgehog\n
+Daniel Aluev\n
+tranzisttor\n
+Александр Шуринский\n
+Denmin\n</text>
+	</string>
+	<string id="st_credits_patreon_list_5">
+		<text>SATANCURIE\n
+Вячеслав\n
+Denis\n
+Odnakko's\n
+Руслан Астратов\n
+Алексей Крутяков\n
+Life Art\n
+Денис\n
+Николай Мягких\n
+Виктор Краснов\n</text>
+	</string>
+	<string id="st_credits_patreon_list_6">
+		<text>Антон Щербаков\n
+AleksStalker\n
+Russian Red Skins\n
+Karl\n
+Чернышев Денис\n
+Феликс Фольгер\n
+Владислав Буров\n
+Дмитрий Терлецкий\n
+se0g1n\n
+Андрей Койнов\n</text>
+	</string>
+	<string id="st_credits_patreon_list_7">
+		<text>Степан\n
+машка калабашка\n
+Виталий\n
+Андрей Лавров\n
+Александр Агидов\n
+Narrator Derden\n
+Александр Степанов\n
+Алексей Криптаныч\n
+Константин Куросава\n
+Роман Крылов\n</text>
+	</string>
+	<string id="st_credits_patreon_list_8">
+		<text>Роман Князев\n
+Дмитрий Хадеев\n
+Николай Мягких\n
+Влад Порва\n
+Данила Гуляев\n
+Дмитрий Фоломеев\n
+Сергей Ляховец\n
+Ратмир Дорофеев\n
+Рустам Ахметшин\n
+Дмитрий Лукьянов\n</text>
+	</string>
+	<string id="st_credits_staff_1">
+		<text>制作</text>
+	</string>
+	<string id="st_credits_staff_2">
+		<text>S.T.A.L.K.E.R. New Project</text>
+	</string>
+	<string id="st_credits_staff_big_sons">
+		<text>シニア開発メンバー</text>
+	</string>
+	<string id="st_credits_staff_helpers">
+		<text>協力・ゲスト開発メンバー</text>
+	</string>
+	<string id="st_credits_staff_lil_sons">
+		<text>ジュニア開発メンバー</text>
+	</string>
+	<string id="st_credits_staff_papas">
+		<text>プロジェクトリーダー</text>
+	</string>
+	<string id="st_credits_staff_sons">
+		<text>開発メンバー</text>
+	</string>
+	<string id="st_credits_staff_tosters">
+		<text>品質管理</text>
+	</string>
+	<string id="st_credits_staff_sound_actors">
+		<text>声の出演</text>
+	</string>
+	<string id="st_credits_thanks">
+		<text>謝辞</text>
+	</string>
+	<string id="st_credits_thanks_fans">
+		<text>信頼を寄せ、支えてくださるすべてのファンの皆さまに感謝します。</text>
+	</string>
+	<string id="st_credits_thanks_gcs">
+		<text>S.T.A.L.K.E.R.の世界を生み出し、Mod制作コミュニティに活動の機会を提供してくださったGSC Game Worldに、特に感謝申し上げます。</text>
+	</string>
+	<string id="st_credits_thanks_list_names_1">
+		<text>Abdulla Abakarov \n
+Abramcumner \n
+AnTuTu \n
+Avtoneru \n
+Audron \n
+ChuniMuni \n
+Collector \n
+Comrade Cat \n
+ForserX \n
+K.D. \n</text>
+	</string>
+	<string id="st_credits_thanks_list_names_2">
+		<text>Loxotron \n
+Meatchunk \n
+Mortan \n
+Oleg (aux_fix) \n
+RainbowZerg \n
+RayTwitty \n
+Red Panda \n
+Rvip74 \n
+Sir Lancevrot \n
+Dance Maniac  \n</text>
+	</string>
+	<string id="st_credits_thanks_list_names_3">
+		<text>StalkerEz \n
+StalkeMen \n
+TheWolfStalker \n
+tomilovsenya \n
+v2v3v4 \n
+Vlador \n
+YOBA_SKILL \n
+Lord \n
+LVutner \n
+Skif \n</text>
+	</string>
+	<string id="st_credits_thanks_list_names_end">
+		<text>ほかにも多くの方々にご協力いただきました！</text>
+	</string>
+	<string id="st_credits_thanks_list_projects_1">
+		<text>OpenXRay \nOGSR \nOxygen \n</text>
+	</string>
+	<string id="st_credits_thanks_list_projects_2">
+		<text>\nTrue Stalker \nRay Of Hope \nShoker Weapon Pack \nCordis Project \n</text>
+	</string>
+	<string id="st_credits_thanks_list_projects_3">
+		<text>\nSFZ Project \nXRMPE \nОтступник \n</text>
+	</string>
+	<string id="st_credits_thanks_modding_community">
+		<text>そして、S.T.A.L.K.E.R.三部作のMod制作コミュニティの皆さまにも感謝します！</text>
+	</string>
+	<string id="st_credits_thanks_projects_1">
+		<text>開発を支え、協力してくださった以下のプロジェクトとそのチームにも感謝します:</text>
+	</string>
+	<string id="st_credits_thanks_text">
+		<text>S.T.A.L.K.E.R. New Projectの開発にさまざまな形で関わり、助言や制作成果の共有、誤りの指摘、批評、改善案の提案をしてくださったすべての方に、チーム一同心より感謝します。 \n皆さまのご協力はかけがえのないものです！</text>
+	</string>
+	<string id="st_credits_thanks_neuro_voices_origins">
+		<text>本プロジェクトでは、RVCのニューラルネットワークで生成したキャラクターボイスも使用しています。学習素材には、以下の方々の音声を使用しました:</text>
+	</string>
+	<string id="st_credits_thanks_neuro_voices_origins_disclaimer">
+		<text>才能と声を提供してくださった声優の皆さまに感謝します！
+\n本プロジェクトでのご自身の声の使用を望まれない場合は、ご連絡ください。ご要望に従って対応します。</text>
+	</string>
+	<string id="st_lil_son_1">
+		<text>Артём Заикин</text>
+	</string>
+	<string id="st_lil_son_1_nick">
+		<text>– Dezodar –</text>
+	</string>
+	<string id="st_lil_son_1_text">
+		<text>ゲーム内のレベルの作り込み
+\nModDB、AP-PRO、VK、Discordのモデレーター</text>
+	</string>
+	<string id="st_lil_son_2">
+		<text>Максим Давыденко</text>
+	</string>
+	<string id="st_lil_son_2_nick">
+		<text>– MaksLine –</text>
+	</string>
+	<string id="st_lil_son_2_text">
+		<text>インターフェースのアート制作
+\nロード画面の制作</text>
+	</string>
+	<string id="st_lil_son_3">
+		<text>Николай Исупов</text>
+	</string>
+	<string id="st_lil_son_3_nick">
+		<text>– I am dead –</text>
+	</string>
+	<string id="st_lil_son_3_text">
+		<text>武器のバランス調整・設定
+\nゲームエンジンの修正
+\n武器のアニメーション制作</text>
+	</string>
+	<string id="st_lil_son_4">
+		<text>– Dunai –</text>
+	</string>
+	<string id="st_lil_son_4_nick">
+		<text></text>
+	</string>
+	<string id="st_lil_son_4_text">
+		<text>ゲーム内モデルの制作</text>
+	</string>
+	<string id="st_lil_son_5">
+		<text>Никита Тимонин</text>
+	</string>
+	<string id="st_lil_son_5_nick">
+		<text>– Жаба –</text>
+	</string>
+	<string id="st_lil_son_5_text">
+		<text>ゲーム内モデルの制作</text>
+	</string>
+	<string id="st_lil_son_6">
+		<text>BadRusMan</text>
+	</string>
+	<string id="st_lil_son_6_nick">
+		<text></text>
+	</string>
+	<string id="st_lil_son_6_text">
+		<text>NPC用テクスチャの制作</text>
+	</string>
+	<string id="st_lil_son_7">
+		<text>– NaN_4aki –</text>
+	</string>
+	<string id="st_lil_son_7_nick">
+		<text></text>
+	</string>
+	<string id="st_lil_son_7_text">
+		<text>ゲーム内のレベルの作り込み</text>
+	</string>
+	<string id="st_lil_toster_1">
+		<text>– Once –</text>
+	</string>
+	<string id="st_lil_toster_1_nick">
+		<text>Александр Капчук</text>
+	</string>
+	<string id="st_lil_toster_1_text">
+		<text>テスター</text>
+	</string>
+	<string id="st_sound_actors_1">
+		<text>Станислав Черсков</text>
+	</string>
+	<string id="st_sound_actors_1_nick">
+		<text></text>
+	</string>
+	<string id="st_sound_actors_1_text">
+		<text>開発日誌のナレーション\nゲームトレーラーのナレーション</text>
+	</string>
+	<string id="st_sound_actors_2">
+		<text>Иван Савоськин</text>
+	</string>
+	<string id="st_sound_actors_2_nick">
+		<text></text>
+	</string>
+	<string id="st_sound_actors_2_text">
+		<text>ゲームトレーラーのナレーション</text>
+	</string>
+	<string id="st_sound_actors_3">
+		<text>Михаил Глушковский</text>
+	</string>
+	<string id="st_sound_actors_3_nick">
+		<text></text>
+	</string>
+	<string id="st_sound_actors_3_text">
+		<text>ゲームトレーラーのナレーション</text>
+	</string>
+	<string id="st_sound_actors_4">
+		<text>Алексей Никитин</text>
+	</string>
+	<string id="st_sound_actors_4_nick">
+		<text></text>
+	</string>
+	<string id="st_sound_actors_4_text">
+		<text>キャラクターボイス</text>
+	</string>
+	<string id="st_sound_actors_5">
+		<text>Эльдар Баишев</text>
+	</string>
+	<string id="st_sound_actors_5_nick">
+		<text></text>
+	</string>
+	<string id="st_sound_actors_5_text">
+		<text>キャラクターボイス</text>
+	</string>
+	<string id="st_credits_thanks_neuro_voices_origins_1">
+		<text>Всеволод Кузнецов\n
+Александр Вилков\n
+Олег Стальчук\n</text>
+	</string>
+	<string id="st_credits_thanks_neuro_voices_origins_2">
+		<text>Григорий Герман\n
+Иван Розин\n
+Руслан Гофуров\n</text>
+	</string>
+	<string id="st_credits_thanks_neuro_voices_origins_3">
+		<text>Владимир Терещук\n
+Анатолий Богуш\n
+Евгений Малуха\n</text>
+	</string>
+	<string id="st_credits_patreon_list_9">
+		<text>Евгений Шабалин\n
+Олег Самородов\n
+Даня Рей\n
+Серёга Ликвидатор\n
+Влад Новиков\n
+Orion\n
+Альберт Имаков\n
+Дмитрий Куртенок\n
+Юра Буторин
+Dreamer\n</text>
+	</string>
+	<string id="st_credits_patreon_list_10">
+		<text>Rigi\n
+Викиенот\n
+Руслан Ремезок
+Алексей Колесников\n
+Руслан Ремезок\n
+Саша Фахрисламов\n
+Daniel Aluev\n
+Richard Leshik</text>
+	</string>
+</string_table>

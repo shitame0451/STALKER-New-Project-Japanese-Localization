@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="st_save_gar_start_und_ventils_room">
+		<text>Prologue - Valve room</text>
+	</string>
+	<string id="st_save_gar_start_und_ventils_complete">
+		<text>Prologue - Steam supply shut off</text>
+	</string>
+	<string id="st_save_gar_start_und_generator_off">
+		<text>Prologue - Generator switched off</text>
+	</string>
+	<string id="st_save_gar_start_und_lights_on">
+		<text>Prologue - Hall lighting switched on</text>
+	</string>
+	<string id="st_save_gar_start_und_elevator_shaft">
+		<text>Prologue - Elevator shaft</text>
+	</string>
+</string_table>

@@ -1,0 +1,549 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="neutral_novice">
+		<text>сталкер, новичок</text>
+	</string>
+	<string id="neutral_experienced">
+		<text>сталкер, опытный</text>
+	</string>
+	<string id="neutral_veteran">
+		<text>сталкер, ветеран</text>
+	</string>
+	<string id="neutral_master">
+		<text>сталкер, мастер</text>
+	</string>
+	<string id="stranger_novice">
+		<text>незнакомец, новичок</text>
+	</string>
+	<string id="stranger_experienced">
+		<text>незнакомец, опытный</text>
+	</string>
+	<string id="stranger_veteran">
+		<text>незнакомец, ветеран</text>
+	</string>
+	<string id="stranger_master">
+		<text>незнакомец, мастер</text>
+	</string>
+	<string id="digger_novice">
+		<text>"Грех", новичок</text>
+	</string>
+	<string id="digger_experienced">
+		<text>"Грех", опытный</text>
+	</string>
+	<string id="digger_veteran">
+		<text>"Грех", ветеран</text>
+	</string>
+	<string id="digger_master">
+		<text>"Грех", мастер</text>
+	</string>
+	<string id="ecolog_novice">
+		<text>учёный, новичок</text>
+	</string>
+	<string id="ecolog_experienced">
+		<text>учёный, опытный</text>
+	</string>
+	<string id="ecolog_veteran">
+		<text>учёный, ветеран</text>
+	</string>
+	<string id="ecolog_master">
+		<text>учёный, мастер</text>
+	</string>
+	<string id="bandit_novice">
+		<text>бандит, новичок</text>
+	</string>
+	<string id="bandit_experienced">
+		<text>бандит, опытный</text>
+	</string>
+	<string id="bandit_veteran">
+		<text>бандит, ветеран</text>
+	</string>
+	<string id="bandit_master">
+		<text>бандит, мастер</text>
+	</string>
+	<string id="dolg_novice">
+		<text>"Долг", новичок</text>
+	</string>
+	<string id="dolg_experienced">
+		<text>"Долг", опытный</text>
+	</string>
+	<string id="dolg_veteran">
+		<text>"Долг", ветеран</text>
+	</string>
+	<string id="dolg_master">
+		<text>"Долг", мастер</text>
+	</string>
+	<string id="freedom_novice">
+		<text>"Свобода", новичок</text>
+	</string>
+	<string id="freedom_experienced">
+		<text>"Свобода", опытный</text>
+	</string>
+	<string id="freedom_veteran">
+		<text>"Свобода", ветеран</text>
+	</string>
+	<string id="freedom_master">
+		<text>"Свобода", мастер</text>
+	</string>
+	<string id="killer_novice">
+		<text>наёмник, новичок</text>
+	</string>
+	<string id="killer_experienced">
+		<text>наёмник, опытный</text>
+	</string>
+	<string id="killer_veteran">
+		<text>наёмник, ветеран</text>
+	</string>
+	<string id="killer_master">
+		<text>наёмник, мастер</text>
+	</string>
+	<string id="military_novice">
+		<text>военный, рядовой</text>
+	</string>
+	<string id="military_experienced">
+		<text>военный, сержант</text>
+	</string>
+	<string id="military_veteran">
+		<text>военный, лейтенант</text>
+	</string>
+	<string id="military_master">
+		<text>военный, капитан</text>
+	</string>
+	<string id="monolith_novice">
+		<text>"Монолит", новичок</text>
+	</string>
+	<string id="monolith_experienced">
+		<text>"Монолит", опытный</text>
+	</string>
+	<string id="monolith_veteran">
+		<text>"Монолит", ветеран</text>
+	</string>
+	<string id="monolith_master">
+		<text>"Монолит", мастер</text>
+	</string>
+	<string id="zombied_novice">
+		<text>зомбированный, новичок</text>
+	</string>
+	<string id="zombied_experienced">
+		<text>зомбированный, опытный</text>
+	</string>
+	<string id="zombied_veteran">
+		<text>зомбированный, ветеран</text>
+	</string>
+	<string id="zombied_master">
+		<text>зомбированный, мастер</text>
+	</string>
+	<string id="dog_weak">
+		<text>Слепой пёс</text>
+	</string>
+	<string id="dog_normal">
+		<text>Пёс-крысолов</text>
+	</string>
+	<string id="dog_strong">
+		<text>Гончая</text>
+	</string>
+	<string id="dog_bulterier">
+		<text>бультерьер</text>
+	</string>
+	<string id="dog_very_strong">
+		<text>пёс-людоед</text>
+	</string>
+	<string id="pseudodog_weak">
+		<text>Псевдособака</text>
+	</string>
+	<string id="pseudodog_normal">
+		<text>матёрая псевдособака</text>
+	</string>
+	<string id="pseudodog_strong">
+		<text>серая псевдособака</text>
+	</string>
+	<string id="pseudodog_very_strong">
+		<text>псевдособака-людоед</text>
+	</string>
+	<string id="pseudodog_arena">
+		<text>отловленная псевдособака</text>
+	</string>
+	<string id="psy_dog_weak">
+		<text>Молодая пси-собака</text>
+	</string>
+	<string id="psy_dog">
+		<text>пси-собака</text>
+	</string>
+	<string id="psy_dog_strong">
+		<text>подземная пси-собака</text>
+	</string>
+	<string id="psy_dog_very_strong">
+		<text>измученная пси-собака</text>
+	</string>
+	<string id="psy_dog_phantom">
+		<text>фантомная пси-собака</text>
+	</string>
+	<string id="boar_weak">
+		<text>кабан</text>
+	</string>
+	<string id="boar_normal">
+		<text>дикий кабан</text>
+	</string>
+	<string id="boar_strong">
+		<text>матёрый кабан</text>
+	</string>
+	<string id="boar_very_strong">
+		<text>лесной кабан</text>
+	</string>
+	<string id="boar_cop">
+		<text>кабан</text>
+	</string>
+	<string id="flesh_weak">
+		<text>Плоть лесная</text>
+	</string>
+	<string id="flesh_normal">
+		<text>Плоть болотная</text>
+	</string>
+	<string id="flesh_strong">
+		<text>Хряк</text>
+	</string>
+	<string id="flesh_very_strong">
+		<text>Плоть матёрая</text>
+	</string>
+	<string id="bloodsucker_weak">
+		<text>кровосос</text>
+	</string>
+	<string id="bloodsucker_normal">
+		<text>подземный кровосос</text>
+	</string>
+	<string id="bloodsucker_strong">
+		<text>чёрный кровосос</text>
+	</string>
+	<string id="bloodsucker_very_strong">
+		<text>матёрый кровосос</text>
+	</string>
+	<string id="bloodsucker_arena">
+		<text>отловленный кровосос</text>
+	</string>
+	<string id="burer_weak">
+		<text>бюрер</text>
+	</string>
+	<string id="burer_normal">
+		<text>измученный бюрер</text>
+	</string>
+	<string id="burer_strong">
+		<text>матёрый бюрер</text>
+	</string>
+	<string id="burer_very_strong">
+		<text>бюрер-людоед</text>
+	</string>
+	<string id="burer_cop">
+		<text>бюрер</text>
+	</string>
+	<string id="burer_outdoor_weak">
+		<text>лесной бюрер</text>
+	</string>
+	<string id="burer_outdoor_normal">
+		<text>измученный лесной бюрер</text>
+	</string>
+	<string id="burer_outdoor_strong">
+		<text>матёрый лесной бюрер</text>
+	</string>
+	<string id="burer_outdoor_very_strong">
+		<text>лесной бюрер-людоед</text>
+	</string>
+	<string id="ghostboss_strong">
+		<text>призрак</text>
+	</string>
+	<string id="fracture_weak">
+		<text>излом</text>
+	</string>
+	<string id="fracture_normal">
+		<text>излом подземный</text>
+	</string>
+	<string id="fracture_strong">
+		<text>излом-людоед</text>
+	</string>
+	<string id="fracture_very_strong">
+		<text>матёрый излом</text>
+	</string>
+	<string id="chimera_weak">
+		<text>химера</text>
+	</string>
+	<string id="chimera_normal">
+		<text>взрослая химера</text>
+	</string>
+	<string id="chimera_strong">
+		<text>матёрая химера</text>
+	</string>
+	<string id="chimera_very_strong">
+		<text>химера-людоед</text>
+	</string>
+	<string id="chimera_ug_weak">
+		<text>подземная химера</text>
+	</string>
+	<string id="chimera_ug_normal">
+		<text>подземная взрослая химера</text>
+	</string>
+	<string id="chimera_ug_strong">
+		<text>подземная матёрая химера</text>
+	</string>
+	<string id="chimera_ug_very_strong">
+		<text>подземная химера-людоед</text>
+	</string>
+	<string id="chimera_night_strong">
+		<text>матёрая ночная химера</text>
+	</string>
+	<string id="controller_weak">
+		<text>молодой контролёр</text>
+	</string>
+	<string id="controller_normal">
+		<text>контролёр</text>
+	</string>
+	<string id="controller_strong">
+		<text>контролёр-силач</text>
+	</string>
+	<string id="controller_very_strong">
+		<text>матёрый контролёр</text>
+	</string>
+	<string id="controller_underground_weak">
+		<text>подземный молодой контролёр</text>
+	</string>
+	<string id="controller_underground_normal">
+		<text>подземный контролёр</text>
+	</string>
+	<string id="controller_underground_strong">
+		<text>подземный контролёр-силач</text>
+	</string>
+	<string id="controller_underground_very_strong">
+		<text>подземный матёрый контролёр</text>
+	</string>
+	<string id="controller_normal_fat">
+		<text>опасный контролёр</text>
+	</string>
+	<string id="controller_old">
+		<text>старый контролёр</text>
+	</string>
+	<string id="controller_old_fat">
+		<text>опытный контролёр</text>
+	</string>
+	<string id="controller_tubeman">
+		<text>особый контролёр</text>
+	</string>
+	<string id="poltergeist_weak">
+		<text>слабый полтергейст</text>
+	</string>
+	<string id="poltergeist_normal">
+		<text>полтергейст</text>
+	</string>
+	<string id="poltergeist_normal_tele">
+		<text>сильный полтергейст</text>
+	</string>
+	<string id="poltergeist_normal_flame">
+		<text>огненный полтергейст</text>
+	</string>
+	<string id="poltergeist_strong_flame">
+		<text>сверхогненный полтергейст</text>
+	</string>
+	<string id="poltergeist_tele_weak_indoor">
+		<text>молодой подземный полтергейст</text>
+	</string>
+	<string id="poltergeist_tele_normal_indoor">
+		<text>подземный полтергейст</text>
+	</string>
+	<string id="poltergeist_tele_strong_indoor">
+		<text>матёрый подземный полтергейст</text>
+	</string>
+	<string id="poltergeist_tele_very_strong_indoor">
+		<text>измученный подземный полтергейст</text>
+	</string>
+	<string id="poltergeist_tele_weak_outdoor">
+		<text>молодой полтергейст</text>
+	</string>
+	<string id="poltergeist_tele_normal_outdoor">
+		<text>полтергейст</text>
+	</string>
+	<string id="poltergeist_tele_strong_outdoor">
+		<text>матёрый полтергейст</text>
+	</string>
+	<string id="poltergeist_tele_very_strong_outdoor">
+		<text>измученный полтергейст</text>
+	</string>
+	<string id="poltergeist_flame_weak">
+		<text>молодой огненный полтергейст</text>
+	</string>
+	<string id="poltergeist_flame_normal">
+		<text>огненный полтергейст</text>
+	</string>
+	<string id="poltergeist_flame_strong">
+		<text>матёрый огненный полтергейст</text>
+	</string>
+	<string id="poltergeist_flame_very_strong">
+		<text>измученный огненный полтергейст</text>
+	</string>
+	<string id="gigant_weak">
+		<text>молодой псевдогигант</text>
+	</string>
+	<string id="gigant_normal">
+		<text>псевдогигант</text>
+	</string>
+	<string id="gigant_strong">
+		<text>матёрый псевдогигант</text>
+	</string>
+	<string id="gigant_very_strong">
+		<text>псевдогигант-людоед</text>
+	</string>
+	<string id="gigant_cop">
+		<text>псевдогигант</text>
+	</string>
+	<string id="gigant_weak_threaten_effector">
+		<text>молодой подземный псевдогигант</text>
+	</string>
+	<string id="gigant_strong_threaten_effector">
+		<text>подземный матёрый псевдогигант</text>
+	</string>
+	<string id="gigant_very_strong_threaten_effector">
+		<text>подземный псевдогигант-людоед</text>
+	</string>
+	<string id="gigant_phantom">
+		<text>фантомный псевдогигант</text>
+	</string>
+	<string id="snork_weak">
+		<text>снорк</text>
+	</string>
+	<string id="snork_normal">
+		<text>снорк-падальщик</text>
+	</string>
+	<string id="snork_strong">
+		<text>матёрый снорк</text>
+	</string>
+	<string id="snork_very_strong">
+		<text>снорк-людоед</text>
+	</string>
+	<string id="snork_arena">
+		<text>отловленный снорк</text>
+	</string>
+	<string id="snork_indoor_weak">
+		<text>подземный снорк</text>
+	</string>
+	<string id="snork_indoor_normal">
+		<text>подземный снорк-падальщик</text>
+	</string>
+	<string id="snork_indoor_strong">
+		<text>матёрый подземный снорк</text>
+	</string>
+	<string id="snork_indoor_very_strong">
+		<text>подземный снорк-людоед</text>
+	</string>
+	<string id="snork_jumper_weak">
+		<text>молодой снорк-прыгун</text>
+	</string>
+	<string id="snork_jumper_normal">
+		<text>снорк-прыгун</text>
+	</string>
+	<string id="snork_jumper_strong">
+		<text>матёрый снорк-прыгун</text>
+	</string>
+	<string id="snork_jumper_very_strong">
+		<text>измученный снорк-прыгун</text>
+	</string>
+	<string id="tushkano_weak">
+		<text>тушкан</text>
+	</string>
+	<string id="tushkano_normal">
+		<text>дикий тушкан</text>
+	</string>
+	<string id="tushkano_strong">
+		<text>матёрый тушкан</text>
+	</string>
+	<string id="tushkano_very_strong">
+		<text>тушкан-людогрыз</text>
+	</string>
+	<string id="zombie_weak">
+		<text>ゾンビ</text>
+	</string>
+	<string id="zombie_normal">
+		<text>野生のゾンビ</text>
+	</string>
+	<string id="zombie_strong">
+		<text>老練なゾンビ</text>
+	</string>
+	<string id="zombie_very_strong">
+		<text>衰弱したゾンビ</text>
+	</string>
+	<string id="zombie_immortal">
+		<text>不死のゾンビ</text>
+	</string>
+	<string id="zombie_civil_1">
+		<text>民間人のゾンビ (若年)</text>
+	</string>
+	<string id="zombie_civil_2">
+		<text>民間人のゾンビ (弱い)</text>
+	</string>
+	<string id="zombie_civil_3">
+		<text>民間人のゾンビ</text>
+	</string>
+	<string id="zombie_civil_4">
+		<text>民間人のゾンビ (老練)</text>
+	</string>
+	<string id="zombie_civil_5">
+		<text>民間人のゾンビ (高齢)</text>
+	</string>
+	<string id="cat_weak">
+		<text>кошка</text>
+	</string>
+	<string id="cat_normal">
+		<text>дикая кошка</text>
+	</string>
+	<string id="cat_strong">
+		<text>матёрая кошка</text>
+	</string>
+	<string id="cat_very_strong">
+		<text>кошка-людоед</text>
+	</string>
+	<string id="swampbeast_weak">
+		<text>молодая болотная тварь</text>
+	</string>
+	<string id="swampbeast_normal">
+		<text>болотная тварь</text>
+	</string>
+	<string id="swampbeast_strong">
+		<text>матёрая болотная тварь</text>
+	</string>
+	<string id="swampbeast_very_strong">
+		<text>болотная тварь – людоед</text>
+	</string>
+	<string id="rat_weak">
+		<text>ラット</text>
+	</string>
+	<string id="rat_normal">
+		<text>成体ラット</text>
+	</string>
+	<string id="rat_strong_1">
+		<text>野生のラット</text>
+	</string>
+	<string id="rat_strong_2">
+		<text>老練なラット</text>
+	</string>
+	<string id="karlik_weak">
+		<text>молодой карлик</text>
+	</string>
+	<string id="karlik_normal">
+		<text>карлик</text>
+	</string>
+	<string id="karlik_strong">
+		<text>матёрый карлик</text>
+	</string>
+	<string id="karlik_really_strong">
+		<text>карлик-людоед</text>
+	</string>
+	<string id="karlito_weak">
+		<text>молодой карлито</text>
+	</string>
+	<string id="karlito_normal">
+		<text>карлито</text>
+	</string>
+	<string id="karlito_strong">
+		<text>матёрый карлито</text>
+	</string>
+	<string id="crow_weak">
+		<text>ворона</text>
+	</string>
+	<string id="legend">
+		<text>Легенда Зоны</text>
+	</string>
+</string_table>

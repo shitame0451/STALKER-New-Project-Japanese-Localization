@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="action_open_safe">
+		<text>%c[ui_7]金庫を開ける%c[default]</text>
+	</string>
+	<string id="actor_inventory_box_use">
+		<text>%c[ui_7]個人用収納箱</text>
+	</string>
+	<string id="cant_reach_area_warning">
+		<text>通行止め: 放射線量が高い。</text>
+	</string>
+	<string id="cant_walk">
+		<text>疲れ切っていて歩けない。</text>
+	</string>
+	<string id="cant_walk_weight">
+		<text>荷物が重すぎて歩けない。</text>
+	</string>
+	<string id="car_character_use">
+		<text>%c[ui_7]開ける</text>
+	</string>
+	<string id="car_use">
+		<text>%c[ui_7]開ける</text>
+	</string>
+	<string id="character_use">
+		<text>%c[ui_7]話す</text>
+	</string>
+	<string id="character_use_bad_boy">
+		<text>%c[ui_7]ストーカーは話す気がない%c[default]</text>
+	</string>
+	<string id="character_use_hide_weapon">
+		<text>%c[ui_7]武器を下げる必要がある%c[default]</text>
+	</string>
+	<string id="character_use_no_talk">
+		<text>%c[ui_7]ストーカーは取り込み中%c[default]</text>
+	</string>
+	<string id="character_use_sleep">
+		<text>%c[ui_7]ストーカーは睡眠中%c[default]</text>
+	</string>
+	<string id="dead_character_use">
+		<text>%c[ui_7]所持品を調べる</text>
+	</string>
+	<string id="dead_character_use_or_drag">
+		<text>%c[ui_7]所持品を調べる／引きずる</text>
+	</string>
+	<string id="drag_item">
+		<text>%c[ui_7]引きずる</text>
+	</string>
+	<string id="gar_a5_door_lab_2_need_cards">
+		<text>%c[FireBrick]アクセスカード3枚が必要</text>
+	</string>
+	<string id="gar_a5_door_lab_2_use_cards">
+		<text>%c[ui_7]アクセスカードを使う</text>
+	</string>
+	<string id="general_discovered_map_location">
+		<text>マップ:</text>
+	</string>
+	<string id="general_in_item">
+		<text>アイテムを入手した:</text>
+	</string>
+	<string id="general_in_money">
+		<text>所持金増加:</text>
+	</string>
+	<string id="general_looted">
+		<text>戦利品を入手:</text>
+	</string>
+	<string id="general_looting_knife">
+		<text>戦利品を採取するにはナイフが必要。</text>
+	</string>
+	<string id="general_new_diary">
+		<text>日誌に新しい記録を追加。</text>
+	</string>
+	<string id="general_new_encyclopedy">
+		<text>百科事典に新しい記事を追加。</text>
+	</string>
+	<string id="general_nothing_looted">
+		<text>回収できる部位は見つからなかった。</text>
+	</string>
+	<string id="general_out_item">
+		<text>アイテムを失った:</text>
+	</string>
+	<string id="general_out_money">
+		<text>所持金減少:</text>
+	</string>
+	<string id="gun_jammed">
+		<text>ジャムが発生した。リロードすること。</text>
+	</string>
+	<string id="inventory_box_use">
+		<text>%c[ui_7]開ける</text>
+	</string>
+	<string id="inventory_item_use">
+		<text>%c[ui_7]拾う</text>
+	</string>
+	<string id="inventory_item_use_ventil">
+		<text>%c[ui_7]バルブを拾う</text>
+	</string>
+	<string id="inventory_take_outfit">
+		<text>%c[ui_7]スーツを着る</text>
+	</string>
+	<string id="la_input_save_prog">
+		<text>今はセーブできない。</text>
+	</string>
+	<string id="ph_radio_destroyed">
+		<text>%c[FireBrick]ラジオ故障中</text>
+	</string>
+	<string id="ph_radio_off">
+		<text>%c[ui_7]ラジオの電源を切る</text>
+	</string>
+	<string id="ph_radio_on">
+		<text>%c[ui_7]ラジオの電源を入れる</text>
+	</string>
+	<string id="physic_shell_use">
+		<text>%c[ui_7]物を動かす</text>
+	</string>
+	<string id="sr_blocker_agr_forg_blocker">
+		<text>注意: 放射能汚染が深刻。</text>
+	</string>
+	<string id="sr_blocker_agr_rosf_blocker">
+		<text>通行止め: この区域は汚染されている。</text>
+	</string>
+	<string id="sr_blocker_bar_for_blocker">
+		<text>通行止め: 伐採作業中。</text>
+	</string>
+	<string id="sr_blocker_dam_out_blocker">
+		<text>崩落により入口がふさがっている。</text>
+	</string>
+	<string id="sr_blocker_dol_ds_blocker">
+		<text>崩落により道路がふさがっている。</text>
+	</string>
+	<string id="sr_blocker_esc_ds_blocker">
+		<text>崩落により道路がふさがっている。</text>
+	</string>
+	<string id="sr_blocker_esc_gar_blocker">
+		<text>地滑りの恐れがあるため道路は通行止め。</text>
+	</string>
+	<string id="sr_blocker_esc_rosf_blocker">
+		<text>通行止め: この区域は軍の管理下にある。</text>
+	</string>
+	<string id="sr_blocker_gar_agr_blocker">
+		<text>調査のため道路は通行止め。</text>
+	</string>
+	<string id="sr_blocker_gar_rosf_blocker">
+		<text>通行止め: この区域は汚染されている。</text>
+	</string>
+	<string id="sr_blocker_gar_val_blocker">
+		<text>バンディットの縄張りだ。近づかないほうがいい。</text>
+	</string>
+	<string id="sr_blocker_lost_lab_blocker">
+		<text>通過するには十分な防護が必要。</text>
+	</string>
+	<string id="sr_blocker_mil_rad_blocker">
+		<text>通行止め: 放射線量が高い。</text>
+	</string>
+	<string id="sr_blocker_out_pri_blocker">
+		<text>道がふさがっている。</text>
+	</string>
+	<string id="sr_blocker_rad_bun_blocker">
+		<text>入るにはアクセスカードが必要。</text>
+	</string>
+	<string id="sr_blocker_yan_dc_blocker">
+		<text>軍の指示により道路は通行止め。</text>
+	</string>
+	<string id="sr_blocker_yan_swa_blocker">
+		<text>通行止め: この区域は冠水している。</text>
+	</string>
+	<string id="st_autosave">
+		<text>%c[ui_7]自動セーブ</text>
+	</string>
+	<string id="st_blowout_timer_header">
+		<text>光熱放射</text>
+	</string>
+	<string id="st_brain_countdown">
+		<text>「脳」の覚醒</text>
+	</string>
+	<string id="st_codelock">
+		<text>%c[ui_7]暗証番号を入力</text>
+	</string>
+	<string id="st_cooking_time">
+		<text>調理時間</text>
+	</string>
+	<string id="st_extinguish_fire">
+		<text>%c[ui_7]焚き火を消す</text>
+	</string>
+	<string id="st_game_over">
+		<text>死亡</text>
+	</string>
+	<string id="st_game_over_press_jump">
+		<text>[$$ACTION_JUMP$$]でメインメニューへ戻る</text>
+	</string>
+	<string id="st_game_paused">
+		<text>一時停止</text>
+	</string>
+	<string id="st_game_saved">
+		<text>セーブ完了</text>
+	</string>
+	<string id="st_helmet_countdown">
+		<text>防護停止</text>
+	</string>
+	<string id="st_ignite_fire">
+		<text>%c[ui_7]焚き火に火をつける</text>
+	</string>
+	<string id="st_ignite_fire_campfire_is_wet">
+		<text>雨が降っている\n
+焚き火に火をつけられない</text>
+	</string>
+	<string id="st_item_hands_are_buisy">
+		<text>両手がふさがっている！</text>
+	</string>
+	<string id="st_item_refuse">
+		<text>同じ効果のアイテムがすでに効いている。</text>
+	</string>
+	<string id="st_item_used">
+		<text>使用済み</text>
+	</string>
+	<string id="st_level_change_rejected">
+		<text>この区域には移動できない。</text>
+	</string>
+	<string id="st_level_change_rejected_blowout">
+		<text>光熱放射の発生中は別の区域に移動できない。</text>
+	</string>
+	<string id="st_lift_go_up">
+		<text>%c[ui_7]エレベーターで上がる</text>
+	</string>
+	<string id="ui_np_use_ventil">
+		<text>%c[ui_7]バルブを回す</text>
+	</string>
+	<string id="ui_tip_place_ventil">
+		<text>%c[ui_7]バルブを取り付ける</text>
+	</string>
+	<string id="ui_tip_move_gear">
+		<text>%c[ui_7]動かす</text>
+	</string>
+	<string id="st_measurements_countdown">
+		<text>計測</text>
+	</string>
+	<string id="st_new_to_diary">
+		<text>日誌:</text>
+	</string>
+	<string id="st_new_to_enc">
+		<text>百科事典:</text>
+	</string>
+	<string id="st_psistorm_timer_header">
+		<text>プサイストーム</text>
+	</string>
+	<string id="st_psy_danger">
+		<text>プサイ放射線が危険水準に達した。直ちに危険区域から離れること！</text>
+	</string>
+	<string id="st_radiation_danger">
+		<text>放射線量が危険水準に達した。抗放射線薬を使わないと命を落とす！</text>
+	</string>
+	<string id="st_search_treasure">
+		<text>%c[ui_7]調べる</text>
+	</string>
+	<string id="st_time_till_surge">
+		<text>光熱放射までの時間</text>
+	</string>
+	<string id="st_use_plant_explosive">
+		<text>%c[ui_7]巣を破壊する</text>
+	</string>
+	<string id="st_weight_refuse">
+		<text>収納する空きがない。</text>
+	</string>
+	<string id="switch_off">
+		<text>%c[ui_7]スイッチを切る</text>
+	</string>
+	<string id="switch_on">
+		<text>%c[ui_7]スイッチを入れる</text>
+	</string>
+	<string id="tip_box_unknown">
+		<text>%c[FireBrick]暗証番号不明</text>
+	</string>
+	<string id="tip_car_locked">
+		<text>施錠中</text>
+	</string>
+	<string id="tip_car_use">
+		<text>%c[ui_7]開ける</text>
+	</string>
+	<string id="tip_door_break_lock">
+		<text>%c[ui_7]鍵をこじ開ける</text>
+	</string>
+	<string id="tip_door_close">
+		<text>%c[ui_7]閉める</text>
+	</string>
+	<string id="tip_door_locked">
+		<text>%c[FireBrick]施錠中</text>
+	</string>
+	<string id="tip_door_open">
+		<text>%c[ui_7]開ける</text>
+	</string>
+	<string id="tip_door_use_key">
+		<text>%c[ui_7]鍵を使う</text>
+	</string>
+	<string id="tip_gate_close">
+		<text>%c[ui_7]扉を閉める</text>
+	</string>
+	<string id="tip_gate_locked">
+		<text>%c[FireBrick]開けられない</text>
+	</string>
+	<string id="tip_gate_open">
+		<text>%c[ui_7]開ける</text>
+	</string>
+	<string id="tips_btr_use">
+		<text>[$$ACTION_USE$$]を押して装甲兵員輸送車に乗る</text>
+	</string>
+	<string id="tips_labx16switcher_press">
+		<text>スイッチを操作する</text>
+	</string>
+	<string id="torch_battery_low">
+		<text>ヘッドランプの電池が切れている。交換すること。</text>
+	</string>
+	<string id="turret_character_use">
+		<text>機関銃を使う</text>
+	</string>
+	<string id="ui_st_mnu_move_all">
+		<text>すべて移す</text>
+	</string>
+	<string id="ui_st_mnu_move_half">
+		<text>半分移す</text>
+	</string>
+	<string id="ui_st_mnu_move_one">
+		<text>1つ移す</text>
+	</string>
+	<string id="ui_wind_ui_open_nm">
+		<text>開く</text>
+	</string>
+	<string id="ui_wind_ui_reset_nm">
+		<text>リセット</text>
+	</string>
+	<string id="zombie_choke">
+		<text>[$$ACTION_USE$$]を連打して首絞めを振りほどく</text>
+	</string>
+</string_table>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<string_table>
+	<string id="dead_pda">
+		<text>Найденные КПК</text>
+	</string>
+	<string id="enc_stalker_dead_info_desc_1">
+		<text>どうしようもねえクズだ！人生がうまくいかねえわ女に逃げられるわってのは分かるが、何で他人に当たり散らすんだよ、クソ野郎！キセリで脚まで煮ちまったんだってな…だから何だ、全部みんなのせいだってのか？ヴィコディンでもかじってろ、偉そうにすんじゃねえ。ここじゃ誰だってキツいんだよ。</text>
+	</string>
+	<string id="enc_stalker_dead_info_desc_2">
+		<text>どうも合点がいかねえ。ただのバーテンダーのはずなのに、何であいつは誰のことでも何でも知ってるんだ？どうせ誰かに金を握らせて噂やニュースを運ばせて、その情報を商売にしてるに決まってる。</text>
+	</string>
+	<string id="enc_stalker_dead_info_desc_3">
+		<text>もしこいつに出くわしたら、言うことは一言たりとも信じるな！可哀想な被害者面をしておいて、最後には間違いなくハメてくる。俺もそれでやられたからな…</text>
+	</string>
+	<string id="enc_stalker_dead_info_desc_4">
+		<text>とんだ食わせ者だ。自分の懐が潤わなきゃ、指一本動かそうとしない。ケチで強欲な奴で、アーティファクトの稼ぎを分けてくれなかったってだけで、仲間を軍に売ったことまである。関わらないのが身のためだ。</text>
+	</string>
+	<string id="enc_stalker_dead_info_desc_5">
+		<text>ゾーンでヴォロベイほど真っすぐな男には、めったにお目にかかれない。いつだって助けに来て力を貸してくれる。なんでも昔、本人も一度死にかけたらしく、それで今は誰にでも手を貸そうとしてるんだとか。</text>
+	</string>
+	<string id="enc_stalker_dead_info_name_1">
+		<text>カレカのクソ野郎！</text>
+	</string>
+	<string id="enc_stalker_dead_info_name_2">
+		<text>マシニストは正直なストーカー</text>
+	</string>
+	<string id="enc_stalker_dead_info_name_3">
+		<text>シュメリの野郎！</text>
+	</string>
+	<string id="enc_stalker_dead_info_name_4">
+		<text>フロモイ、金に汚ねえクズ！</text>
+	</string>
+	<string id="enc_stalker_dead_info_name_5">
+		<text>ヴォロベイは俺たちの仲間</text>
+	</string>
+</string_table>
